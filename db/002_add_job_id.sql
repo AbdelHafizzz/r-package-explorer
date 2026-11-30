@@ -1,2 +1,2 @@
 ALTER TABLE page_fetches
-ADD COLUMN job_id uuid UNIQUE;
+ADD COLUMN IF NOT EXISTS job_id uuid UNIQUE;

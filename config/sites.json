@@ -1,0 +1,5 @@
+[
+  {"id":"local-catalog","seed":"http://catalog:8081/catalog?page=1","mode":"static","local":true,"gapMs":12,"path":"^/(catalog|products/[0-9]+)$","productPath":"^/products/"},
+  {"id":"local-rendered","seed":"http://catalog:8081/rendered","mode":"js","ready":"[data-ready]","local":true,"gapMs":30,"path":"^/rendered$"},
+  {"id":"local-failures","seed":"http://catalog:8081/demo/index","mode":"static","local":true,"timeoutMs":1200,"gapMs":40,"path":"^/demo/"}
+]

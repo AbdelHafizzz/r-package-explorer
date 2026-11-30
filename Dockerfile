@@ -1,10 +1,9 @@
-FROM node:24-alpine
+FROM node:24-bookworm-slim
+RUN apt-get update && apt-get install -y --no-install-recommends chromium python3 python3-lxml ca-certificates && rm -rf /var/lib/apt/lists/*
 WORKDIR /app
-
-COPY package.json package-lock.json ./
+COPY package*.json ./
 RUN npm ci
-
-COPY tsconfig.json ./
-COPY src ./src
-
-CMD ["./node_modules/.bin/tsx", "src/worker.ts"]
+COPY . .
+RUN npm run build:ui
+ENTRYPOINT ["sh","scripts/boot.sh"]
+CMD ["./node_modules/.bin/tsx","src/worker.ts"]

@@ -1,28 +1,68 @@
+x-app: &app
+  build: .
+  image: apparel-sourcing-app:local
+  environment: &environment
+    POSTGRES_HOST: db
+    POSTGRES_PORT: 5432
+    POSTGRES_USER: ${POSTGRES_USER:-apparel}
+    POSTGRES_DB: ${POSTGRES_DB:-apparel_sourcing}
+    CRAWLER_CONTACT: ${CRAWLER_CONTACT:-}
+    SITES_FILE: ${SITES_FILE:-config/sites.json}
+  volumes:
+    - app_secrets:/run/app-secrets:ro
+    - ./config:/app/config:ro
+  depends_on:
+    migrate:
+      condition: service_completed_successfully
 services:
+  secrets:
+    image: node:24-alpine
+    environment:
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-}
+      VIEWER_PASSWORD: ${VIEWER_PASSWORD:-}
+    volumes:
+      - app_secrets:/secrets
+      - ./scripts/secrets.mjs:/init.mjs:ro
+    command: ["node","/init.mjs"]
   db:
     image: postgres:17
     environment:
-      POSTGRES_DB: ${POSTGRES_DB}
-      POSTGRES_USER: ${POSTGRES_USER}
-      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
-    ports:
-      - "127.0.0.1:15432:5432"
+      POSTGRES_DB: ${POSTGRES_DB:-apparel_sourcing}
+      POSTGRES_USER: ${POSTGRES_USER:-apparel}
+      POSTGRES_PASSWORD_FILE: /run/app-secrets/db
+    depends_on:
+      secrets:
+        condition: service_completed_successfully
+    ports: ["127.0.0.1:15432:5432"]
     volumes:
       - postgres_data:/var/lib/postgresql/data
+      - app_secrets:/run/app-secrets:ro
+    healthcheck:
+      test: ["CMD-SHELL","pg_isready -U $$POSTGRES_USER -d $$POSTGRES_DB"]
+      interval: 3s
+      timeout: 3s
+      retries: 30
+  migrate:
+    <<: *app
+    depends_on:
+      db:
+        condition: service_healthy
+    command: ["./node_modules/.bin/tsx","scripts/migrate.ts"]
   fixtures:
     image: nginx:alpine
-    volumes:
-      - ./fixtures:/usr/share/nginx/html:ro
-
+    volumes: ["./fixtures:/usr/share/nginx/html:ro"]
+  catalog:
+    image: node:24-alpine
+    volumes: ["./test-site:/site:ro"]
+    command: ["node","/site/server.mts"]
   worker:
-    build: .
-    env_file: .env
-    environment:
-      POSTGRES_HOST: db
-      POSTGRES_PORT: "5432"
-    depends_on:
-      - db
-      - fixtures
+    <<: *app
     restart: on-failure
+  api:
+    <<: *app
+    command: ["./node_modules/.bin/tsx","src/api.ts"]
+    ports: ["127.0.0.1:3000:3000"]
 volumes:
   postgres_data:
+  app_secrets:

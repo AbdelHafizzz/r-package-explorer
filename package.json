@@ -12,13 +12,20 @@
     "dotenv": "^18.0.10",
     "pg": "^8.23.1",
     "pg-boss": "^12.40.0",
-    "undici-types": "^8.9.0"
+    "undici-types": "^8.9.0",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "playwright-core": "1.62.1"
   },
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build:ui": "esbuild public/main.jsx --bundle --minify --outfile=public/app.js",
+    "test": "node --experimental-strip-types --test tests/*.test.mts && python3 -m unittest discover -s tests -p \"test_*.py\"",
+    "lint": "npx --yes oxlint@1.34.0 --deny correctness src scripts public/main.jsx tests test-site",
+    "typecheck": "tsc --noEmit"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": ""
+  "description": "",
+  "private": true
 }
