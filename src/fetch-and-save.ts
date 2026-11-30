@@ -1,0 +1,31 @@
+import "dotenv/config";
+import { Client } from "pg";
+
+export async function fetchPage(url: string) {
+  const response = await fetch(url);
+  const html = await response.text();
+  const fetchedAt = new Date();
+
+  const client = new Client({
+    host: process.env.POSTGRES_HOST,
+    port: Number(process.env.POSTGRES_PORT),
+    database: process.env.POSTGRES_DB,
+    user: process.env.POSTGRES_USER,
+    password: process.env.POSTGRES_PASSWORD,
+  });
+
+  await client.connect();
+
+  try {
+    const result = await client.query(
+      `INSERT INTO page_fetches (url, status_code, fetched_at, raw_html)
+       VALUES ($1, $2, $3, $4)
+       RETURNING id`,
+      [response.url, response.status, fetchedAt, html],
+    );
+
+    console.log(`Saved fetch ${result.rows[0].id} (HTTP ${response.status})`);
+  } finally {
+    await client.end();
+  }
+}
