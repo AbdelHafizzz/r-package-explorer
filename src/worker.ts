@@ -1,41 +1,40 @@
-import "dotenv/config";
-import { PgBoss } from "pg-boss";
-import { fetchPage } from "./fetch-and-save.js";
+import { hostname } from "node:os";
+import { boss,configure,pool,queue,transaction,settle,type Task } from "./store.ts";
+import { processTask } from "./crawl.ts";
+import { fetchPage } from "./fetch-and-save.ts";
 
-async function main() {
-  const boss = new PgBoss({
-    host: process.env.POSTGRES_HOST,
-    port: Number(process.env.POSTGRES_PORT),
-    database: process.env.POSTGRES_DB,
-    user: process.env.POSTGRES_USER,
-    password: process.env.POSTGRES_PASSWORD,
+async function main(){
+  await configure();
+  const id=hostname();
+  const beat=()=>pool.query("INSERT INTO workers VALUES($1,now()) ON CONFLICT(id) DO UPDATE SET seen=now()",[id]);
+  await beat();
+  const timer=setInterval(()=>beat().catch(console.error),5000);
+  await boss.createQueue("fetch-page");
+  await boss.work<{url:string}>("fetch-page",{includeMetadata:true},async ([job])=>{
+    await fetchPage(job.data.url,job.id);
+    if(new URL(job.data.url).searchParams.has("crash-demo")&&job.retryCount===0){
+      console.log("Committed before acknowledgement; kill container",id);
+      await new Promise(r=>setTimeout(r,45000));
+    }
   });
-
-  boss.on("error", console.error);
-  await boss.start();
-
-  await boss.work<{ url: string }>(
-    "fetch-page",
-    { includeMetadata: true },
-    async ([job]) => {
-      console.log(`Picked up ${job.id}, attempt ${job.retryCount + 1}`);
-      await fetchPage(job.data.url);
-
-      const isCrashDemo = new URL(job.data.url).searchParams.has("crash-demo");
-
-      if (isCrashDemo && job.retryCount === 0) {
-        console.log(
-          `Saved. You have 45 seconds to run: docker kill ${process.env.HOSTNAME}`,
-        );
-        await new Promise((resolve) => setTimeout(resolve, 45_000));
-      }
-    },
-  );
-
-  console.log("Worker is listening for fetch-page jobs.");
+  await boss.work<Task>(queue,{includeMetadata:true},async ([job])=>{
+    const t=job.data;
+    await pool.query("UPDATE frontier SET attempts=greatest(attempts,$2) WHERE job_id=$1",[t.key,job.retryCount+1]);
+    console.log("Claim",id,t.key,t.url,"attempt",job.retryCount+1);
+    try{await processTask(t);}
+    catch(e){await pool.query("UPDATE frontier SET error=$2 WHERE job_id=$1",[t.key,String(e)]);throw e;}
+  });
+  await boss.work<Task>("crawl-dead",async ([job])=>{
+    const t=job.data;
+    await transaction(async c=>{
+      const f=(await c.query("SELECT state,attempts,error FROM frontier WHERE job_id=$1",[t.key])).rows[0];
+      if(!f||f.state!=="queued")return;
+      const reason=f.error||"Worker exceeded its lease";
+      await c.query("INSERT INTO dead_jobs VALUES($1,$2,$3,$4,$5,NULL) ON CONFLICT DO NOTHING",[t.key,t.run,t.url,f.attempts,reason]);
+      await settle(c,t,"failed",reason);
+    });
+  });
+  console.log("Worker ready",id);
+  process.once("SIGTERM",async()=>{clearInterval(timer);await boss.stop();await pool.end();});
 }
-
-main().catch((error) => {
-  console.error("Worker failed:", error.message);
-  process.exitCode = 1;
-});
+main().catch(e=>{console.error(e);process.exit(1);});

@@ -1,7 +1,7 @@
 import "dotenv/config";
 import { Client } from "pg";
 
-export async function fetchPage(url: string) {
+export async function fetchPage(url: string, jobId: string | null = null) {
   const response = await fetch(url);
   const html = await response.text();
   const fetchedAt = new Date();
@@ -18,12 +18,14 @@ export async function fetchPage(url: string) {
 
   try {
     const result = await client.query(
-      `INSERT INTO page_fetches (url, status_code, fetched_at, raw_html)
-       VALUES ($1, $2, $3, $4)
+      `INSERT INTO page_fetches (url, status_code, fetched_at, raw_html, job_id)
+       VALUES ($1, $2, $3, $4, $5)
+       ON CONFLICT (job_id) DO NOTHING
        RETURNING id`,
-      [response.url, response.status, fetchedAt, html],
+      [response.url, response.status, fetchedAt, html, jobId],
     );
 
+    if (!result.rowCount) { console.log("Fetch already committed", jobId); return; }
     console.log(`Saved fetch ${result.rows[0].id} (HTTP ${response.status})`);
   } finally {
     await client.end();
