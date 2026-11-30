@@ -35,7 +35,7 @@ def final_video():
     public=evidence("public-documents"); counts={}
     for d in public:counts[d["site"]]=counts.get(d["site"],0)+1
     assert len(counts)==3 and min(counts.values())>=100 and len(bench)==3
-    startup=(ART/"startup.txt").read_text().splitlines()
+    startup=(ART/"startup.txt").read_text(encoding="utf-8-sig").splitlines()
     assert startup,"Capture startup with scripts/finish.ps1"
     chapters=[
       ("Start and sign in",["docker compose up -d --build --scale worker=2",*startup[-2:]],"The Compose command starts the database, worker containers and web application. The interface uses an authenticated session.",ART/"capture/login.png"),

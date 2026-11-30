@@ -70,7 +70,12 @@ def failures():
     ensure(len(arrivals)>=2,"Could not find both origin timestamps")
     gap=(arrivals[-1]-arrivals[0]).total_seconds()
     ensure(gap>=2.99,"Retry arrived before Retry-After")
-    save("failures.json",{"crawl":result,"dead_letters":items,"retry_after_seconds":gap})
+    permanent=next(j for j in items if j["url"].endswith("/unavailable"))
+    new_id=api("/dlq/"+permanent["id"]+"/retry",{})["id"]
+    def redriven():
+        return next((j for j in api("/dlq") if j["id"]==new_id and j["attempts"]==3),None)
+    retried=until(redriven,160,"Admin redrive did not return the permanent failure to the DLQ")
+    save("failures.json",{"crawl":result,"dead_letters":items,"retry_after_seconds":gap,"admin_redrive":retried})
     print("Verified timeout, permanent 503 and Retry-After:",round(gap,2),"seconds.",flush=True)
 def crash():
     # Scope the kill to a verified worker container in this Compose project.

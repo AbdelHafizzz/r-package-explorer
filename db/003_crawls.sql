@@ -16,7 +16,7 @@ CREATE TABLE IF NOT EXISTS pages (
  id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY, url text UNIQUE NOT NULL, site text NOT NULL,
  removed boolean NOT NULL DEFAULT false, version integer NOT NULL DEFAULT 0, hash text,
  etag text, modified text, latest_fetch bigint REFERENCES page_fetches, checked timestamptz NOT NULL DEFAULT now(),
- search_vector tsvector
+ search_text text NOT NULL DEFAULT '', search_vector tsvector
 );
 CREATE INDEX IF NOT EXISTS pages_fts ON pages USING gin(search_vector);
 CREATE TABLE IF NOT EXISTS versions (

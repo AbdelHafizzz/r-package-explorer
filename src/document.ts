@@ -37,3 +37,12 @@ export function extract(html: string, url: string): Promise<Content> {
     }));
   });
 }
+export function searchableText(doc: Content): string {
+  const values: unknown[] = [doc.title, ...Object.values(doc.fields)];
+  for (const block of doc.blocks) {
+    if (typeof block.text === "string") values.push(block.text);
+    if (Array.isArray(block.items)) values.push(...block.items);
+    if (Array.isArray(block.rows)) values.push(...block.rows.flat());
+  }
+  return values.filter(v => typeof v === "string").join(" ");
+}

@@ -1,7 +1,7 @@
 import { type PoolClient } from "pg";
 import { cleanURL, pool, sites, schedule, settle, transaction, type Task } from "./store.ts";
 import { Blocked, getPage } from "./network.ts";
-import { extract, contentHash, type Content } from "./document.ts";
+import { extract, contentHash, searchableText, type Content } from "./document.ts";
 export async function processTask(t: Task) {
   const task = (await pool.query("SELECT f.state,r.mode FROM frontier f JOIN runs r ON r.id=f.run_id WHERE f.job_id=$1", [t.key])).rows[0];
   if (!task || task.state !== "queued") return;
@@ -73,5 +73,5 @@ async function saveVersion(c: PoolClient, t: Task, doc: Content, raw: string, he
   if (p.hash !== hash) {
     await c.query("INSERT INTO versions(page_id,version,raw_id,title,blocks,fields,links,hash) VALUES($1,$2,$3,$4,$5,$6,$7,$8)", [p.id, version, raw, doc.title, JSON.stringify(doc.blocks), doc.fields, JSON.stringify(doc.links), hash]);
   }
-  await c.query(`UPDATE pages SET version=$2,hash=$3,etag=$4,modified=$5,search_vector=to_tsvector('simple',$6) WHERE id=$1`, [p.id, version, hash, headers.get("etag"), headers.get("last-modified"), doc.title + " " + JSON.stringify(doc.blocks) + " " + Object.values(doc.fields).join(" ")]);
+  await c.query(`UPDATE pages SET version=$2,hash=$3,etag=$4,modified=$5,search_text=$6,search_vector=to_tsvector('simple',$6) WHERE id=$1`, [p.id, version, hash, headers.get("etag"), headers.get("last-modified"), searchableText(doc)]);
 }

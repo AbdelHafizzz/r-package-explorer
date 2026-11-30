@@ -51,7 +51,7 @@ async function main() {
   console.log("Worker ready", id);
   process.once("SIGTERM", async () => {
     clearInterval(timer);
-    await pool.query("DELETE FROM workers WHERE id=$1",[id]).catch(console.error);
+    await pool.query("DELETE FROM workers WHERE id=$1", [id]).catch(console.error);
     await boss.stop();
     await pool.end();
   });

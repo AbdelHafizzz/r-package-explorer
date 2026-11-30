@@ -176,7 +176,7 @@ async function handle(req: IncomingMessage, res: ServerResponse) {
     if (!query) return send(res, {
       error: "Enter a keyword"
     }, 400);
-    const result = await pool.query(`SELECT p.id,p.site,p.url,v.title,p.version,ts_headline('simple',v.title||' '||v.blocks::text,q,
+    const result = await pool.query(`SELECT p.id,p.site,p.url,v.title,p.version,ts_headline('simple',p.search_text,q,
        'StartSel=[[,StopSel=]],MaxWords=28,MinWords=8') AS snippet FROM pages p JOIN versions v ON (v.page_id,v.version)=(p.id,p.version)
        CROSS JOIN websearch_to_tsquery('simple',$4) AS terms(q) ${filter} AND p.search_vector @@ q ORDER BY ts_rank(p.search_vector,q) DESC,p.id LIMIT $2 OFFSET $3`, [...args, query]);
     return send(res, result.rows);

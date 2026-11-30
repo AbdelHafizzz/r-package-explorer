@@ -9,8 +9,8 @@ export async function requestSlot(host: string, gap: number) {
   while (true) {
     const wait = await transaction(async c => {
       await c.query("INSERT INTO hosts(host) VALUES($1) ON CONFLICT DO NOTHING", [host]);
-      const result = await c.query("SELECT next_at FROM hosts WHERE host=$1 FOR UPDATE", [host]);
-      const delta = await c.query("SELECT ceil(extract(epoch FROM ($1::timestamptz-clock_timestamp()))*1000)::int AS ms", [result.rows[0].next_at]);
+      await c.query("SELECT host FROM hosts WHERE host=$1 FOR UPDATE", [host]);
+      const delta = await c.query("SELECT ceil(extract(epoch FROM (next_at-clock_timestamp()))*1000)::bigint AS ms FROM hosts WHERE host=$1", [host]);
       if (delta.rows[0].ms > 0) return Number(delta.rows[0].ms);
       await c.query("UPDATE hosts SET next_at=clock_timestamp()+$2*interval '1 millisecond' WHERE host=$1", [host, gap]);
       return 0;

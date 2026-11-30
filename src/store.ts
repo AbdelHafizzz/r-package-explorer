@@ -1,5 +1,6 @@
 import "dotenv/config";
 import { randomUUID } from "node:crypto";
+import { cleanURL } from "./urls.ts";
 import { Pool, type PoolClient } from "pg";
 import { PgBoss } from "pg-boss";
 import { readFile } from "node:fs/promises";
@@ -79,7 +80,9 @@ export async function schedule(c: PoolClient, run: string, s: Site, links: strin
   const r = (await c.query("SELECT max_depth,max_pages FROM runs WHERE id=$1 FOR UPDATE", [run])).rows[0];
   if (depth > r.max_depth) return;
   let slots = r.max_pages - Number((await c.query("SELECT count(*) FROM frontier WHERE run_id=$1", [run])).rows[0].count);
-  for (const url of new Set(links)) {
+  for (const link of new Set(links)) {
+    const url = cleanURL(link, s.seed);
+    if (!url) continue;
     if (slots <= 0) break;
     if (!scoped(url, s)) continue;
     const key = randomUUID();
