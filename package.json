@@ -27,5 +27,6 @@
   "author": "",
   "license": "ISC",
   "description": "",
-  "private": true
+  "private": true,
+  "type": "module"
 }

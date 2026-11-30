@@ -4,3 +4,8 @@ __pycache__/
 artifacts/
 *.log
 .git
+
+docs/*.mp4
+docs/*.pdf
+samples/
+*.bundle

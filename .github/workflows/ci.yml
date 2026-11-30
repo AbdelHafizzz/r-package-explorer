@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: docker compose build
+      - run: docker compose --profile media build
       - run: docker compose run --rm --no-deps worker npm run lint
       - run: docker compose run --rm --no-deps worker npm run typecheck
       - run: docker compose run --rm --no-deps worker npm test

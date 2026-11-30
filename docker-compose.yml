@@ -63,6 +63,13 @@ services:
     <<: *app
     command: ["./node_modules/.bin/tsx","src/api.ts"]
     ports: ["127.0.0.1:3000:3000"]
+  media:
+    profiles: ["media"]
+    build:
+      context: .
+      dockerfile: scripts/media.Dockerfile
+    volumes:
+      - ./artifacts:/app/artifacts
 volumes:
   postgres_data:
   app_secrets:

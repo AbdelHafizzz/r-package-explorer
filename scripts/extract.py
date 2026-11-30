@@ -10,6 +10,7 @@ def text(element):
 
 def extract(source, url):
     tree = html.document_fromstring(source or "<html/>")
+    anchors = [(a.get("href"),text(a)) for a in tree.xpath('//a[@href]')]
     for node in tree.xpath('//script|//style|//nav|//footer|//aside|//noscript|//header|//*[@role="navigation" or @role="banner" or @aria-label="Advertisement"]|//*[contains(concat(" ",normalize-space(@class)," ")," ad ")]'):
         if node.getparent() is not None:
             node.drop_tree()
@@ -35,11 +36,14 @@ def extract(source, url):
         value=text(node)
         matched=re.fullmatch(r"(Fabric weight|Wholesale price|Material|SKU):\s*(.+)",value,re.I)
         if matched: fields[matched[1].lower()]=matched[2]
-    for a in tree.xpath('//a[@href]'):
-        try: target=urljoin(url,a.get('href'))
+    for href, label in anchors:
+        try: target=urljoin(url,href)
         except ValueError: continue
         if urlsplit(target).scheme in ('http','https'):
-            links.append({"target":target,"text":text(a)})
+            links.append({"target":target,"text":label})
+    for selector,key in [("//*[contains(concat(' ',normalize-space(@class),' '),' price ')]","price"),("//*[contains(concat(' ',normalize-space(@class),' '),' sku ')]","sku")]:
+        matches=tree.xpath(selector)
+        if matches and key not in fields: fields[key]=text(matches[0])
     if not title or not blocks: raise ValueError("Expected a title and at least one content block")
     return {"title":title,"blocks":blocks,"fields":fields,"links":links}
 

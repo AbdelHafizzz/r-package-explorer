@@ -1,3 +1,4 @@
+ALTER TABLE page_fetches ADD COLUMN IF NOT EXISTS rendered_html text;
 CREATE TABLE IF NOT EXISTS runs (
  id uuid PRIMARY KEY, site text NOT NULL, mode text NOT NULL CHECK(mode IN ('full','incremental')),
  started_at timestamptz NOT NULL DEFAULT now(), finished_at timestamptz, max_pages integer NOT NULL, max_depth integer NOT NULL
@@ -25,3 +26,8 @@ CREATE TABLE IF NOT EXISTS versions (
 );
 CREATE TABLE IF NOT EXISTS sessions(token_hash text PRIMARY KEY, role text NOT NULL, expires timestamptz NOT NULL);
 CREATE TABLE IF NOT EXISTS dead_jobs(id uuid PRIMARY KEY, run_id uuid REFERENCES runs,url text NOT NULL, attempts integer NOT NULL,error text NOT NULL,retried_at timestamptz);
+ALTER TABLE versions ADD CONSTRAINT version_payload_valid CHECK (
+ version > 0 AND length(trim(title)) > 0 AND length(hash) = 64
+ AND jsonb_typeof(blocks) = 'array' AND jsonb_array_length(blocks) > 0
+ AND jsonb_typeof(fields) = 'object' AND jsonb_typeof(links) = 'array'
+);
