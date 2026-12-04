@@ -9,3 +9,5 @@ docs/*.mp4
 docs/*.pdf
 samples/
 *.bundle
+.npm-cache/
+tmp/

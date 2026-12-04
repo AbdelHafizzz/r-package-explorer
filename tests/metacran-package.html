@@ -1,0 +1,522 @@
+<!---- -*- mode: html -*-  --->
+
+<!doctype html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7" lang=""> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8" lang=""> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9" lang=""> <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js" lang=""> <!--<![endif]-->
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+        <title>
+	  
+	    a11yShiny @ METACRAN
+	  
+	</title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet"
+	      href="//maxcdn.bootstrapcdn.com/font-awesome/4.3.0/css/font-awesome.min.css">
+	<link rel="apple-touch-icon" sizes="57x57" href="/apple-touch-icon-57x57.png">
+	<link rel="apple-touch-icon" sizes="60x60" href="/apple-touch-icon-60x60.png">
+	<link rel="apple-touch-icon" sizes="72x72" href="/apple-touch-icon-72x72.png">
+	<link rel="apple-touch-icon" sizes="76x76" href="/apple-touch-icon-76x76.png">
+	<link rel="apple-touch-icon" sizes="114x114" href="/apple-touch-icon-114x114.png">
+	<link rel="apple-touch-icon" sizes="120x120" href="/apple-touch-icon-120x120.png">
+	<link rel="apple-touch-icon" sizes="144x144" href="/apple-touch-icon-144x144.png">
+	<link rel="apple-touch-icon" sizes="152x152" href="/apple-touch-icon-152x152.png">
+	<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon-180x180.png">
+	<link rel="icon" type="image/png" href="/favicon-32x32.png" sizes="32x32">
+	<link rel="icon" type="image/png" href="/android-chrome-192x192.png" sizes="192x192">
+	<link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96">
+	<link rel="icon" type="image/png" href="/favicon-16x16.png" sizes="16x16">
+	<link rel="manifest" href="/manifest.json">
+	<meta name="msapplication-TileColor" content="#ffc40d">
+	<meta name="msapplication-TileImage" content="/mstile-144x144.png">
+	<meta name="theme-color" content="#ffffff">
+
+        <link rel="stylesheet" href="/css/bootstrap.min.css">
+        <style>
+            body {
+                padding-top: 50px;
+                padding-bottom: 20px;
+            }
+        </style>
+        <link rel="stylesheet" href="/css/bootstrap-theme.min.css">
+        <link rel="stylesheet" href="/css/main.css">
+        <link rel="stylesheet" href="/stylesheets/style.css">
+
+        <script src="/js/vendor/modernizr-2.8.3-respond-1.4.2.min.js"></script>
+    </head>
+    <body>
+        <!--[if lt IE 8]>
+            <p class="browserupgrade">You are using an <strong>outdated</strong> browser. Please <a href="http://browsehappy.com/">upgrade your browser</a> to improve your experience.</p>
+        <![endif]-->
+
+<!---- -*- mode: html -*-  --->
+
+    <nav class="navbar navbar-fixed-top navbar-inverse">
+      <div class="container wide-container">
+        <div class="navbar-header">
+          <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar" aria-expanded="false" aria-controls="navbar">
+            <span class="sr-only">Toggle navigation</span>
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+          </button>
+          <a class="navbar-brand" href="/">METACRAN</a>
+        </div>
+        <div id="navbar" class="collapse navbar-collapse">
+
+          <ul class="nav navbar-nav">
+            <li class="dropdown">
+              <a href="" class="dropdown-toggle" data-toggle="dropdown"
+		 role="button" aria-expanded="false">Packages
+		<span class="caret"></span></a>
+              <ul class="dropdown-menu" role="menu">
+		<li><a href="/pkglist">All packages</a></li>
+		<li class="divider"></li>
+		<li><a href="/downloaded">Most downloaded</a></li>
+		<li><a href="/trending">Trending this week</a></li>
+		<li><a href="/depended">Most depended upon</a></li>
+		<li><a href="/recent">Recently updated</a></li>
+              </ul>
+            </li>
+	    <li><a href="/maint">Authors</a></li>
+	    <li class="dropdown">
+	      <a href="" class="dropdown-toggle" data-toggle="dropdown"
+		 role="button" aria-expanded="false">Services
+		<span class="caret"></span></a>
+	      <ul class="dropdown-menu" role="menu">
+		<li><a href="/services#github">CRAN @ GitHub</a></li>
+		<li><a href="/services#badges">Badges</a></li>
+		<li><a href="/services#api">API</a></li>
+		<li><a href="/services#crandb">Package database</a></li>
+		<li><a href="/services#search">Package search</a></li>
+		<li><a href="/services#cranlogs">Download summaries</a></li>
+		<li><a href="/services#rbuilder">R package builder</a></li>
+	      </ul>
+	    </li>
+	    <li><a href="/about">About</a></li>
+          </ul>
+	  <ul class="nav navbar-nav navbar-right">
+	    <li><form class="navbar-form navbar-left" role="search" action="/search.html">
+		<div class="input-group">
+		  <input type="text" class="form-control input"
+			 id="cran-input" autofocus="autofocus"
+			 placeholder="Search for packages"
+			 name="q" size="45">
+		  <div class="input-group-btn">
+                    <button class="btn btn-default" type="submit">
+		      <span class="glyphicon glyphicon-search" aria-hidden="true"></span>
+		    </button>
+		  </div>
+		</div>
+	      </form>
+	  </ul>
+        </div><!-- /.nav-collapse -->
+      </div><!-- /.container -->
+    </nav><!-- /.navbar -->
+
+
+<div class="container package-page">
+  <div class="row">
+
+    <div class="col-md-8 package-main">
+      <div class="page-header">
+	<div class="btn-toolbar pull-right pkg-icons">
+	  <div class="btn-group" role="tab-list">
+	    <a href="#README" aria-control="README" role="tab"
+	       data-toggle="tab" class="btn btn-default"
+	       title="Package page">
+	      <i class="fa fa-lg fa-home"></i>
+	    </a>
+	    <a href="#Manual" aria-control="Manual" role="tab"
+	       data-toggle="tab" class="btn btn-default"
+	       title="Reference manual">
+	      <i class="fa fa-lg fa-book"></i>
+	    </a>
+	  </div>
+	</div>
+	<h1 class="package-name-title">a11yShiny</h1>
+      </div>
+
+      <div class="tab-content">
+	<div role="tabpanel" class="tab-pane fade in active" id="README">
+	  <div>
+	    <h1>Accessibility Enhancements to Popular R Shiny Functions</h1>
+	    <p class="lead">Accessible wrappers for popular 'shiny' UI components, enforcing
+ARIA attributes and structural requirements in line with BITV 2.0
+(Barrierefreie-Informationstechnik-Verordnung) and WCAG 2.1 AA.
+Covers action buttons, text and select inputs, fluid page layouts with
+HTML landmarks and skip links, 'DT' data tables, and bar and line
+graphs from 'ggplot2'. Components validate label presence, expose
+keyboard-accessible ARIA states, and provide a high-contrast toggle.
+This package was developed by d-fine GmbH on behalf of the German
+Federal Ministry of Research, Technology and Space (BMFTR).</p>
+	    <hr>
+	  </div>
+	  <div id="readme">
+	    
+	    <h1>a11yShiny</h1>
+
+<p><a href="https://interoperable-europe.ec.europa.eu/collection/eupl/eupl-text-eupl-12"><img src="https://img.shields.io/badge/license-EUPL--1.2-blue" alt="EUPL-1.2" /></a>
+<a href="https://cran.r-project.org/"><img src="https://img.shields.io/badge/R-%E2%89%A5%204.1-blue" alt="R version" /></a></p>
+
+<p>Accessible wrappers for popular R <a href="https://shiny.posit.co/">Shiny</a> UI components, enforcing ARIA attributes and structural requirements in line with <a href="https://www.barrierefreiheit-dienstekonsolidierung.bund.de/Webs/PB/DE/gesetze-und-richtlinien/bitv2-0/bitv2-0-node.html">BITV 2.0</a> and WCAG 2.1 AA.</p>
+<h2>Installation</h2>
+<p>Install the package directly from GitLab:</p>
+<pre><code>install.packages("devtools")
+devtools::install_git("https://gitlab.opencode.de/bmbf/datenlabor/barrierefrei-r.git")
+</code></pre>
+<p>Alternatively, clone the repository and use <a href="https://rstudio.github.io/renv/">renv</a> for reproducible dependency management:</p>
+<pre><code># Set your working directory to the package root
+setwd("path/to/barrierefrei-r")
+
+renv::init()
+renv::install(".")
+renv::snapshot()
+</code></pre>
+<h2>Getting Started</h2>
+<p>Load the package and replace standard Shiny UI functions with their accessible counterparts:</p>
+<pre><code>library(a11yShiny)
+
+ui &lt;- a11y_fluidPage(
+  lang = "de",
+  title = "Accessible Demo",
+  a11y_fluidRow(
+    a11y_column(6, a11y_actionButton("go", label = "Go!")),
+    a11y_column(6, a11y_selectInput("sel", label = "Choose", choices = 1:3))
+  )
+)
+</code></pre>
+<p>For accessible DataTables and basic line/bar charts:</p>
+<pre><code>output$tbl &lt;- a11y_renderDataTable({ head(iris, 10) }, lang = "de")
+
+output$plt &lt;- renderPlotly({
+  p &lt;- a11y_ggplot2_line(data = iris, x = ~Species, y = ~Sepal.Length)
+  plotly::ggplotly(p)
+})
+</code></pre>
+<p>A full demo app is included in the package:</p>
+<pre><code>shiny::runApp(system.file("examples", "demo", "app.R", package = "a11yShiny"))
+</code></pre>
+<p>For detailed documentation on each function, see the package reference (<code>?a11y_fluidPage</code>, <code>?a11y_actionButton</code>, etc.) and the examples in <code>inst/examples/</code>.</p>
+<h2>Core Functions &amp; Accessibility Features</h2>
+<h3>Layout &amp; Structure</h3>
+<h4><strong>a11y_fluidPage, a11y_fluidRow, a11y_column:</strong></h4>
+<p>Wrappers for fluidPage(), fluidRow() and column().</p>
+<ul>
+<li>Sets and validates <code>&lt;title&gt;</code> title, <code>&lt;lang&gt;</code> language, and unique <code>&lt;main&gt;</code> landmark.</li>
+<li>Ensures flexible layout with classes <code>.a11y-flow</code>, <code>.a11y-row</code>, <code>.a11y-col</code> and optional header/nav/footer.</li>
+<li>Ensures that only a11y_columns are used within a11y_fluidRow() (not the standard shiny <code>column()</code> function).</li>
+<li>Validates sum of column widths and offset (12) and single column width and offset (1–12) within a11y_fluidRow() (only for direct children columns).</li>
+<li>Warnings if nested fluidRows are detected because it can potentially create problems for keyboard users.</li>
+<li>Optional aria-labels can be added.</li>
+<li><strong>BITV 2.0 Criteria:</strong> <em>9.2.4.2, 9.3.1.1, 9.2.4.1, 9.1.4.10, 9.1.3.4, 9.1.4.4</em></li>
+<li><strong>Limitations:</strong> Heading levels/order (<code>&lt;h1&gt;</code>, <code>&lt;h2&gt;</code>, ...) is not enforced. No validation of meanigful (ARIA) text label (<em>9.2.4.6</em>). If nested fluidRows are used seamless keyboard navigation is not guaranteed (<em>9.2.1.1</em>)</li>
+</ul>
+<hr />
+<h3>Inputs</h3>
+<h4><strong>a11y_actionButton</strong></h4>
+<p>Wrapper for actionButton().</p>
+<ul>
+<li>Sets and validates visible label or non-visible aria-label.</li>
+<li>Sets and validates aria-label for icon-only buttons for screenreader users.</li>
+<li>Ensures clear contrast and focus styling with class <code>.a11y-btn</code>.</li>
+<li><strong>BITV 2.0 Criteria:</strong> <em>9.1.1.1a, 9.1.4.1, 9.1.4.11, 9.1.4.3, 9.2.1.1, 9.2.4.7, 9.2.5.3, 9.4.1.2</em></li>
+<li><strong>Limitations:</strong> No validation of meanigful text label (<em>9.2.4.6</em>).</li>
+</ul>
+<h4><strong>a11y_selectInput(), a11y_numericInput(), a11y_textInput, a11y_dateInput, a11y_radioButtons</strong></h4>
+<p>Wrapper for selectInput(), numericInput(), textInput(), dateInput() and radioButtons().</p>
+<ul>
+<li>Sets and validates visible label.</li>
+<li>Optional headline marking (aria-level) can be added (1-6 for <code>&lt;h1&gt;</code>-<code>&lt;h6&gt;</code>).</li>
+<li>Optional helping description (aria-describedby) can be added - either reference an existing text (via ID) or add a non-visible text which only Screenreaders can read (via class <code>.a11y-sr-only</code>).</li>
+<li>Ensures clear contrast and focus styling with classes <code>.a11y-select</code>, <code>.a11y-numeric</code>, <code>.a11y-text</code>, <code>.a11y-date</code> and <code>.a11y-radio</code>.</li>
+<li><strong>BITV 2.0 Criteria:</strong> <em>9.3.3.2, 9.1.3.1a, 9.1.3.1h, 9.1.4.1, 9.1.3.2, 9.1.4.3, 9.1.4.11, 9.1.4.13, 9.2.1.1, 9.2.4.7, 9.2.5.3, 9.4.1.2</em></li>
+<li><strong>Limitations:</strong> No validation of correct headline order (<em>9.1.3.1a</em>), meanigful text label (<em>9.2.4.6</em>). Semantic groupings of combined input elements is not covered.</li>
+</ul>
+<h4><strong>a11y_textButtonGroup()</strong></h4>
+<p>Composite wrapper combining a labeled text input and an action button (e. g. for a search bar with button).</p>
+<ul>
+<li>Internally uses <code>a11y_textInput()</code> and <code>a11y_actionButton()</code> with their validations and CSS focus styling.</li>
+<li>Adds <code>aria-controls</code> to the button, by default pointing to the text input ID (configurable), so assistive technologies understand which control is affected by the button.</li>
+<li>Optional helping description (aria-describedby) can be added - either reference an existing text (via ID) or add a non-visible text which only Screenreaders can read (via class <code>.a11y-sr-only</code>).</li>
+<li>Supports different layout modes (e.g. inline vs. stacked) via <code>.a11y-text-action-group</code> and modifier classes.</li>
+<li>Each inner element has its own ID and can be addressed separately in server logic and UI.</li>
+<li><strong>BITV 2.0 Criteria:</strong> <em>9.1.1.1a, 9.1.3.1a, 9.1.3.1h, 9.1.3.2, 9.1.4.1, 9.1.4.3, 9.1.4.11, 9.2.1.1, 9.2.4.7, 9.2.5.3, 9.3.3.2, 9.4.1.2</em></li>
+<li><strong>Limitations:</strong> No automatic validation of semantic button text or the precise semantics of aria-controls (<em>9.2.4.6</em>). Correct wiring between button and controlled element remains responsibility of the user.</li>
+</ul>
+<h4><strong>a11y_textInputsGroup()</strong></h4>
+<p>Wrapper for a group of related textInput elements inside a <code>&lt;fieldset&gt;</code> with <code>&lt;legend&gt;</code> (e.g. address fields, date components, grouped inputs).</p>
+<ul>
+<li>Renders a <code>&lt;fieldset&gt;</code> with a visible <code>&lt;legend&gt;</code> as group label and marks it with <code>role="group"</code> and <code>aria-labelledby</code> to the legend.</li>
+<li>Each inner text input:
+<ul>
+<li>Sets and validates visible label.</li>
+<li>Optional headline marking (aria-level) can be added (1-6 for <code>&lt;h1&gt;</code>-<code>&lt;h6&gt;</code>).</li>
+<li>Optional helping description (aria-describedby) can be added - either reference an existing text (via ID) or add a non-visible text which only Screenreaders can read (via class <code>.a11y-sr-only</code>).</li>
+<li>Ensures clear contrast and focus styling with class <code>.a11y-text</code>.</li>
+</ul>
+</li>
+<li><strong>BITV 2.0 Criteria:</strong> <em>9.1.3.1a, 9.1.3.1h, 9.1.3.2, 9.1.4.1, 9.1.4.3, 9.2.1.1, 9.2.4.7, 9.2.5.3, 9.3.3.2, 9.4.1.2</em></li>
+<li><strong>Limitations:</strong> No validation of the semantic correctness of group labels or titles; it only enforces that an accessible name is present. Logical grouping and content semantics must be chosen by the user.</li>
+</ul>
+<hr />
+<h3>Tables</h3>
+<h4><strong>a11y_renderDataTable()</strong></h4>
+<p>Wrapper for renderDataTable().</p>
+<ul>
+<li>Sets and validates language (supports German and English by default).</li>
+<li>Optional language can be set (other than de/en) via dt_language file internationalization.</li>
+<li>Warnings if non-accessible "Copy", "Pdf" and "Print" export functions are used.</li>
+<li>Warnings if non-accessible dataTable filter in numeric columns are used.</li>
+<li>Sets KeyTab keyboard navigation as default.</li>
+<li>Optional clear contrast and focus styling with the class <code>.a11y-dt</code>: To enable CSS style, wrap dataTableOutput() in a div with a custom class, e.g.:</li>
+</ul>
+<pre><code>div(class = "a11y-dt", DT::dataTableOutput("mytable"))
+</code></pre>
+<ul>
+<li><strong>BITV 2.0 Criteria:</strong> <em>9.3.1.2, 9.1.3.1e, 9.2.4.7, 9.1.4.3, 9.1.3.4, 9.1.4.4</em></li>
+<li><strong>Limitations:</strong> DataTable can adapt to different screen sizes (smaller displays, mobile) only via horizontal scrolling (<em>9.1.4.10</em>). Setting a language attribute (lang) or other ARIA attributes around the DataTable is not reliably possible using a wrapper because after rendering the JavaScript/widget binding replaces or overwrites some attributes and may reset or remove classes/IDs/ARIA attributes - it must be set individually by the user if it differs from the language in the body (<em>9.3.1.2</em>).</li>
+</ul>
+<hr />
+<h3>Charts</h3>
+<p>A generic wrapper for ggplot2/ggplotly charts is <strong>not recommended</strong> due to low flexibility and high risk of errors.
+Several approaches for accessible diagram wrappers were evaluated, but due to limitations, only the first option was implemented in this package as a minimal example:</p>
+<ol>
+<li><strong>Minimal ggplot2 Wrapper per Chart Type</strong> which can be manipulated afterwards (see <code>a11y_ggplot2_bar/line</code>).
+<strong>Limitation:</strong> Must be created for every chart type; user modifications after the wrapper can impair accessibility.</li>
+<li><strong>Full Chart Wrapper with Internal ggplotly Conversion</strong> which create a complete interactive chart.
+<strong>Limitation:</strong> Most accessible, but least flexible -- only practical for fixed chart formats.</li>
+<li><strong>Generic ggplotly Wrapper</strong> which patches accessibility features into a ggplot2 object after creation.
+<strong>Limitation:</strong> Messy and error-prone; post-hoc changes often fail as ggplotly may not reliably map all properties.</li>
+<li><strong>A wrapper for plotlyOutput</strong> which adds landmarks and ARIA attributes (aria-describedby).
+<strong>Limitation:</strong> plotlyOutput first renders a simple DIV placeholder in the UI, but after rendering the JavaScript/widget binding replaces or overwrites some attributes and may reset or remove classes/IDs/ARIA attributes; the attribute is not always guaranteed to be visible in the finished DOM tree. It must be set individually by the user.</li>
+</ol>
+<p>Support for pattern fills, certain ARIA attributes, or colorblind-friendly mapping is always limited by ggplot2/plotly's underlying capabilities and design. Instead users should follow accessibility guidelines for charts.
+<strong>Best practice:</strong>
+Users should</p>
+<ul>
+<li>use high-contrast palettes, distinct markers for different groups/lines, outlines for bars, clear labeling,</li>
+<li>add additional labels, descriptions, and helper texts accessible for keyboards and screenreaders.</li>
+</ul>
+<h4><strong>a11y_ggplot2_line() / a11y_ggplot2_bar()</strong></h4>
+<p>Minimal wrapper for ggplot2() for a multi-line and simple bar chart.</p>
+<ul>
+<li>Pre-set accessible color palette (3:1 contrast to white) and warning if user overwrites color palette.</li>
+<li>Pre-set markers (line) and black outline (bar).</li>
+<li>Optional setting of legend title (which prevents legend title duplication due to marker and color legend).</li>
+<li>Wrapper can be flexibly adjusted with ggplot2 (see example in <code>inst/examples/demo/app.R</code>).</li>
+<li><strong>BITV 2.0 Criteria:</strong> <em>9.1.4.1, 9.1.4.11</em></li>
+<li><strong>Limitations:</strong>
+<ul>
+<li>ARIA/landmark features for charts must be set via JS or on container level.</li>
+<li>Minimal wrapper for each chart type needed; modifying chart after wrapper may impair accessibility.</li>
+<li>No wrapper can guarantee full accessibility once plots are heavily adapted post-hoc.</li>
+</ul>
+</li>
+</ul>
+<hr />
+<h3>High-contrast mode</h3>
+<p>Wrapper for a global high-contrast mode toggle button.</p>
+<ul>
+<li>Renders a clearly emphasized high-contrast button with its <strong>own strong contrast style</strong>, independent of whether high-contrast mode is active.</li>
+<li>On click it toggles the <code>high-contrast</code> class on the <code>&lt;body&gt;</code> element: All standard Shiny buttons, form controls and dataTable controls switch to a high-contrast style (inverted colors, clear borders and focus outline)</li>
+<li>Sets and updates <code>aria-pressed="true"/"false"</code> on the button so screen readers can understand the toggle state.</li>
+<li>Internally uses <code>a11y_actionButton()</code> and inherits its validation.</li>
+<li>Receives an additional class <code>.a11y-high-contrast-toggle</code> that the JS and CSS high-contrast styling are attached to.</li>
+<li><strong>BITV 2.0 Criteria:</strong> <em>9.1.4.1, 9.1.4.3, 9.1.4.11, 9.2.4.7</em></li>
+<li><strong>Limitations:</strong> High-contrast mode is applied globally via a CSS class on . Components with heavily customized styles may need additional adjustments to ensure sufficient contrast and visible focus states in high-contrast mode.</li>
+</ul>
+<hr />
+<h3>Utility Functions</h3>
+<ul>
+<li><strong>add_aria, add_aria_inside, find_html_tags, find_direct_children_without_class, is_nonblank_string</strong>
+<ul>
+<li>Utility functions to add ARIA attributes and search tags for custom accessibility patterns.</li>
+</ul>
+</li>
+</ul>
+<h2>Known Limitations</h2>
+<p>Limitations are mainly library-dependent. Some specific capabilities (modal copy dialogs, responsive DT layouts, numeric DT filters, chart tooltips) cannot yet be made fully accessible through wrappers alone. Always test your outputs with accessibility auditing tools (see below).</p>
+<h2>Getting Help</h2>
+<ul>
+<li>For bug reports, please use the <a href="https://gitlab.opencode.de/bmbf/datenlabor/barrierefrei-r/-/issues">issue tracker</a>.</li>
+<li>For accessibility testing, the following tools are recommended:
+<ul>
+<li><a href="https://bitvtest.de/test-methodik/web/werkzeugliste#tablesbm">BITV Test Toolkit</a></li>
+<li><a href="https://wave.webaim.org/">WAVE Evaluation Tool</a></li>
+<li><a href="https://addons.mozilla.org/de/firefox/addon/web-developer/">Firefox Web Developer Add-on</a></li>
+<li><a href="https://chromewebstore.google.com/detail/lighthouse/blipmdconlkpinefehnmjammfjpmpbjk?hl=de">Chrome Lighthouse</a></li>
+</ul>
+</li>
+</ul>
+<h2>Contributing</h2>
+<p>Contributions to <strong>a11yShiny</strong> are welcome. Please open an issue or submit a merge request on the <a href="https://gitlab.opencode.de/bmbf/datenlabor/barrierefrei-r">GitLab repository</a>.</p>
+<h2>License</h2>
+<p>a11yShiny is licensed under the European Union Public Licence (EUPL) v1.2.</p>
+<h2>R Version Support</h2>
+<p>a11yShiny requires R &gt;= 4.1.</p>
+
+	    
+	  </div>
+	</div>
+
+	<div role="tabpanel" class="tab-pane fade in" id="Manual">
+	  <h1>Reference manual</h1>
+	  <object
+	     data="https://cran.rstudio.com/web/packages/a11yShiny/a11yShiny.pdf#view=FitH"
+             type="application/pdf" width="100%"
+             height="100%" border="0">
+            <p>It appears you don't have a PDF plugin for this browser. You can
+              <a href="http://cran.rstudio.com/web/packages/a11yShiny/a11yShiny.pdf">
+                click here to download the reference manual.</a></p>
+          </object>
+	</div>
+
+      </div>
+    </div>
+
+<!-------------------------- --------------------------------------->
+
+    <div class="col-md-4 package-sidebar">
+      <div class="install-package">
+	<span class="glyphicon glyphicon-download-alt"
+	      aria-hidden="true"></span>
+	install.packages("a11yShiny")
+      </div>
+      <hr>
+      <p><a href="https://github.com/cran/a11yShiny/commits">
+	  <strong>0.1.4</strong>
+	</a> by <strong><a href="/maint/datenlabor@bmftr.bund.de">
+	    Jan Liebnitzky</a></strong>, 6 months ago</p>
+      <hr>
+
+      <p><strong> <a href='https://gitlab.opencode.de/bmbf/datenlabor/barrierefrei-r'>https://gitlab.opencode.de/bmbf/datenlabor/barrierefrei-r</a></strong></p><hr>
+
+      
+        <p><strong>Report a bug at</strong>  <a href='https://gitlab.opencode.de/bmbf/datenlabor/barrierefrei-r/-/issues'>https://gitlab.opencode.de/bmbf/datenlabor/barrierefrei-r/-/issues</a></p><hr>
+      
+
+      <p><strong>Browse source code at</strong>
+	<a href="https://github.com/cran/a11yShiny">
+	  https://github.com/cran/a11yShiny
+	</a>
+      </p>
+      <hr>
+
+      <p><strong>Authors:</strong>
+	
+	  
+	    Jan Liebnitzky [aut, cre]
+	      
+              
+	   
+	
+
+      </p>
+      <hr>
+
+      <p>
+	<strong>Documentation:</strong>
+	<a href="https://cran.rstudio.com/web/packages/a11yShiny/a11yShiny.pdf">
+	  &nbsp; PDF Manual
+	  &nbsp; <span class="glyphicon glyphicon-link" aria-hidden="true"></span>
+	</a><br>
+      </p>
+      <hr>
+
+      <p><strong>EUPL-1.2</strong>
+	license</p><hr>
+      
+        <p><strong>Imports</strong> <a href="/pkg/shiny">shiny</a>, <a href="/pkg/htmltools">htmltools</a>, <a href="/pkg/DT">DT</a>, <a href="/pkg/ggplot2">ggplot2</a>, <a href="/pkg/rlang">rlang</a></p>
+      
+      
+      
+        <p><strong>Suggests</strong> <a href="/pkg/devtools">devtools</a>, <a href="/pkg/covr">covr</a>, <a href="/pkg/knitr">knitr</a>, <a href="/pkg/rmarkdown">rmarkdown</a>, <a href="/pkg/bslib">bslib</a>, <a href="/pkg/testthat">testthat</a></p>
+      
+      
+      
+
+      
+
+      
+
+      <hr>
+      <p><a href="http://cran.rstudio.com/web/packages/a11yShiny">
+         See at CRAN</a></p>
+
+    </div>
+
+  </div>
+</div>
+
+<!-- Place this tag right after the last button or just before your close body tag. -->
+
+
+<!---- -*- mode: html -*-  --->
+
+<div class="container wide-container bottom-links">
+  <hr>
+  <div class="row">
+    <div class="col-md-3">
+      <h3>R links</h3>
+      <a href="http://www.r-project.org"><h4>R homepage</h4></a>
+      <a href="http://cran.r-project.org"><h4>Download R</h4></a>
+      <a href="http://www.r-project.org/mail.html"><h4>Mailing lists</h4></a>
+    </div>
+    <div class="col-md-3">
+      <h3>R documentation</h3>
+      <a href="http://cran.r-project.org/manuals.html"><h4>R manuals</h4></a>
+      <a href="http://cran.r-project.org/faqs.html"><h4>R FAQs</h4></a>
+      <a href="http://journal.r-project.org/"><h4>The R Journal</h4></a>
+    </div>
+    <div class="col-md-3">
+      <h3>CRAN links</h3>
+      <a href="http://cran.r-project.org"><h4>CRAN homepage</h4></a>
+      <a href="http://cran.r-project.org/web/packages/policies.html">
+         <h4>CRAN repository policy</h4></a>
+      <a href="http://xmpalantir.wu.ac.at/cransubmit/">
+         <h4>Submit a package</h4></a>
+    </div>
+    <div class="col-md-3">
+      <h3>METACRAN stuff</h3>
+      <a href="/about"><h4>About METACRAN</h4></a>
+      <a href="https://github.com/metacran"><h4>At github</h4></a>
+      <a href="https://github.com/metacran/metacranweb/issues">
+         <h4>Report a bug</h4></a>
+    </div>
+  </div>
+</div>
+
+      <hr>
+
+      <footer>
+      </footer>
+    </div> <!-- /container -->        <script src="//ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js"></script>
+        <script>window.jQuery || document.write('<script src="/js/vendor/jquery-1.11.2.min.js"><\/script>')</script>
+
+        <script src="/js/vendor/bootstrap.min.js"></script>
+
+        <script src="/js/main.js"></script>
+
+	<script>
+	  $(function () {
+	    $('[data-toggle="tooltip"]').tooltip()
+	  })
+	</script>
+
+        <!-- Google Analytics: change UA-XXXXX-X to be your site's ID. -->
+        <script>
+            (function(b,o,i,l,e,r){b.GoogleAnalyticsObject=l;b[l]||(b[l]=
+            function(){(b[l].q=b[l].q||[]).push(arguments)});b[l].l=+new Date;
+            e=o.createElement(i);r=o.getElementsByTagName(i)[0];
+            e.src='//www.google-analytics.com/analytics.js';
+            r.parentNode.insertBefore(e,r)}(window,document,'script','ga'));
+            ga('create','UA-55489701-2','auto');ga('send','pageview');
+        </script>
+    </body>
+</html>
+

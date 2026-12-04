@@ -1,6 +1,6 @@
-# Wholesale Apparel Sourcing
+# R Package Explorer
 
-A Node.js/TypeScript crawler for comparing garments across catalogs. PostgreSQL 17 stores the pg-boss queue, shared rate limits, raw responses, structured document versions, links and full-text index. A React dashboard exposes admin and viewer workflows. The local catalog and failures are repeatable with no supplier traffic.
+A Node.js/TypeScript crawler for comparing R package documentation across CRAN, rdrr.io and METACRAN. PostgreSQL 17 stores the pg-boss queue, shared rate limits, raw responses, structured document versions, links and full-text index. A React dashboard exposes admin and viewer workflows. The local catalog and failures are repeatable with no supplier traffic.
 
 ## Start on Windows
 
@@ -55,19 +55,19 @@ py -3 scripts/report.py --pdf
 
 The benchmark warms the local catalog first, then crawls the same 546 URLs (520 product pages and 26 listing pages) with 1, 2 and 4 workers, at the same host limit. It verifies the URL sets and writes benchmark.csv, benchmark.json and benchmark.svg. Timing includes queueing and document persistence. More workers can hide latency until the host limit, database or parsing becomes the bottleneck.
 
-**Public catalogs.** Read docs/SITES.md. The three candidate profiles cover AWDis, ScrapingCourse (one practice host), and Blankstyle. Configure a real contact address and review the current terms and robots, including distribution of your sample. The public-site selection still needs operational validation. Some supplier fields can be absent. Do not export commercial-use restricted content for a business use.
+**Public catalogs.** Read docs/SITES.md. The active profile uses CRAN (static), rdrr.io (JavaScript finder), and METACRAN (pagination). The completed public export contains 179, 180 and 511 cleaned documents respectively. Local apparel fixtures remain available for repeatable failure and scaling tests. Configure a real contact address and retain source URLs and licenses.
 
 Set these in a local .env (or in the PowerShell environment), retaining your existing database settings:
 
 ```dotenv
-SITES_FILE=config/sites.wholesale.json
+SITES_FILE=config/sites.software.json
 CRAWLER_CONTACT=your-actual-contact-address
 ```
 
-Recreate the API and workers to load the profile. Use the dashboard for a small crawl of each first and inspect the returned pages. The public-crawls command targets 200 URLs for A/B and up to 650 URLs for C. The per-site budget counts listing pages as well as products. If a host blocks the request, the crawl records that outcome. Access restrictions should be respected. Each selected site must actually produce at least 100 cleaned documents.
+Recreate the API and workers to load the profile. Use the dashboard for a small crawl of each first and inspect the returned pages. The public-crawls command targets 180 URLs for A/B and up to 520 URLs for C. The per-site budget counts listing pages as well as products. If a host blocks the request, the crawl records that outcome. Access restrictions should be respected. Each selected site must actually produce at least 100 cleaned documents.
 
 ```powershell
-docker compose up -d --scale worker=2 api worker
+docker compose up -d --force-recreate --scale worker=2 api worker
 py -3 scripts/evidence.py public-crawls
 py -3 scripts/evidence.py export
 ```

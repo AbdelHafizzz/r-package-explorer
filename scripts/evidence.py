@@ -33,10 +33,16 @@ def wait_workers(n):
     until(lambda:api("/health")["workers"]==n,90,"Wrong worker heartbeat count")
 def crawl(site,limit,depth=35,mode="full"):
     run=api("/crawls",{"site":site,"maxPages":limit,"maxDepth":depth,"mode":mode})["id"]
+    print(f"Started {site}: {run}, page budget {limit}",flush=True)
+    last_log=0
     def finished():
+        nonlocal last_log
         state=api("/crawls/"+run)
+        if time.monotonic()-last_log>=30:
+            print(f"{site}: {state['total']-state['pending']}/{state['total']} processed, {state['errors']} errors",flush=True)
+            last_log=time.monotonic()
         return state if state["finished_at"] else None
-    return until(finished,5400,"Crawl timed out: "+run)
+    return until(finished,14400,"Crawl timed out: "+run)
 def save(name,value):
     (OUT/name).write_text(json.dumps(value,indent=2,ensure_ascii=False),encoding="utf-8")
 def smoke():
@@ -143,13 +149,21 @@ def benchmark():
     (OUT/"benchmark.svg").write_text('<svg xmlns="http://www.w3.org/2000/svg" width="650" height="218" style="font:16px sans-serif">'+bars+'</svg>',encoding="utf-8")
 def public_crawls():
     configured=api("/me")["sites"]
-    for name in ["awdis","scrapingcourse","blankstyle"]:
-        ensure(name in configured,"Enable the reviewed wholesale profile before public-crawls")
-        r=crawl(name,650 if name=="blankstyle" else 200,65)
+    for name in ["cran","rdrr","metacran"]:
+        ensure(name in configured,"Enable config/sites.software.json before public-crawls")
+        r=crawl(name,520 if name=="metacran" else 180,65)
+        count=int(sql("SELECT count(*) FROM pages WHERE site='"+name+"' AND removed=false"))
+        r["cleaned_documents"]=count
         save("public-"+name+".json",r)
-        print(name,r["saved"],"saved URLs;",r["errors"],"reported errors",flush=True)
+        print(name,count,"cleaned documents;",r["saved"],"processed URLs;",r["errors"],"reported errors",flush=True)
+        ensure(count>=100,f"{name}: only {count} cleaned documents; inspect extraction and discovery before submitting")
+        if name=="rdrr":
+            rendered=int(sql("SELECT count(*) FROM page_fetches f JOIN frontier t ON t.job_id=f.job_id WHERE t.run_id='"+r['id']+"' AND f.rendered_html IS NOT NULL"))
+            ensure(rendered>0,"Site B has no saved browser-rendered document")
+        if name=="metacran":
+            ensure(r['saved']>=500,"Site C did not successfully process 500 pages")
 def export_sites():
-    names=sys.argv[2:] or ["awdis","scrapingcourse","blankstyle"];ensure(len(set(names))==3 and all(not n.startswith("local-") for n in names),"Supply three distinct public site IDs")
+    names=sys.argv[2:] or ["cran","rdrr","metacran"];ensure(len(set(names))==3 and all(not n.startswith("local-") for n in names),"Supply three distinct public site IDs")
     from urllib.parse import urlencode
     records=[]
     for name in names:

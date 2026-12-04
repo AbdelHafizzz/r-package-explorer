@@ -48,7 +48,7 @@
     "mode": "js",
     "gapMs": 1500,
     "path": "^/(?:javascript-rendering/?|ecommerce/(?:page/\\d+/|product/[a-z0-9-]+/)?|product/[a-z0-9-]+/?)$",
-    "productPath": "^/ecommerce/product/",
+    "productPath": "^/(?:ecommerce/product/|product/|javascript-rendering/?$)",
     "seeds": [
       "https://www.scrapingcourse.com/ecommerce/"
     ],

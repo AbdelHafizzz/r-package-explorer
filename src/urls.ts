@@ -3,7 +3,9 @@ export function cleanURL(link: string, base: string) {
     const u = new URL(link, base);
     if (!["http:", "https:"].includes(u.protocol) || u.username || u.password) return null;
     u.hash = "";
-    for (const k of [...u.searchParams.keys()]) if (/^utm_|^fbclid$/.test(k)) u.searchParams.delete(k);
+    // Iterate a separate copy: deleting from the live iterator skips adjacent keys.
+    const originalParams = new URLSearchParams(u.search);
+    for (const k of originalParams.keys()) if (/^utm_|^fbclid$/.test(k)) u.searchParams.delete(k);
     return u.href;
   } catch {
     return null;

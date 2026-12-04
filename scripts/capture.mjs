@@ -41,7 +41,7 @@ try {
     name: "Catalog",
     exact: true
   }).click();
-  await page.getByLabel("Keywords").fill("hoodie");
+  await page.getByLabel("Keywords").fill("a11yShiny");
   await page.getByRole("button", {
     name: "Search",
     exact: true

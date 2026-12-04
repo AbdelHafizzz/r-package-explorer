@@ -27,7 +27,7 @@ export async function processTask(t: Task) {
   let invalid = "";
   if (page.status === 200) {
     try {
-      doc = await extract(page.text, t.url);
+      doc = await extract(page.text, page.url);
     } catch (e) {
       invalid = String(e);
       console.warn("Rejected document", t.url, invalid);

@@ -13,7 +13,7 @@ def slides(destination,chapters):
         work=Path(tmp);parts=[]
         for i,(title,lines,narration,image) in enumerate(chapters):
             canvas=Image.new("RGB",(W,H),"#f1f4ed");draw=ImageDraw.Draw(canvas)
-            draw.rectangle((0,0,W,68),fill="#24493f");draw.text((44,20),"APPAREL SOURCING  /  PHASE 1",fill="white",font=font(22,True))
+            draw.rectangle((0,0,W,68),fill="#24493f");draw.text((44,20),"R PACKAGE EXPLORER  /  PHASE 1",fill="white",font=font(22,True))
             draw.text((45,92),title,fill="#183c32",font=font(38,True))
             y=165
             if image:
@@ -43,7 +43,7 @@ def final_video():
       ("Recover an interrupted worker",[f"Job {crash['job']}",f"Killed {crash['killed_worker']}; recovered on {crash['surviving_worker']}",f"Database rows for this job: {crash['saved_rows']}"],"One worker committed the fetch and then was killed before acknowledgement. A different worker retried the same job. Its unique job identifier limited the result to a single database row.",None),
       ("Timeout, throttle and permanent failure",[f"Retry-After observed: {fail['retry_after_seconds']:.2f} seconds",*[f"{r['url']} | {r['attempts']} attempts | {r['error']}" for r in fail['dead_letters']]],"The test server logged the throttled request twice, separated by at least the required delay. A timeout and a permanently unavailable page exhausted their retries and entered the dead letter queue.",None),
       ("Scale the workers",[f"{r['workers']} worker(s): {r['pages']} URLs in {r['seconds']} s, {r['pages_per_minute']} pages/min" for r in bench],"Every benchmark run used the same set of URLs. Worker heartbeats confirmed the requested number of containers before timing began.",None),
-      ("Find a garment",["Keyword search uses a PostgreSQL full-text index."],"A viewer can select a source, search for a garment and follow the highlighted result to its document.",ART/"capture/search.png"),
+      ("Find a package",["Keyword search uses a PostgreSQL full-text index."],"A viewer can select a source, search for a package and follow the highlighted result to its document.",ART/"capture/search.png"),
       ("Inspect a document and its history",[f"Controlled page {versions['id']}: {versions['before']} versions before edit, {versions['changed']} after edit, {versions['unchanged']} after unchanged crawl."],"The document page preserves structured content and its original source. In the controlled recrawl, an edit added one version, unchanged content added none, and the removed page kept its earlier history.",ART/"capture/document.png")
     ]
     slides(ART/"phase1-narrated.mp4",chapters)

@@ -56,6 +56,8 @@ services:
     image: node:24-alpine
     volumes: ["./test-site:/site:ro"]
     command: ["node","/site/server.mts"]
+    ports:
+      - "127.0.0.1:8081:8081"
   worker:
     <<: *app
     restart: on-failure

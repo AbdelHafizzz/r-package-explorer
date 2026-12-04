@@ -5,7 +5,7 @@ Before recording, run the evidence suite and have a completed export. Keep passw
 | Time | Action to show | Explanation |
 |---|---|---|
 | 0:00–0:45 | Start Compose with one command, open localhost:3000, show service status. | PostgreSQL coordinates independent worker containers. A new checkout provisions credentials and runs migrations. |
-| 0:45–1:45 | Show three public crawl IDs, source URLs and recovered product documents; show a browser-rendered result and the paginated C listing. | Compare garment composition, sizing or decoration methods. Explain which host needs JS and how the origin limit is shared. |
+| 0:45–1:45 | Show three public crawl IDs, source URLs and saved package documents; show a browser-rendered result and the paginated C listing. | Compare package version, license and dependencies across CRAN, rdrr.io and METACRAN. Explain which host needs JS and how the origin limit is shared. |
 | 1:45–3:15 | Run the crash command with two containers. Show the commit log, container kill, survivor claim and SQL result for the same job. | A job can be delivered again between commit and queue acknowledgement. The logical job ID makes repeated writes idempotent. |
 | 3:15–4:30 | Run failures, inspect origin timestamps and both DLQ rows. Demonstrate admin retry. | One response returns 429 and then 200. The five-second endpoint exceeds its timeout. The permanent 503 exhausts its attempts. Explain Retry-After, backoff and jitter. |
 | 4:30–5:15 | Show containers at 1, 2 and 4 and the measured benchmark.csv/chart. | Same 546 URLs, count and timing definition; explain the observed speedup with the host and database limits. |

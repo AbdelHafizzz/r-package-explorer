@@ -7,6 +7,10 @@ docker compose up -d --build --scale worker=2
 CheckExit
 docker compose ps | Set-Content -Encoding utf8 artifacts/startup.txt
 CheckExit
+foreach ($check in @('test', 'typecheck', 'lint')) {
+  docker compose exec -T worker npm run $check 2>&1 | Tee-Object -FilePath "artifacts/check-$check.txt"
+  CheckExit
+}
 py -3 scripts/evidence.py all
 CheckExit
 if ($Public) {
