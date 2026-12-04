@@ -20,7 +20,7 @@ docker compose exec api cat /run/app-secrets/admin
 docker compose exec api cat /run/app-secrets/viewer
 ```
 
-Sign in as admin, choose **local-catalog**, select **full**, and click **Start crawl**. Once products are saved, open **Catalog**, search for **hoodie**, open a document and inspect its structured table. Choose **local-rendered** to exercise Chromium. Host PostgreSQL is bound to 127.0.0.1:15432. Inside Docker the connection is db:5432. For a fresh database, the default database name and user are apparel_sourcing and apparel; the database password is in /run/app-secrets/db. Existing .env credentials take precedence at initialization. Changing a password in .env later does not change an existing PostgreSQL role.
+Sign in as admin, choose **local-catalog**, select **full**, and click **Start crawl**. Once products are saved, open **Catalog**, search for **regression**, open a document and inspect its structured table. Choose **local-rendered** to exercise Chromium. Host PostgreSQL is bound to 127.0.0.1:15432. Inside Docker the connection is db:5432. For a fresh database, the default database name and user are apparel_sourcing and apparel; the database password is in /run/app-secrets/db. Existing .env credentials take precedence at initialization. Changing a password in .env later does not change an existing PostgreSQL role.
 
 ### Scale and inspect
 
@@ -32,7 +32,7 @@ docker compose exec worker npm run typecheck
 docker compose exec worker npm run lint
 ```
 
-The original single-fetch scripts are still in src. To enqueue the original fixture from a container, run `docker compose exec -T worker sh scripts/boot.sh ./node_modules/.bin/tsx src/enqueue.ts http://fixtures/hoodie.html`. The boot wrapper makes the generated database credentials available to new processes. Public URLs use the configured crawl route.
+The original single-fetch scripts are still in src. To enqueue the original fixture from a container, run `docker compose exec -T worker sh scripts/boot.sh ./node_modules/.bin/tsx src/enqueue.ts http://fixtures/package.html`. The boot wrapper makes the generated database credentials available to new processes. Public URLs use the configured crawl route.
 
 ## Verify the assignment
 
@@ -55,7 +55,7 @@ py -3 scripts/report.py --pdf
 
 The benchmark warms the local catalog first, then crawls the same 546 URLs (520 product pages and 26 listing pages) with 1, 2 and 4 workers, at the same host limit. It verifies the URL sets and writes benchmark.csv, benchmark.json and benchmark.svg. Timing includes queueing and document persistence. More workers can hide latency until the host limit, database or parsing becomes the bottleneck.
 
-**Public catalogs.** Read docs/SITES.md. The active profile uses CRAN (static), rdrr.io (JavaScript finder), and METACRAN (pagination). The completed public export contains 179, 180 and 511 cleaned documents respectively. Local apparel fixtures remain available for repeatable failure and scaling tests. Configure a real contact address and retain source URLs and licenses.
+**Public catalogs.** Read docs/SITES.md. The active profile uses CRAN (static), rdrr.io (JavaScript finder), and METACRAN (pagination). The completed public export contains 179, 180 and 511 cleaned documents respectively. Local synthetic package fixtures remain available for repeatable failure and scaling tests. Configure a real contact address and retain source URLs and licenses.
 
 Set these in a local .env (or in the PowerShell environment), retaining your existing database settings:
 
@@ -74,13 +74,13 @@ py -3 scripts/evidence.py export
 
 Export verifies counts for each of three public site IDs. For catalogs that have remained unchanged, the separate controlled multi-version document provides the versioning demonstration allowed in the brief. Keep that companion clearly labeled and include it alongside the public sample.
 
-**Generate the final report and narrated video** after verifying live access and having Python 3 and Chrome or Edge installed. Optional media tools run in Docker. For the single-command full workflow:
+**Generate the final report** after exporting the public documents:
 
 ```powershell
-.\scripts\finish.ps1 -Public -Video
+py -3 scripts/report.py --pdf
 ```
 
-The video generator reads proof files, records screenshots from the actual running React application and narrates measured outcomes. Output is artifacts/phase1-narrated.mp4. The included docs/development-walkthrough.mp4 is a separate 69-second development recording. For an instructor who wants the actions visible in real time, screen-record the steps in docs/DEMO.md while running them and use the included narration outline. The generated results video is an evidence recap.
+The optional video-generation tooling has been removed. The manual demonstration outline remains in docs/DEMO.md.
 
 ## API, CI and repository
 
@@ -89,7 +89,7 @@ docs/openapi.json specifies the routes, roles and input parameters. GET /health 
 .github/workflows/ci.yml builds containers, runs the linter, type check, unit tests and an integration smoke test on pushes and pull requests. GitHub Actions runs when you push the project to your repository. This handoff includes project-history.bundle with the development commits. To restore that history into a separate directory:
 
 ```powershell
-git clone .\project-history.bundle ..\apparel-sourcing-git
+git clone .\project-history.bundle ..\r-package-explorer-git
 ```
 
 When you have a remote, push branch main and confirm passing CI before submitting the link. No remote or video host is configured in this ZIP.

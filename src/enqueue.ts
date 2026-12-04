@@ -13,7 +13,7 @@ async function main() {
   try {
     const queue = "fetch-page";
     await boss.createQueue(queue);
-    const url = process.argv[2] ?? "http://127.0.0.1:8080/hoodie.html";
+    const url = process.argv[2] ?? "http://127.0.0.1:8080/package.html";
     const isCrashDemo = new URL(url).searchParams.has("crash-demo");
     const jobId = await boss.send(queue, {
       url
@@ -21,7 +21,7 @@ async function main() {
       retryLimit: 1,
       expireInSeconds: 60
     } : {});
-    console.log("Queued hoodie job:", jobId);
+    console.log("Queued package job:", jobId);
   } finally {
     await boss.stop();
   }

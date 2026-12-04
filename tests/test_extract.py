@@ -26,9 +26,9 @@ class Extraction(unittest.TestCase):
         self.assertTrue(any(b["type"]=="table" for b in doc["blocks"]))
     def test_structure(self):
         doc=extract(Path("tests/structured.html").read_text(),"https://example.org/p/1")
-        self.assertEqual(doc["blocks"][-1]["rows"][1],["M","18"])
-        self.assertEqual(doc["fields"]["sku"],"H-1")
-        self.assertEqual(doc["fields"]["fabric weight"],"320 GSM")
+        self.assertEqual(doc["blocks"][-1]["rows"][1],["R","4.0"])
+        self.assertEqual(doc["fields"]["license"],"MIT")
+        self.assertEqual(doc["fields"]["version"],"1.0.0")
         self.assertEqual(doc["links"],[{"target":"https://example.org/catalog?page=2","text":"Next"}])
         self.assertNotIn("SECRET",str(doc));self.assertNotIn("footer text",str(doc))
     def test_invalid(self):

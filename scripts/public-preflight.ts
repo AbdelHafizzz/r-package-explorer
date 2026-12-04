@@ -4,8 +4,8 @@ import { pool, scoped, type Site } from "../src/store.ts";
 import { getPage, closeBrowser } from "../src/network.ts";
 import { extract } from "../src/document.ts";
 
-const destination = "/tmp/apparel-public-preflight";
-const profile = process.argv[2] || "config/sites.wholesale.json";
+const destination = "/tmp/r-package-preflight";
+const profile = process.argv[2] || "config/sites.software.json";
 const sites: Site[] = JSON.parse(await readFile(profile, "utf8"));
 const selected = process.argv.slice(3);
 const results: Record<string, unknown>[] = [];

@@ -3,7 +3,7 @@ import { chromium, type Browser } from "playwright-core";
 import { pool, transaction, type Site } from "./store.ts";
 import { isAllowed, retryAfter, crawlDelay } from "./policy.ts";
 import { redirectTarget } from "./redirects.ts";
-const agent = "ApparelCourseBot/1.0 (" + (process.env.CRAWLER_CONTACT || "local demo") + ")";
+const agent = "RPackageExplorerBot/1.0 (" + (process.env.CRAWLER_CONTACT || "local demo") + ")";
 let browser: Browser | undefined;
 export async function closeBrowser() {
   await browser?.close();

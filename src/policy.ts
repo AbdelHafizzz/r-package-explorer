@@ -1,4 +1,4 @@
-export function isAllowed(rules: string, url: string, agent = "ApparelCourseBot") {
+export function isAllowed(rules: string, url: string, agent = "RPackageExplorerBot") {
   const groups: {
     agents: string[];
     rules: {
@@ -51,7 +51,7 @@ export function retryAfter(header: string | null, now = Date.now()) {
   return Number.isFinite(ms) ? Math.max(0, ms) : 0;
 }
 
-export function crawlDelay(rules: string, agent = "ApparelCourseBot") {
+export function crawlDelay(rules: string, agent = "RPackageExplorerBot") {
   const groups: { agents: string[]; delay: number }[] = [];
   let group: typeof groups[number] | undefined;
   let directives = false;

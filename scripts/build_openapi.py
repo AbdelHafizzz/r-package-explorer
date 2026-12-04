@@ -23,4 +23,4 @@ op("/documents/{id}/versions","get","All revisions newest first",idp,response="a
 op("/search","get","Indexed keyword search with marked snippets",[("q","query","string"),*pagination],response="array")
 op("/dlq","get","Outstanding dead letters with errors and attempts",role="admin",response="array")
 op("/dlq/{id}/retry","post","Redrive a dead letter once",idp,role="admin",status="201")
-Path("docs/openapi.json").write_text(json.dumps({"openapi":"3.0.3","info":{"title":"Apparel Sourcing","version":"1.0.0"},"components":{"securitySchemes":{"bearer":{"type":"http","scheme":"bearer"},"session":{"type":"apiKey","in":"cookie","name":"session"}}},"security":[{"bearer":[]},{"session":[]}],"paths":p},indent=2))
+Path("docs/openapi.json").write_text(json.dumps({"openapi":"3.0.3","info":{"title":"R Package Explorer","version":"1.0.0"},"components":{"securitySchemes":{"bearer":{"type":"http","scheme":"bearer"},"session":{"type":"apiKey","in":"cookie","name":"session"}}},"security":[{"bearer":[]},{"session":[]}],"paths":p},indent=2))

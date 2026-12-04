@@ -13,8 +13,8 @@ function html(response: ServerResponse, title: string, body: string) {
   response.end(`<!doctype html><html lang="en"><head><title>${title}</title></head><body><main><h1>${title}</h1>${body}</main></body></html>`);
 }
 function productName(id: number) {
-  const garments = ["Pullover Hoodie", "Cotton T-Shirt", "Denim Jacket", "Twill Joggers"];
-  return `${garments[(id - 1) % garments.length]} #${id}`;
+  const packages = ["Regression Tools", "Data Tables", "Chart Helpers", "Statistics Toolkit"];
+  return `${packages[(id - 1) % packages.length]} #${id}`;
 }
 const revisionFile = new URL("./revision.txt", import.meta.url);
 const server = createServer((request, response) => {
@@ -38,18 +38,18 @@ const server = createServer((request, response) => {
         return `<li><a href="/products/${id}">${productName(id)}</a></li>`;
       });
       const next = page < pageCount ? `<a rel="next" href="/catalog?page=${page + 1}">Next page</a>` : "";
-      html(response, `Wholesale catalog, page ${page}`, `<ul>${links.join("")}</ul>${next}`);
+      html(response, `Demo package catalog, page ${page}`, `<ul>${links.join("")}</ul>${next}`);
       return;
     }
   }
   if (url.pathname === "/rendered") {
     response.setHeader("Content-Type", "text/html");
-    response.end(`<!doctype html><title>Rendered apparel</title><main></main><script>document.querySelector("main").innerHTML='<h1 data-ready>Rendered hoodie</h1><p>Fabric weight: 320 GSM</p>';</script>`);
+    response.end(`<!doctype html><title>Rendered package</title><main></main><script>document.querySelector("main").innerHTML='<h1 data-ready>Rendered regression package</h1><p>Tools for regression analysis.</p>';</script>`);
     return;
   }
   if (url.pathname === "/demo/index") {
     const run = Date.now();
-    html(response, "Reliability lab", `<p>Controlled responses</p><a href="/demo/slow">Timeout</a><a href="/demo/throttle?run=${run}">Throttled supplier</a><a href="/demo/unavailable">Permanent failure</a>`);
+    html(response, "Reliability lab", `<p>Controlled responses</p><a href="/demo/slow">Timeout</a><a href="/demo/throttle?run=${run}">Throttled documentation server</a><a href="/demo/unavailable">Permanent failure</a>`);
     return;
   }
   const product = /^\/products\/([1-9]\d*)$/.exec(url.pathname);
@@ -61,14 +61,14 @@ const server = createServer((request, response) => {
       response.end();
       return;
     }
-    const etag = '"' + createHash("sha256").update(id + ":" + revision).digest("hex") + '"';
+    const etag = '"' + createHash("sha256").update("package-demo-v2:" + id + ":" + revision).digest("hex") + '"';
     response.setHeader("ETag", etag);
     if (request.headers["if-none-match"] === etag) {
       response.writeHead(304);
       response.end();
       return;
     }
-    html(response, productName(id), `<p>Supplier sample ${id}. Revision ${revision.replace(/[^a-zA-Z0-9 ._-]/g, "")}.</p><table><tr><th>Size</th><th>Wholesale price (USD)</th></tr><tr><td>M</td><td>${10 + id % 25}</td></tr></table>`);
+    html(response, productName(id), `<p>Synthetic package sample ${id}. Revision ${revision.replace(/[^a-zA-Z0-9 ._-]/g, "")}.</p><table><tr><th>Version</th><th>License</th></tr><tr><td>1.0.${id % 25}</td><td>MIT</td></tr></table>`);
     return;
   }
 
@@ -101,5 +101,5 @@ const server = createServer((request, response) => {
 });
 server.listen(port, () => {
   const address = server.address();
-  if (address && typeof address === "object") console.log("Apparel test site listening on port", address.port);
+  if (address && typeof address === "object") console.log("Package test site listening on port", address.port);
 });

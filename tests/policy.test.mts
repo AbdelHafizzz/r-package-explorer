@@ -12,7 +12,7 @@ test("links resolve relative to the page, lose fragments and tracking, keep pagi
 test("robots rules apply the matching group, specific rule and allow on ties", async () => {
   const rules = await readFile("tests/robots.txt", "utf8");
   assert.equal(isAllowed(rules, "https://shop/private/stock"), false);
-  assert.equal(isAllowed(rules, "https://shop/private/public-tee"), true);
+  assert.equal(isAllowed(rules, "https://shop/private/public-package"), true);
   assert.equal(isAllowed(rules, "https://shop/bag.pdf"), false);
   assert.equal(isAllowed(rules, "https://shop/bag.pdf?ref=1"), true);
   assert.equal(isAllowed(rules, "https://shop/private/stock", "OtherBot"), true);
@@ -22,9 +22,9 @@ test("Retry-After supports seconds and HTTP dates", () => {
   assert.equal(retryAfter("Wed, 21 Oct 2015 07:28:00 GMT", Date.UTC(2015, 9, 21, 7, 27, 59)), 1000);
   assert.equal(retryAfter(null), 0);
 });
-test("cleaned hash ignores scripts and changes when the material changes", async () => {
-  const html = await readFile("fixtures/hoodie.html", "utf8");
-  const doc = await extract(html, "http://fixtures/hoodie.html");
-  assert.equal(contentHash(doc), contentHash(await extract(html.replace("</main>", "<script>1+2</script></main>"), "http://fixtures/hoodie.html")));
-  assert.notEqual(contentHash(doc), contentHash(await extract(html.replace("320 GSM", "400 GSM"), "http://fixtures/hoodie.html")));
+test("cleaned hash ignores scripts and changes when the version changes", async () => {
+  const html = await readFile("fixtures/package.html", "utf8");
+  const doc = await extract(html, "http://fixtures/package.html");
+  assert.equal(contentHash(doc), contentHash(await extract(html.replace("</main>", "<script>1+2</script></main>"), "http://fixtures/package.html")));
+  assert.notEqual(contentHash(doc), contentHash(await extract(html.replace("1.0.0", "1.1.0"), "http://fixtures/package.html")));
 });

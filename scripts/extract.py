@@ -32,12 +32,8 @@ def extract(source, url):
         elif tag in ('p','h1','h2','h3','h4','h5','h6') and not node.xpath('ancestor::table|ancestor::li'):
             value=text(node)
             if value: blocks.append({"type":tag,"text":value})
-    for node in tree.xpath('//*[@itemprop]'):
-        if node.get('itemprop') in ('price','priceCurrency','sku','material','brand','color','size','availability'):
-            fields[node.get('itemprop')] = node.get('content') or text(node)
     for node in tree.xpath("//p"):
-        value=text(node)
-        matched=re.fullmatch(r"(Fabric weight|Wholesale price|Material|SKU):\s*(.+)",value,re.I)
+        matched=re.fullmatch(r"(Version|License|Author|Depends|Imports):\s*(.+)",text(node),re.I)
         if matched: fields[matched[1].lower()]=matched[2]
     for href, label in anchors:
         try: target=urljoin(url,href)

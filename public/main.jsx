@@ -24,7 +24,7 @@ function App(){
   useEffect(()=>{api("/me").then(setUser).catch(()=>{});},[]);
   useEffect(()=>{
     if(!user)return;
-    setSite(user.sites[0]||"");let live=true;
+    setSite(user.sites.includes("cran")?"cran":user.sites[0]||"");setFilter(user.sites.includes("cran")?"cran":"");let live=true;
     async function refresh(){try{const [h,r,d]=await Promise.all([api("/health"),api("/crawls"),user.role==="admin"?api("/dlq"):[]]);if(live){setHealth(h);setRuns(r);setDead(d);}}catch(e){if(live)setError(e.message);}}
     refresh();const t=setInterval(refresh,2000);return()=>{live=false;clearInterval(t);};
   },[user]);
@@ -45,7 +45,7 @@ function App(){
     <h2>Crawl history</h2>{!runs.length?<p>No crawls yet.</p>:<table><thead><tr>{["Site","Status","Processed","Errors",""].map((v,i)=><th key={i}>{v}</th>)}</tr></thead><tbody>{runs.map(r=><tr key={r.id}><td>{r.site}</td><td>{r.finished_at?"Finished":"Running"}</td><td>{r.total-r.pending} / {r.total}</td><td>{r.errors}</td><td><button onClick={action(async()=>setDetail(await api("/crawls/"+r.id)))}>Details</button></td></tr>)}</tbody></table>}
     {detail&&<section><h3>{detail.site} · Crawl details</h3><p>{detail.id}</p>{detail.issues.length?detail.issues.map(i=><p key={i.url}>{i.url} — {i.error}</p>):<p>No recorded errors.</p>}</section>}
     {user.role==="admin"&&<><h2>Failed jobs</h2>{dead.length?dead.map(j=><p key={j.id}>{j.url} · {j.attempts} attempts · {j.error} <button onClick={action(async()=>{await api("/dlq/"+j.id+"/retry",{});setDead(await api("/dlq"));})}>Retry</button></p>):<p>No jobs awaiting retry.</p>}</>}</>:<>
-    <h1>Catalog search</h1><form onSubmit={action(search)}><label>Keywords<input required value={query} onChange={e=>setQuery(e.target.value)} placeholder="regression"/></label><label>Site<select value={filter} onChange={e=>setFilter(e.target.value)}><option value="">All sites</option>{user.sites.map(s=><option key={s}>{s}</option>)}</select></label><button>Search</button></form>
+    <h1>Package search</h1><form onSubmit={action(search)}><label>Keywords<input required value={query} onChange={e=>setQuery(e.target.value)} placeholder="e.g. a11yShiny or regression"/></label><label>Site<select value={filter} onChange={e=>setFilter(e.target.value)}><option value="">All sites</option>{user.sites.map(s=><option key={s}>{s}</option>)}</select></label><button>Search</button></form>
     {doc?<article><button onClick={()=>setDoc(null)}>Back to results</button><h2>{doc.title}</h2><a href={browserUrl(doc.url)} rel="noreferrer" target="_blank">{browserUrl(doc.url)}</a><label>Version history<select value={selected} onChange={e=>setSelected(Number(e.target.value))}>{versions.map((v,i)=><option key={v.version} value={i}>Version {v.version} · {new Date(v.created_at).toLocaleString()}</option>)}</select></label>
     <dl>{Object.entries(versions[selected].fields).map(([k,v])=><React.Fragment key={k}><dt>{k}</dt><dd>{v}</dd></React.Fragment>)}</dl>{versions[selected].blocks.map((b,i)=><Block key={i} b={b}/>)}</article>:results&&<section><h2>Results</h2>{results.length?results.map(r=><article key={r.id}><small>{r.site}</small><h3><button onClick={action(()=>show(r.id))}>{r.title}</button></h3><p>{r.snippet.split(/(\[\[.*?\]\])/g).map((s,i)=>s.startsWith("[[")?<mark key={i}>{s.slice(2,-2)}</mark>:s)}</p></article>):<p>No matching documents.</p>}</section>}</>}</main></>;
 }

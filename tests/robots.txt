@@ -1,6 +1,6 @@
 User-agent: *
 Allow: /
-User-agent: ApparelCourseBot
+User-agent: RPackageExplorerBot
 Disallow: /private/
 Allow: /private/public
 Disallow: /*.pdf$
