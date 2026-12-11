@@ -2,6 +2,18 @@
 
 A Node.js/TypeScript crawler for comparing R package documentation across CRAN, rdrr.io and METACRAN. PostgreSQL 17 stores the pg-boss queue, shared rate limits, raw responses, structured document versions, links and full-text index. A React dashboard exposes admin and viewer workflows. The local catalog and failures are repeatable with no supplier traffic.
 
+## Phase 2: Track 1 - GraphRAG
+
+Track 1 is selected. Phase 2 will extend this application with hybrid RAG, cited answers, and a provenance-backed knowledge graph in PostgreSQL. See [the implementation plan](docs/phase2-plan.md) and [the Step 1 readiness audit](docs/phase2-step1-audit.md). Each numbered step is implemented on a separate branch and merged into `main` only after user acceptance.
+
+To reproduce the read-only corpus audit against the running Compose stack:
+
+```powershell
+python scripts/phase2_audit.py --check-extractor
+```
+
+The audit writes `artifacts/phase2/audit.json`; it does not crawl websites or change database records. The extractor check evaluates saved METACRAN HTML in memory. To inspect a saved export without Docker, use `python scripts/phase2_audit.py --export artifacts/public-documents.json`.
+
 ## Start on Windows
 
 Use Docker Desktop with Linux containers. To preserve the original prototype, extract this ZIP into a **new** directory. Stop the old Compose app from its own directory with `docker compose stop` if it is still publishing port 15432. If you want to reuse the original database volume instead, use the original Compose project name and retain its original .env password. The migrations retain rows already in page_fetches. Avoid deleting volumes.

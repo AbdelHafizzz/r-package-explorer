@@ -1,0 +1,123 @@
+{
+  "verified_at": "2026-12-11T13:52:51.278934+00:00",
+  "source": "Fresh local fixture checks using host scripts/evidence.py; public corpus unchanged",
+  "checks": {
+    "node_unit_tests": {
+      "passed": 8,
+      "failed": 0
+    },
+    "python_extractor_tests": {
+      "passed": 5,
+      "failed": 0
+    },
+    "typecheck": "passed",
+    "lint": {
+      "warnings": 0,
+      "errors": 0
+    }
+  },
+  "fixture_evidence": {
+    "smoke": {
+      "static": {
+        "id": "af48c8d2-0cc8-495e-8179-adb0bba03110",
+        "site": "local-catalog",
+        "mode": "full",
+        "started_at": "2026-12-11T13:49:55.590Z",
+        "finished_at": "2026-12-11T13:50:04.976Z",
+        "max_pages": 10,
+        "max_depth": 35,
+        "total": 10,
+        "pending": 0,
+        "saved": 10,
+        "errors": 0,
+        "issues": []
+      },
+      "rendered": {
+        "id": "e5e3fb57-5962-4b2d-9ac3-3d7706543351",
+        "site": "local-rendered",
+        "mode": "full",
+        "started_at": "2026-12-11T13:50:05.771Z",
+        "finished_at": "2026-12-11T13:50:07.448Z",
+        "max_pages": 1,
+        "max_depth": 35,
+        "total": 1,
+        "pending": 0,
+        "saved": 1,
+        "errors": 0,
+        "issues": []
+      },
+      "roles": "401 and 403 verified",
+      "rendered_id": "162"
+    },
+    "failures": {
+      "crawl": {
+        "id": "fcbdb98d-205f-463e-80b3-55048188ee06",
+        "site": "local-failures",
+        "mode": "full",
+        "started_at": "2026-12-11T13:50:07.882Z",
+        "finished_at": "2026-12-11T13:50:24.938Z",
+        "max_pages": 10,
+        "max_depth": 35,
+        "total": 4,
+        "pending": 0,
+        "saved": 2,
+        "errors": 2,
+        "issues": [
+          {
+            "url": "http://catalog:8081/demo/slow",
+            "state": "failed",
+            "error": "TimeoutError: The operation was aborted due to timeout",
+            "attempts": 3
+          },
+          {
+            "url": "http://catalog:8081/demo/unavailable",
+            "state": "failed",
+            "error": "Error: HTTP 503; Retry-After ms=0",
+            "attempts": 3
+          }
+        ]
+      },
+      "dead_letters": [
+        {
+          "id": "4001142b-ec38-47e0-b86e-50381a7077ca",
+          "run_id": "fcbdb98d-205f-463e-80b3-55048188ee06",
+          "url": "http://catalog:8081/demo/unavailable",
+          "attempts": 3,
+          "error": "Error: HTTP 503; Retry-After ms=0",
+          "retried_at": null
+        },
+        {
+          "id": "d9d2517b-6bdf-4469-9be1-96b48bc0218f",
+          "run_id": "fcbdb98d-205f-463e-80b3-55048188ee06",
+          "url": "http://catalog:8081/demo/slow",
+          "attempts": 3,
+          "error": "TimeoutError: The operation was aborted due to timeout",
+          "retried_at": null
+        }
+      ],
+      "retry_after_seconds": 4.006,
+      "admin_redrive": {
+        "id": "894f2122-7d13-4a81-8a45-58a7342be529",
+        "run_id": "fcbdb98d-205f-463e-80b3-55048188ee06",
+        "url": "http://catalog:8081/demo/unavailable",
+        "attempts": 3,
+        "error": "Error: HTTP 503; Retry-After ms=0",
+        "retried_at": null
+      }
+    },
+    "versions": {
+      "id": "166",
+      "before": 4,
+      "changed": 5,
+      "unchanged": 5,
+      "removed": true
+    },
+    "crash": {
+      "job": "8ce2ebee-bc71-4554-b9c2-20edde787b95",
+      "killed_worker": "5b046c1b5c0e",
+      "surviving_worker": "5d6f5bdc63ce",
+      "retries": 1,
+      "saved_rows": 1
+    }
+  }
+}

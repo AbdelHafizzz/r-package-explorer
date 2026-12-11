@@ -1,0 +1,1718 @@
+{
+  "generated_at": "2026-12-11T13:53:17.801113+00:00",
+  "source": "live PostgreSQL via docker compose exec db; read-only queries",
+  "manifest_sha256": "13575c33f5b97c99c8d6d87fc96b20d46b3f4c539403f1d4e66e693e4bcf26cd",
+  "database": {
+    "migrations": [
+      "001_create_page_fetches.sql",
+      "002_add_job_id.sql",
+      "003_crawls.sql"
+    ],
+    "pending_frontier": 0,
+    "active_workers": 2,
+    "sites": [
+      {
+        "site": "cran",
+        "documents": 179,
+        "removed": 0
+      },
+      {
+        "site": "local-catalog",
+        "documents": 520,
+        "removed": 0
+      },
+      {
+        "site": "local-crash",
+        "documents": 1,
+        "removed": 0
+      },
+      {
+        "site": "local-failures",
+        "documents": 3,
+        "removed": 0
+      },
+      {
+        "site": "local-rendered",
+        "documents": 1,
+        "removed": 0
+      },
+      {
+        "site": "local-versions",
+        "documents": 1,
+        "removed": 0
+      },
+      {
+        "site": "metacran",
+        "documents": 511,
+        "removed": 0
+      },
+      {
+        "site": "rdrr",
+        "documents": 180,
+        "removed": 0
+      }
+    ],
+    "missing_current_versions": 0,
+    "missing_public_raw_html": 0
+  },
+  "active_public_documents": 870,
+  "unique_package_names": 627,
+  "sites": {
+    "cran": {
+      "active_documents": 179,
+      "package_documents": 179,
+      "missing_package_field": 0,
+      "empty_fields": 0,
+      "field_coverage": {
+        "author": 179,
+        "depends": 134,
+        "imports": 153,
+        "license": 179,
+        "maintainer": 179,
+        "needscompilation": 179,
+        "package": 179,
+        "published": 179,
+        "suggests": 130,
+        "version": 179
+      },
+      "block_types": {
+        "h2": 179,
+        "h4": 574,
+        "p": 358,
+        "table": 574
+      },
+      "empty_blocks": 0,
+      "documents_with_headings": 179,
+      "documents_with_multiple_versions": 0
+    },
+    "rdrr": {
+      "active_documents": 180,
+      "package_documents": 170,
+      "missing_package_field": 10,
+      "empty_fields": 10,
+      "field_coverage": {
+        "author": 170,
+        "license": 170,
+        "maintainer": 170,
+        "package": 170,
+        "version": 170
+      },
+      "block_types": {
+        "h1": 170,
+        "h2": 510,
+        "h3": 170,
+        "h4": 540,
+        "p": 880,
+        "table": 190,
+        "ul": 298
+      },
+      "empty_blocks": 0,
+      "documents_with_headings": 180,
+      "documents_with_multiple_versions": 0
+    },
+    "metacran": {
+      "active_documents": 511,
+      "package_documents": 511,
+      "missing_package_field": 511,
+      "empty_fields": 511,
+      "field_coverage": {},
+      "block_types": {
+        "h1": 1883,
+        "h2": 916,
+        "h3": 2450,
+        "h4": 6234,
+        "h5": 8,
+        "h6": 6,
+        "ol": 54,
+        "p": 9472,
+        "table": 49,
+        "ul": 399
+      },
+      "empty_blocks": 0,
+      "documents_with_headings": 511,
+      "documents_with_multiple_versions": 0
+    }
+  },
+  "listing_urls": [
+    "https://rdrr.io/find/",
+    "https://rdrr.io/find/?page=1",
+    "https://rdrr.io/find/?page=2",
+    "https://rdrr.io/find/?page=3",
+    "https://rdrr.io/find/?page=4",
+    "https://rdrr.io/find/?page=5",
+    "https://rdrr.io/find/?repos=cran",
+    "https://rdrr.io/find/?repos=cran&page=1",
+    "https://rdrr.io/find/?repos=cran&page=2",
+    "https://rdrr.io/find/?repos=cran&page=3"
+  ],
+  "cross_site_package_count": 142,
+  "cross_site_examples": [
+    {
+      "package": "AATtools",
+      "sites": [
+        "cran",
+        "metacran",
+        "rdrr"
+      ],
+      "sources": [
+        {
+          "url": "https://cran.r-project.org/web/packages/AATtools/index.html",
+          "version": 1
+        },
+        {
+          "url": "https://r-pkg.org/pkg/AATtools",
+          "version": 1
+        },
+        {
+          "url": "https://rdrr.io/cran/AATtools/",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "package": "ABACUS",
+      "sites": [
+        "cran",
+        "metacran",
+        "rdrr"
+      ],
+      "sources": [
+        {
+          "url": "https://cran.r-project.org/web/packages/ABACUS/index.html",
+          "version": 1
+        },
+        {
+          "url": "https://r-pkg.org/pkg/ABACUS",
+          "version": 1
+        },
+        {
+          "url": "https://rdrr.io/cran/ABACUS/",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "package": "ABC.RAP",
+      "sites": [
+        "cran",
+        "metacran",
+        "rdrr"
+      ],
+      "sources": [
+        {
+          "url": "https://cran.r-project.org/web/packages/ABC.RAP/index.html",
+          "version": 1
+        },
+        {
+          "url": "https://r-pkg.org/pkg/ABC.RAP",
+          "version": 1
+        },
+        {
+          "url": "https://rdrr.io/cran/ABC.RAP/",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "package": "ABCDscores",
+      "sites": [
+        "cran",
+        "metacran",
+        "rdrr"
+      ],
+      "sources": [
+        {
+          "url": "https://cran.r-project.org/web/packages/ABCDscores/index.html",
+          "version": 1
+        },
+        {
+          "url": "https://r-pkg.org/pkg/ABCDscores",
+          "version": 1
+        },
+        {
+          "url": "https://rdrr.io/cran/ABCDscores/",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "package": "ABCanalysis",
+      "sites": [
+        "cran",
+        "metacran",
+        "rdrr"
+      ],
+      "sources": [
+        {
+          "url": "https://cran.r-project.org/web/packages/ABCanalysis/index.html",
+          "version": 1
+        },
+        {
+          "url": "https://r-pkg.org/pkg/ABCanalysis",
+          "version": 1
+        },
+        {
+          "url": "https://rdrr.io/cran/ABCanalysis/",
+          "version": 1
+        }
+      ]
+    }
+  ],
+  "two_hop_chain_count": 56,
+  "two_hop_chains": [
+    {
+      "packages": [
+        "abctools",
+        "abc",
+        "abc.data"
+      ],
+      "relations": [
+        "depends",
+        "depends"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/abctools/index.html",
+          "version": 1,
+          "field": "depends",
+          "text": "R (≥ 2.10), abc , abind , parallel , plyr , Hmisc"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/abc/index.html",
+          "version": 1,
+          "field": "depends",
+          "text": "R (≥ 2.10), abc.data , nnet , quantreg , MASS , locfit"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "abctools",
+        "abc",
+        "nnet"
+      ],
+      "relations": [
+        "depends",
+        "depends"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/abctools/index.html",
+          "version": 1,
+          "field": "depends",
+          "text": "R (≥ 2.10), abc , abind , parallel , plyr , Hmisc"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/abc/index.html",
+          "version": 1,
+          "field": "depends",
+          "text": "R (≥ 2.10), abc.data , nnet , quantreg , MASS , locfit"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "abctools",
+        "abc",
+        "quantreg"
+      ],
+      "relations": [
+        "depends",
+        "depends"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/abctools/index.html",
+          "version": 1,
+          "field": "depends",
+          "text": "R (≥ 2.10), abc , abind , parallel , plyr , Hmisc"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/abc/index.html",
+          "version": 1,
+          "field": "depends",
+          "text": "R (≥ 2.10), abc.data , nnet , quantreg , MASS , locfit"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "abctools",
+        "abc",
+        "MASS"
+      ],
+      "relations": [
+        "depends",
+        "depends"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/abctools/index.html",
+          "version": 1,
+          "field": "depends",
+          "text": "R (≥ 2.10), abc , abind , parallel , plyr , Hmisc"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/abc/index.html",
+          "version": 1,
+          "field": "depends",
+          "text": "R (≥ 2.10), abc.data , nnet , quantreg , MASS , locfit"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "abctools",
+        "abc",
+        "locfit"
+      ],
+      "relations": [
+        "depends",
+        "depends"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/abctools/index.html",
+          "version": 1,
+          "field": "depends",
+          "text": "R (≥ 2.10), abc , abind , parallel , plyr , Hmisc"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/abc/index.html",
+          "version": 1,
+          "field": "depends",
+          "text": "R (≥ 2.10), abc.data , nnet , quantreg , MASS , locfit"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "actimetrics",
+        "actibase",
+        "magrittr"
+      ],
+      "relations": [
+        "imports",
+        "imports"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/actimetrics/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.8.0), actiread , actigraph.sleepr (≥ 0.3.1), dplyr , lubridate , assertthat , readr , tibble , rlang , stats , tidyr , methods"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/actibase/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "magrittr , dplyr , lubridate (≥ 1.9.0), hms , tidyr , assertthat , vctrs"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "actimetrics",
+        "actibase",
+        "dplyr"
+      ],
+      "relations": [
+        "imports",
+        "imports"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/actimetrics/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.8.0), actiread , actigraph.sleepr (≥ 0.3.1), dplyr , lubridate , assertthat , readr , tibble , rlang , stats , tidyr , methods"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/actibase/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "magrittr , dplyr , lubridate (≥ 1.9.0), hms , tidyr , assertthat , vctrs"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "actimetrics",
+        "actibase",
+        "lubridate"
+      ],
+      "relations": [
+        "imports",
+        "imports"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/actimetrics/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.8.0), actiread , actigraph.sleepr (≥ 0.3.1), dplyr , lubridate , assertthat , readr , tibble , rlang , stats , tidyr , methods"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/actibase/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "magrittr , dplyr , lubridate (≥ 1.9.0), hms , tidyr , assertthat , vctrs"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "actimetrics",
+        "actibase",
+        "hms"
+      ],
+      "relations": [
+        "imports",
+        "imports"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/actimetrics/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.8.0), actiread , actigraph.sleepr (≥ 0.3.1), dplyr , lubridate , assertthat , readr , tibble , rlang , stats , tidyr , methods"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/actibase/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "magrittr , dplyr , lubridate (≥ 1.9.0), hms , tidyr , assertthat , vctrs"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "actimetrics",
+        "actibase",
+        "tidyr"
+      ],
+      "relations": [
+        "imports",
+        "imports"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/actimetrics/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.8.0), actiread , actigraph.sleepr (≥ 0.3.1), dplyr , lubridate , assertthat , readr , tibble , rlang , stats , tidyr , methods"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/actibase/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "magrittr , dplyr , lubridate (≥ 1.9.0), hms , tidyr , assertthat , vctrs"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "actimetrics",
+        "actibase",
+        "vctrs"
+      ],
+      "relations": [
+        "imports",
+        "imports"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/actimetrics/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.8.0), actiread , actigraph.sleepr (≥ 0.3.1), dplyr , lubridate , assertthat , readr , tibble , rlang , stats , tidyr , methods"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/actibase/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "magrittr , dplyr , lubridate (≥ 1.9.0), hms , tidyr , assertthat , vctrs"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "actimetrics",
+        "actiread",
+        "actibase"
+      ],
+      "relations": [
+        "imports",
+        "imports"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/actimetrics/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.8.0), actiread , actigraph.sleepr (≥ 0.3.1), dplyr , lubridate , assertthat , readr , tibble , rlang , stats , tidyr , methods"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/actiread/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.9.0), GGIRread , read.gt3x (≥ 0.2.0), R.utils , dplyr , lubridate , assertthat , cli , tibble , readr , tools , utils"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "actimetrics",
+        "actiread",
+        "dplyr"
+      ],
+      "relations": [
+        "imports",
+        "imports"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/actimetrics/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.8.0), actiread , actigraph.sleepr (≥ 0.3.1), dplyr , lubridate , assertthat , readr , tibble , rlang , stats , tidyr , methods"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/actiread/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.9.0), GGIRread , read.gt3x (≥ 0.2.0), R.utils , dplyr , lubridate , assertthat , cli , tibble , readr , tools , utils"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "actimetrics",
+        "actiread",
+        "lubridate"
+      ],
+      "relations": [
+        "imports",
+        "imports"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/actimetrics/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.8.0), actiread , actigraph.sleepr (≥ 0.3.1), dplyr , lubridate , assertthat , readr , tibble , rlang , stats , tidyr , methods"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/actiread/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.9.0), GGIRread , read.gt3x (≥ 0.2.0), R.utils , dplyr , lubridate , assertthat , cli , tibble , readr , tools , utils"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "actimetrics",
+        "actiread",
+        "cli"
+      ],
+      "relations": [
+        "imports",
+        "imports"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/actimetrics/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.8.0), actiread , actigraph.sleepr (≥ 0.3.1), dplyr , lubridate , assertthat , readr , tibble , rlang , stats , tidyr , methods"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/actiread/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.9.0), GGIRread , read.gt3x (≥ 0.2.0), R.utils , dplyr , lubridate , assertthat , cli , tibble , readr , tools , utils"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "actimetrics",
+        "actiread",
+        "tibble"
+      ],
+      "relations": [
+        "imports",
+        "imports"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/actimetrics/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.8.0), actiread , actigraph.sleepr (≥ 0.3.1), dplyr , lubridate , assertthat , readr , tibble , rlang , stats , tidyr , methods"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/actiread/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.9.0), GGIRread , read.gt3x (≥ 0.2.0), R.utils , dplyr , lubridate , assertthat , cli , tibble , readr , tools , utils"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "actimetrics",
+        "actiread",
+        "readr"
+      ],
+      "relations": [
+        "imports",
+        "imports"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/actimetrics/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.8.0), actiread , actigraph.sleepr (≥ 0.3.1), dplyr , lubridate , assertthat , readr , tibble , rlang , stats , tidyr , methods"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/actiread/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.9.0), GGIRread , read.gt3x (≥ 0.2.0), R.utils , dplyr , lubridate , assertthat , cli , tibble , readr , tools , utils"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "actimetrics",
+        "actigraph.sleepr",
+        "Rcpp"
+      ],
+      "relations": [
+        "imports",
+        "imports"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/actimetrics/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.8.0), actiread , actigraph.sleepr (≥ 0.3.1), dplyr , lubridate , assertthat , readr , tibble , rlang , stats , tidyr , methods"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/actigraph.sleepr/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "DBI , Rcpp , RcppRoll , RSQLite , dplyr (≥ 1.0.1), tidyr (≥ 1.1.1), assertthat , ggplot2 , lubridate , purrr , rlang , zoo , magrittr , tibble , tidyselect"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "actimetrics",
+        "actigraph.sleepr",
+        "dplyr"
+      ],
+      "relations": [
+        "imports",
+        "imports"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/actimetrics/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.8.0), actiread , actigraph.sleepr (≥ 0.3.1), dplyr , lubridate , assertthat , readr , tibble , rlang , stats , tidyr , methods"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/actigraph.sleepr/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "DBI , Rcpp , RcppRoll , RSQLite , dplyr (≥ 1.0.1), tidyr (≥ 1.1.1), assertthat , ggplot2 , lubridate , purrr , rlang , zoo , magrittr , tibble , tidyselect"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "actimetrics",
+        "actigraph.sleepr",
+        "tidyr"
+      ],
+      "relations": [
+        "imports",
+        "imports"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/actimetrics/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.8.0), actiread , actigraph.sleepr (≥ 0.3.1), dplyr , lubridate , assertthat , readr , tibble , rlang , stats , tidyr , methods"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/actigraph.sleepr/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "DBI , Rcpp , RcppRoll , RSQLite , dplyr (≥ 1.0.1), tidyr (≥ 1.1.1), assertthat , ggplot2 , lubridate , purrr , rlang , zoo , magrittr , tibble , tidyselect"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "actimetrics",
+        "actigraph.sleepr",
+        "ggplot2"
+      ],
+      "relations": [
+        "imports",
+        "imports"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/actimetrics/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.8.0), actiread , actigraph.sleepr (≥ 0.3.1), dplyr , lubridate , assertthat , readr , tibble , rlang , stats , tidyr , methods"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/actigraph.sleepr/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "DBI , Rcpp , RcppRoll , RSQLite , dplyr (≥ 1.0.1), tidyr (≥ 1.1.1), assertthat , ggplot2 , lubridate , purrr , rlang , zoo , magrittr , tibble , tidyselect"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "actimetrics",
+        "actigraph.sleepr",
+        "lubridate"
+      ],
+      "relations": [
+        "imports",
+        "imports"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/actimetrics/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.8.0), actiread , actigraph.sleepr (≥ 0.3.1), dplyr , lubridate , assertthat , readr , tibble , rlang , stats , tidyr , methods"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/actigraph.sleepr/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "DBI , Rcpp , RcppRoll , RSQLite , dplyr (≥ 1.0.1), tidyr (≥ 1.1.1), assertthat , ggplot2 , lubridate , purrr , rlang , zoo , magrittr , tibble , tidyselect"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "actimetrics",
+        "actigraph.sleepr",
+        "purrr"
+      ],
+      "relations": [
+        "imports",
+        "imports"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/actimetrics/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.8.0), actiread , actigraph.sleepr (≥ 0.3.1), dplyr , lubridate , assertthat , readr , tibble , rlang , stats , tidyr , methods"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/actigraph.sleepr/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "DBI , Rcpp , RcppRoll , RSQLite , dplyr (≥ 1.0.1), tidyr (≥ 1.1.1), assertthat , ggplot2 , lubridate , purrr , rlang , zoo , magrittr , tibble , tidyselect"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "actimetrics",
+        "actigraph.sleepr",
+        "rlang"
+      ],
+      "relations": [
+        "imports",
+        "imports"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/actimetrics/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.8.0), actiread , actigraph.sleepr (≥ 0.3.1), dplyr , lubridate , assertthat , readr , tibble , rlang , stats , tidyr , methods"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/actigraph.sleepr/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "DBI , Rcpp , RcppRoll , RSQLite , dplyr (≥ 1.0.1), tidyr (≥ 1.1.1), assertthat , ggplot2 , lubridate , purrr , rlang , zoo , magrittr , tibble , tidyselect"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "actimetrics",
+        "actigraph.sleepr",
+        "magrittr"
+      ],
+      "relations": [
+        "imports",
+        "imports"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/actimetrics/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.8.0), actiread , actigraph.sleepr (≥ 0.3.1), dplyr , lubridate , assertthat , readr , tibble , rlang , stats , tidyr , methods"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/actigraph.sleepr/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "DBI , Rcpp , RcppRoll , RSQLite , dplyr (≥ 1.0.1), tidyr (≥ 1.1.1), assertthat , ggplot2 , lubridate , purrr , rlang , zoo , magrittr , tibble , tidyselect"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "actimetrics",
+        "actigraph.sleepr",
+        "tibble"
+      ],
+      "relations": [
+        "imports",
+        "imports"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/actimetrics/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.8.0), actiread , actigraph.sleepr (≥ 0.3.1), dplyr , lubridate , assertthat , readr , tibble , rlang , stats , tidyr , methods"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/actigraph.sleepr/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "DBI , Rcpp , RcppRoll , RSQLite , dplyr (≥ 1.0.1), tidyr (≥ 1.1.1), assertthat , ggplot2 , lubridate , purrr , rlang , zoo , magrittr , tibble , tidyselect"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "actiplot",
+        "actibase",
+        "magrittr"
+      ],
+      "relations": [
+        "imports",
+        "imports"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/actiplot/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.6.0), ggplot2 , hms , rlang"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/actibase/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "magrittr , dplyr , lubridate (≥ 1.9.0), hms , tidyr , assertthat , vctrs"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "actiplot",
+        "actibase",
+        "dplyr"
+      ],
+      "relations": [
+        "imports",
+        "imports"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/actiplot/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.6.0), ggplot2 , hms , rlang"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/actibase/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "magrittr , dplyr , lubridate (≥ 1.9.0), hms , tidyr , assertthat , vctrs"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "actiplot",
+        "actibase",
+        "lubridate"
+      ],
+      "relations": [
+        "imports",
+        "imports"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/actiplot/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.6.0), ggplot2 , hms , rlang"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/actibase/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "magrittr , dplyr , lubridate (≥ 1.9.0), hms , tidyr , assertthat , vctrs"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "actiplot",
+        "actibase",
+        "hms"
+      ],
+      "relations": [
+        "imports",
+        "imports"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/actiplot/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.6.0), ggplot2 , hms , rlang"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/actibase/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "magrittr , dplyr , lubridate (≥ 1.9.0), hms , tidyr , assertthat , vctrs"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "actiplot",
+        "actibase",
+        "tidyr"
+      ],
+      "relations": [
+        "imports",
+        "imports"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/actiplot/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.6.0), ggplot2 , hms , rlang"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/actibase/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "magrittr , dplyr , lubridate (≥ 1.9.0), hms , tidyr , assertthat , vctrs"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "actiplot",
+        "actibase",
+        "vctrs"
+      ],
+      "relations": [
+        "imports",
+        "imports"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/actiplot/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.6.0), ggplot2 , hms , rlang"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/actibase/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "magrittr , dplyr , lubridate (≥ 1.9.0), hms , tidyr , assertthat , vctrs"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "actiread",
+        "actibase",
+        "magrittr"
+      ],
+      "relations": [
+        "imports",
+        "imports"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/actiread/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.9.0), GGIRread , read.gt3x (≥ 0.2.0), R.utils , dplyr , lubridate , assertthat , cli , tibble , readr , tools , utils"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/actibase/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "magrittr , dplyr , lubridate (≥ 1.9.0), hms , tidyr , assertthat , vctrs"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "actiread",
+        "actibase",
+        "dplyr"
+      ],
+      "relations": [
+        "imports",
+        "imports"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/actiread/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.9.0), GGIRread , read.gt3x (≥ 0.2.0), R.utils , dplyr , lubridate , assertthat , cli , tibble , readr , tools , utils"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/actibase/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "magrittr , dplyr , lubridate (≥ 1.9.0), hms , tidyr , assertthat , vctrs"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "actiread",
+        "actibase",
+        "lubridate"
+      ],
+      "relations": [
+        "imports",
+        "imports"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/actiread/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.9.0), GGIRread , read.gt3x (≥ 0.2.0), R.utils , dplyr , lubridate , assertthat , cli , tibble , readr , tools , utils"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/actibase/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "magrittr , dplyr , lubridate (≥ 1.9.0), hms , tidyr , assertthat , vctrs"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "actiread",
+        "actibase",
+        "hms"
+      ],
+      "relations": [
+        "imports",
+        "imports"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/actiread/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.9.0), GGIRread , read.gt3x (≥ 0.2.0), R.utils , dplyr , lubridate , assertthat , cli , tibble , readr , tools , utils"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/actibase/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "magrittr , dplyr , lubridate (≥ 1.9.0), hms , tidyr , assertthat , vctrs"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "actiread",
+        "actibase",
+        "tidyr"
+      ],
+      "relations": [
+        "imports",
+        "imports"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/actiread/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.9.0), GGIRread , read.gt3x (≥ 0.2.0), R.utils , dplyr , lubridate , assertthat , cli , tibble , readr , tools , utils"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/actibase/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "magrittr , dplyr , lubridate (≥ 1.9.0), hms , tidyr , assertthat , vctrs"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "actiread",
+        "actibase",
+        "vctrs"
+      ],
+      "relations": [
+        "imports",
+        "imports"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/actiread/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.9.0), GGIRread , read.gt3x (≥ 0.2.0), R.utils , dplyr , lubridate , assertthat , cli , tibble , readr , tools , utils"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/actibase/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "magrittr , dplyr , lubridate (≥ 1.9.0), hms , tidyr , assertthat , vctrs"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "actisensorlog",
+        "actibase",
+        "magrittr"
+      ],
+      "relations": [
+        "imports",
+        "imports"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/actisensorlog/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.8.0), actiread , assertthat , dplyr , geosphere , janitor , lubridate , lutz , tidyr"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/actibase/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "magrittr , dplyr , lubridate (≥ 1.9.0), hms , tidyr , assertthat , vctrs"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "actisensorlog",
+        "actibase",
+        "dplyr"
+      ],
+      "relations": [
+        "imports",
+        "imports"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/actisensorlog/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.8.0), actiread , assertthat , dplyr , geosphere , janitor , lubridate , lutz , tidyr"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/actibase/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "magrittr , dplyr , lubridate (≥ 1.9.0), hms , tidyr , assertthat , vctrs"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "actisensorlog",
+        "actibase",
+        "lubridate"
+      ],
+      "relations": [
+        "imports",
+        "imports"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/actisensorlog/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.8.0), actiread , assertthat , dplyr , geosphere , janitor , lubridate , lutz , tidyr"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/actibase/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "magrittr , dplyr , lubridate (≥ 1.9.0), hms , tidyr , assertthat , vctrs"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "actisensorlog",
+        "actibase",
+        "hms"
+      ],
+      "relations": [
+        "imports",
+        "imports"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/actisensorlog/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.8.0), actiread , assertthat , dplyr , geosphere , janitor , lubridate , lutz , tidyr"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/actibase/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "magrittr , dplyr , lubridate (≥ 1.9.0), hms , tidyr , assertthat , vctrs"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "actisensorlog",
+        "actibase",
+        "tidyr"
+      ],
+      "relations": [
+        "imports",
+        "imports"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/actisensorlog/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.8.0), actiread , assertthat , dplyr , geosphere , janitor , lubridate , lutz , tidyr"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/actibase/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "magrittr , dplyr , lubridate (≥ 1.9.0), hms , tidyr , assertthat , vctrs"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "actisensorlog",
+        "actibase",
+        "vctrs"
+      ],
+      "relations": [
+        "imports",
+        "imports"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/actisensorlog/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.8.0), actiread , assertthat , dplyr , geosphere , janitor , lubridate , lutz , tidyr"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/actibase/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "magrittr , dplyr , lubridate (≥ 1.9.0), hms , tidyr , assertthat , vctrs"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "actisensorlog",
+        "actiread",
+        "actibase"
+      ],
+      "relations": [
+        "imports",
+        "imports"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/actisensorlog/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.8.0), actiread , assertthat , dplyr , geosphere , janitor , lubridate , lutz , tidyr"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/actiread/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.9.0), GGIRread , read.gt3x (≥ 0.2.0), R.utils , dplyr , lubridate , assertthat , cli , tibble , readr , tools , utils"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "actisensorlog",
+        "actiread",
+        "dplyr"
+      ],
+      "relations": [
+        "imports",
+        "imports"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/actisensorlog/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.8.0), actiread , assertthat , dplyr , geosphere , janitor , lubridate , lutz , tidyr"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/actiread/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.9.0), GGIRread , read.gt3x (≥ 0.2.0), R.utils , dplyr , lubridate , assertthat , cli , tibble , readr , tools , utils"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "actisensorlog",
+        "actiread",
+        "lubridate"
+      ],
+      "relations": [
+        "imports",
+        "imports"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/actisensorlog/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.8.0), actiread , assertthat , dplyr , geosphere , janitor , lubridate , lutz , tidyr"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/actiread/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.9.0), GGIRread , read.gt3x (≥ 0.2.0), R.utils , dplyr , lubridate , assertthat , cli , tibble , readr , tools , utils"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "actisensorlog",
+        "actiread",
+        "cli"
+      ],
+      "relations": [
+        "imports",
+        "imports"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/actisensorlog/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.8.0), actiread , assertthat , dplyr , geosphere , janitor , lubridate , lutz , tidyr"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/actiread/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.9.0), GGIRread , read.gt3x (≥ 0.2.0), R.utils , dplyr , lubridate , assertthat , cli , tibble , readr , tools , utils"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "actisensorlog",
+        "actiread",
+        "tibble"
+      ],
+      "relations": [
+        "imports",
+        "imports"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/actisensorlog/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.8.0), actiread , assertthat , dplyr , geosphere , janitor , lubridate , lutz , tidyr"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/actiread/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.9.0), GGIRread , read.gt3x (≥ 0.2.0), R.utils , dplyr , lubridate , assertthat , cli , tibble , readr , tools , utils"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "actisensorlog",
+        "actiread",
+        "readr"
+      ],
+      "relations": [
+        "imports",
+        "imports"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/actisensorlog/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.8.0), actiread , assertthat , dplyr , geosphere , janitor , lubridate , lutz , tidyr"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/actiread/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.9.0), GGIRread , read.gt3x (≥ 0.2.0), R.utils , dplyr , lubridate , assertthat , cli , tibble , readr , tools , utils"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "actisomni",
+        "actibase",
+        "magrittr"
+      ],
+      "relations": [
+        "imports",
+        "imports"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/actisomni/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.8.0), dplyr , lubridate , assertthat , tibble , stats , asleep (≥ 0.4.0), sleeper"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/actibase/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "magrittr , dplyr , lubridate (≥ 1.9.0), hms , tidyr , assertthat , vctrs"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "actisomni",
+        "actibase",
+        "dplyr"
+      ],
+      "relations": [
+        "imports",
+        "imports"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/actisomni/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.8.0), dplyr , lubridate , assertthat , tibble , stats , asleep (≥ 0.4.0), sleeper"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/actibase/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "magrittr , dplyr , lubridate (≥ 1.9.0), hms , tidyr , assertthat , vctrs"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "actisomni",
+        "actibase",
+        "lubridate"
+      ],
+      "relations": [
+        "imports",
+        "imports"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/actisomni/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.8.0), dplyr , lubridate , assertthat , tibble , stats , asleep (≥ 0.4.0), sleeper"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/actibase/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "magrittr , dplyr , lubridate (≥ 1.9.0), hms , tidyr , assertthat , vctrs"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "actisomni",
+        "actibase",
+        "hms"
+      ],
+      "relations": [
+        "imports",
+        "imports"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/actisomni/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.8.0), dplyr , lubridate , assertthat , tibble , stats , asleep (≥ 0.4.0), sleeper"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/actibase/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "magrittr , dplyr , lubridate (≥ 1.9.0), hms , tidyr , assertthat , vctrs"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "actisomni",
+        "actibase",
+        "tidyr"
+      ],
+      "relations": [
+        "imports",
+        "imports"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/actisomni/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.8.0), dplyr , lubridate , assertthat , tibble , stats , asleep (≥ 0.4.0), sleeper"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/actibase/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "magrittr , dplyr , lubridate (≥ 1.9.0), hms , tidyr , assertthat , vctrs"
+        }
+      ]
+    },
+    {
+      "packages": [
+        "actisomni",
+        "actibase",
+        "vctrs"
+      ],
+      "relations": [
+        "imports",
+        "imports"
+      ],
+      "evidence": [
+        {
+          "url": "https://cran.r-project.org/web/packages/actisomni/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "actibase (≥ 0.8.0), dplyr , lubridate , assertthat , tibble , stats , asleep (≥ 0.4.0), sleeper"
+        },
+        {
+          "url": "https://cran.r-project.org/web/packages/actibase/index.html",
+          "version": 1,
+          "field": "imports",
+          "text": "magrittr , dplyr , lubridate (≥ 1.9.0), hms , tidyr , assertthat , vctrs"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Only explicit Depends/Imports fields establish dependency edges in this audit.",
+    "METACRAN identities may be inferred from /pkg/ URLs; this does not repair stored fields.",
+    "This is a feasibility audit, not the final ontology or evaluation set."
+  ],
+  "metacran_extractor_check": {
+    "extractor_sha256": "30b88ba0a26840a92c061ebd4f66d6a63c0c1d76ae091d0d3ae860a78c52f35d",
+    "mode": "in-memory only; no database changes",
+    "documents": 511,
+    "field_coverage": {
+      "package": 511,
+      "version": 511,
+      "authors": 511,
+      "license": 511,
+      "imports": 453,
+      "suggests": 417
+    },
+    "errors": [],
+    "examples": [
+      {
+        "url": "https://r-pkg.org/pkg/a11yShiny",
+        "fields": {
+          "package": "a11yShiny",
+          "version": "0.1.4",
+          "authors": "Jan Liebnitzky [aut, cre]",
+          "license": "EUPL-1.2",
+          "imports": "shiny , htmltools , DT , ggplot2 , rlang",
+          "suggests": "devtools , covr , knitr , rmarkdown , bslib , testthat"
+        }
+      },
+      {
+        "url": "https://r-pkg.org/pkg/a5R",
+        "fields": {
+          "package": "a5R",
+          "version": "1.0.0",
+          "authors": "Hugh Graham [aut, cre] , belian.earth [cph] , Felix Palmer [ctb, cph] (Author of the bundled 'a5' Rust crate) , Authors of the dependency Rust crates [cph] (see LICENSE.note)",
+          "license": "Apache License (>= 2)",
+          "imports": "cli , rlang , units , utils , vctrs , wk",
+          "suggests": "arrow , grid , knitr , parallel , pillar , rmarkdown , sf , terra , testthat , tibble , tidyr , withr"
+        }
+      },
+      {
+        "url": "https://r-pkg.org/pkg/aae.pop",
+        "fields": {
+          "package": "aae.pop",
+          "version": "0.2.0",
+          "authors": "Jian Yen [aut, cre, cph] , Arthur Rylah Institute for Environmental Research [fnd]",
+          "license": "Apache License 2.0",
+          "imports": "stats , abind , cubature , future.apply , mc2d , nleqslv , rlang",
+          "suggests": "knitr , DiagrammeR , testthat , covr , rmarkdown , remotes , scales"
+        }
+      }
+    ]
+  }
+}
