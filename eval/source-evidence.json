@@ -1,0 +1,3588 @@
+{
+  "schema_version": 1,
+  "corpus_revision": "phase2-2026-12-11-v1",
+  "purpose": "Stored source blocks for offline review, never retrieval input or prompt examples",
+  "payload_sha256": "b062913242c2eed585c6cc7bea54550bd0a1facfbc101d469649789ccbf184c2",
+  "documents": [
+    {
+      "id": 2257,
+      "url": "https://cran.r-project.org/web/packages/AATtools/index.html",
+      "site": "cran",
+      "version": 1,
+      "hash": "2fe5c34d8c63b2e262c44a336577b24bed884efbae70fc5cf3a4ce872c531ba4",
+      "removed": false,
+      "title": "CRAN: Package AATtools",
+      "fields": {
+        "author": "Sercan Kahveci [aut, cre]",
+        "depends": "R (≥ 3.6.0)",
+        "imports": "magrittr , dplyr , doParallel , foreach",
+        "license": "GPL-3",
+        "package": "AATtools",
+        "version": "0.0.3",
+        "published": "2024-08-16",
+        "maintainer": "Sercan Kahveci <sercan.kahveci at plus.ac.at>",
+        "needscompilation": "no"
+      },
+      "blocks": [
+        {
+          "text": "AATtools: Reliability and Scoring Routines for the Approach-Avoidance Task",
+          "type": "h2"
+        },
+        {
+          "text": "Compute approach bias scores using different scoring algorithms, compute bootstrapped and exact split-half reliability estimates, and compute confidence intervals for individual participant scores.",
+          "type": "p"
+        },
+        {
+          "rows": [
+            [
+              "Version:",
+              "0.0.3"
+            ],
+            [
+              "Depends:",
+              "R (≥ 3.6.0)"
+            ],
+            [
+              "Imports:",
+              "magrittr , dplyr , doParallel , foreach"
+            ],
+            [
+              "Published:",
+              "2024-08-16"
+            ],
+            [
+              "DOI:",
+              "10.32614/CRAN.package.AATtools"
+            ],
+            [
+              "Author:",
+              "Sercan Kahveci [aut, cre]"
+            ],
+            [
+              "Maintainer:",
+              "Sercan Kahveci <sercan.kahveci at plus.ac.at>"
+            ],
+            [
+              "BugReports:",
+              "https://github.com/Spiritspeak/AATtools/issues"
+            ],
+            [
+              "License:",
+              "GPL-3"
+            ],
+            [
+              "NeedsCompilation:",
+              "no"
+            ],
+            [
+              "CRAN checks:",
+              "AATtools results"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Documentation:",
+          "type": "h4"
+        },
+        {
+          "rows": [
+            [
+              "Reference manual:",
+              "AATtools.html , AATtools.pdf"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Downloads:",
+          "type": "h4"
+        },
+        {
+          "rows": [
+            [
+              "Package source:",
+              "AATtools_0.0.3.tar.gz"
+            ],
+            [
+              "Windows binaries:",
+              "r-devel: AATtools_0.0.3.zip , r-release: AATtools_0.0.3.zip , r-oldrel: AATtools_0.0.3.zip"
+            ],
+            [
+              "macOS binaries:",
+              "r-release (arm64): AATtools_0.0.3.tgz , r-oldrel (arm64): AATtools_0.0.3.tgz , r-release (x86_64): AATtools_0.0.3.tgz , r-oldrel (x86_64): AATtools_0.0.3.tgz"
+            ],
+            [
+              "Old sources:",
+              "AATtools archive"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Linking:",
+          "type": "h4"
+        },
+        {
+          "text": "Please use the canonical form https://CRAN.R-project.org/package=AATtools to link to this page.",
+          "type": "p"
+        }
+      ]
+    },
+    {
+      "id": 2259,
+      "url": "https://cran.r-project.org/web/packages/ABACUS/index.html",
+      "site": "cran",
+      "version": 1,
+      "hash": "b04534c01a7dbdcad2388e613e198c20e6cc37c13de25a8fb455794ee4402ffe",
+      "removed": false,
+      "title": "CRAN: Package ABACUS",
+      "fields": {
+        "author": "Mintu Nath [aut, cre]",
+        "depends": "R (≥ 3.1.0)",
+        "imports": "ggplot2 (≥ 3.1.0), shiny (≥ 1.3.1)",
+        "license": "GPL-3",
+        "package": "ABACUS",
+        "version": "1.0.0",
+        "suggests": "rmarkdown (≥ 1.13), knitr (≥ 1.22)",
+        "published": "2019-09-20",
+        "maintainer": "Mintu Nath <dr.m.nath at gmail.com>",
+        "needscompilation": "no"
+      },
+      "blocks": [
+        {
+          "text": "ABACUS: Apps Based Activities for Communicating and Understanding Statistics",
+          "type": "h2"
+        },
+        {
+          "text": "A set of Shiny apps for effective communication and understanding in statistics. The current version includes properties of normal distribution, properties of sampling distribution, one-sample z and t tests, two samples independent (unpaired) t test and analysis of variance.",
+          "type": "p"
+        },
+        {
+          "rows": [
+            [
+              "Version:",
+              "1.0.0"
+            ],
+            [
+              "Depends:",
+              "R (≥ 3.1.0)"
+            ],
+            [
+              "Imports:",
+              "ggplot2 (≥ 3.1.0), shiny (≥ 1.3.1)"
+            ],
+            [
+              "Suggests:",
+              "rmarkdown (≥ 1.13), knitr (≥ 1.22)"
+            ],
+            [
+              "Published:",
+              "2019-09-20"
+            ],
+            [
+              "DOI:",
+              "10.32614/CRAN.package.ABACUS"
+            ],
+            [
+              "Author:",
+              "Mintu Nath [aut, cre]"
+            ],
+            [
+              "Maintainer:",
+              "Mintu Nath <dr.m.nath at gmail.com>"
+            ],
+            [
+              "License:",
+              "GPL-3"
+            ],
+            [
+              "URL:",
+              "https://shiny.abdn.ac.uk/Stats/apps/"
+            ],
+            [
+              "NeedsCompilation:",
+              "no"
+            ],
+            [
+              "CRAN checks:",
+              "ABACUS results"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Documentation:",
+          "type": "h4"
+        },
+        {
+          "rows": [
+            [
+              "Reference manual:",
+              "ABACUS.html , ABACUS.pdf"
+            ],
+            [
+              "Vignettes:",
+              "ABACUS Introduction ( source ) ABACUS Activities ( source )"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Downloads:",
+          "type": "h4"
+        },
+        {
+          "rows": [
+            [
+              "Package source:",
+              "ABACUS_1.0.0.tar.gz"
+            ],
+            [
+              "Windows binaries:",
+              "r-devel: ABACUS_1.0.0.zip , r-release: ABACUS_1.0.0.zip , r-oldrel: ABACUS_1.0.0.zip"
+            ],
+            [
+              "macOS binaries:",
+              "r-release (arm64): ABACUS_1.0.0.tgz , r-oldrel (arm64): ABACUS_1.0.0.tgz , r-release (x86_64): ABACUS_1.0.0.tgz , r-oldrel (x86_64): ABACUS_1.0.0.tgz"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Linking:",
+          "type": "h4"
+        },
+        {
+          "text": "Please use the canonical form https://CRAN.R-project.org/package=ABACUS to link to this page.",
+          "type": "p"
+        }
+      ]
+    },
+    {
+      "id": 2251,
+      "url": "https://cran.r-project.org/web/packages/a11yShiny/index.html",
+      "site": "cran",
+      "version": 1,
+      "hash": "8810c38e8c607f04a4de1a22da18f90a559c7bc86bfac46d4e77222a0bb17b43",
+      "removed": false,
+      "title": "CRAN: Package a11yShiny",
+      "fields": {
+        "author": "Jan Liebnitzky [aut, cre]",
+        "depends": "R (≥ 4.1)",
+        "imports": "shiny (≥ 1.9.0), htmltools (≥ 0.5.0), DT , ggplot2 , rlang",
+        "license": "EUPL-1.2",
+        "package": "a11yShiny",
+        "version": "0.1.4",
+        "suggests": "devtools , covr , knitr , rmarkdown , bslib (≥ 0.5.0), testthat (≥ 3.0.0)",
+        "published": "2026-05-27",
+        "maintainer": "Jan Liebnitzky <datenlabor at bmftr.bund.de>",
+        "needscompilation": "no"
+      },
+      "blocks": [
+        {
+          "text": "a11yShiny: Accessibility Enhancements to Popular R Shiny Functions",
+          "type": "h2"
+        },
+        {
+          "text": "Accessible wrappers for popular 'shiny' UI components, enforcing ARIA attributes and structural requirements in line with BITV 2.0 (Barrierefreie-Informationstechnik-Verordnung) and WCAG 2.1 AA. Covers action buttons, text and select inputs, fluid page layouts with HTML landmarks and skip links, 'DT' data tables, and bar and line graphs from 'ggplot2'. Components validate label presence, expose keyboard-accessible ARIA states, and provide a high-contrast toggle. This package was developed by d-fine GmbH on behalf of the German Federal Ministry of Research, Technology and Space (BMFTR).",
+          "type": "p"
+        },
+        {
+          "rows": [
+            [
+              "Version:",
+              "0.1.4"
+            ],
+            [
+              "Depends:",
+              "R (≥ 4.1)"
+            ],
+            [
+              "Imports:",
+              "shiny (≥ 1.9.0), htmltools (≥ 0.5.0), DT , ggplot2 , rlang"
+            ],
+            [
+              "Suggests:",
+              "devtools , covr , knitr , rmarkdown , bslib (≥ 0.5.0), testthat (≥ 3.0.0)"
+            ],
+            [
+              "Published:",
+              "2026-05-27"
+            ],
+            [
+              "DOI:",
+              "10.32614/CRAN.package.a11yShiny"
+            ],
+            [
+              "Author:",
+              "Jan Liebnitzky [aut, cre]"
+            ],
+            [
+              "Maintainer:",
+              "Jan Liebnitzky <datenlabor at bmftr.bund.de>"
+            ],
+            [
+              "BugReports:",
+              "https://gitlab.opencode.de/bmbf/datenlabor/barrierefrei-r/-/issues"
+            ],
+            [
+              "License:",
+              "EUPL-1.2"
+            ],
+            [
+              "URL:",
+              "https://gitlab.opencode.de/bmbf/datenlabor/barrierefrei-r"
+            ],
+            [
+              "NeedsCompilation:",
+              "no"
+            ],
+            [
+              "Materials:",
+              "README , NEWS"
+            ],
+            [
+              "CRAN checks:",
+              "a11yShiny results"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Documentation:",
+          "type": "h4"
+        },
+        {
+          "rows": [
+            [
+              "Reference manual:",
+              "a11yShiny.html , a11yShiny.pdf"
+            ],
+            [
+              "Vignettes:",
+              "Getting Started with a11yShiny ( source , R code )"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Downloads:",
+          "type": "h4"
+        },
+        {
+          "rows": [
+            [
+              "Package source:",
+              "a11yShiny_0.1.4.tar.gz"
+            ],
+            [
+              "Windows binaries:",
+              "r-devel: a11yShiny_0.1.4.zip , r-release: a11yShiny_0.1.4.zip , r-oldrel: a11yShiny_0.1.4.zip"
+            ],
+            [
+              "macOS binaries:",
+              "r-release (arm64): a11yShiny_0.1.4.tgz , r-oldrel (arm64): a11yShiny_0.1.4.tgz , r-release (x86_64): a11yShiny_0.1.4.tgz , r-oldrel (x86_64): a11yShiny_0.1.4.tgz"
+            ],
+            [
+              "Old sources:",
+              "a11yShiny archive"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Linking:",
+          "type": "h4"
+        },
+        {
+          "text": "Please use the canonical form https://CRAN.R-project.org/package=a11yShiny to link to this page.",
+          "type": "p"
+        }
+      ]
+    },
+    {
+      "id": 2262,
+      "url": "https://cran.r-project.org/web/packages/abc.data/index.html",
+      "site": "cran",
+      "version": 1,
+      "hash": "d496e4e4e76960ad01e27b149dcfa1b104d4a3ba1c486c33f281facd7a813230",
+      "removed": false,
+      "title": "CRAN: Package abc.data",
+      "fields": {
+        "author": "Csillery Katalin [aut], Lemaire Louisiane [aut], Francois Olivier [aut], Blum Michael [aut, cre]",
+        "depends": "R (≥ 2.10)",
+        "license": "GPL (≥ 3)",
+        "package": "abc.data",
+        "version": "1.1",
+        "published": "2024-03-24",
+        "maintainer": "Blum Michael <michael.blum.temp at gmail.com>",
+        "needscompilation": "no"
+      },
+      "blocks": [
+        {
+          "text": "abc.data: Data Only: Tools for Approximate Bayesian Computation (ABC)",
+          "type": "h2"
+        },
+        {
+          "text": "Contains data which are used by functions of the 'abc' package.",
+          "type": "p"
+        },
+        {
+          "rows": [
+            [
+              "Version:",
+              "1.1"
+            ],
+            [
+              "Depends:",
+              "R (≥ 2.10)"
+            ],
+            [
+              "Published:",
+              "2024-03-24"
+            ],
+            [
+              "DOI:",
+              "10.32614/CRAN.package.abc.data"
+            ],
+            [
+              "Author:",
+              "Csillery Katalin [aut], Lemaire Louisiane [aut], Francois Olivier [aut], Blum Michael [aut, cre]"
+            ],
+            [
+              "Maintainer:",
+              "Blum Michael <michael.blum.temp at gmail.com>"
+            ],
+            [
+              "License:",
+              "GPL (≥ 3)"
+            ],
+            [
+              "NeedsCompilation:",
+              "no"
+            ],
+            [
+              "CRAN checks:",
+              "abc.data results"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Documentation:",
+          "type": "h4"
+        },
+        {
+          "rows": [
+            [
+              "Reference manual:",
+              "abc.data.html , abc.data.pdf"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Downloads:",
+          "type": "h4"
+        },
+        {
+          "rows": [
+            [
+              "Package source:",
+              "abc.data_1.1.tar.gz"
+            ],
+            [
+              "Windows binaries:",
+              "r-devel: abc.data_1.1.zip , r-release: abc.data_1.1.zip , r-oldrel: abc.data_1.1.zip"
+            ],
+            [
+              "macOS binaries:",
+              "r-release (arm64): abc.data_1.1.tgz , r-oldrel (arm64): abc.data_1.1.tgz , r-release (x86_64): abc.data_1.1.tgz , r-oldrel (x86_64): abc.data_1.1.tgz"
+            ],
+            [
+              "Old sources:",
+              "abc.data archive"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Reverse dependencies:",
+          "type": "h4"
+        },
+        {
+          "rows": [
+            [
+              "Reverse depends:",
+              "abc"
+            ],
+            [
+              "Reverse suggests:",
+              "abctools"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Linking:",
+          "type": "h4"
+        },
+        {
+          "text": "Please use the canonical form https://CRAN.R-project.org/package=abc.data to link to this page.",
+          "type": "p"
+        }
+      ]
+    },
+    {
+      "id": 2261,
+      "url": "https://cran.r-project.org/web/packages/abc/index.html",
+      "site": "cran",
+      "version": 1,
+      "hash": "d54821ef25cc43271929a53041c9805253af204f7d1b026c5f326010c8dafde7",
+      "removed": false,
+      "title": "CRAN: Package abc",
+      "fields": {
+        "author": "Csillery Katalin [aut], Lemaire Louisiane [aut], Francois Olivier [aut], Blum Michael [aut, cre]",
+        "depends": "R (≥ 2.10), abc.data , nnet , quantreg , MASS , locfit",
+        "license": "GPL (≥ 3)",
+        "package": "abc",
+        "version": "2.2.2",
+        "published": "2024-12-03",
+        "maintainer": "Blum Michael <michael.blum.temp at gmail.com>",
+        "needscompilation": "no"
+      },
+      "blocks": [
+        {
+          "text": "abc: Tools for Approximate Bayesian Computation (ABC)",
+          "type": "h2"
+        },
+        {
+          "text": "Implements several ABC algorithms for performing parameter estimation, model selection, and goodness-of-fit. Cross-validation tools are also available for measuring the accuracy of ABC estimates, and to calculate the misclassification probabilities of different models.",
+          "type": "p"
+        },
+        {
+          "rows": [
+            [
+              "Version:",
+              "2.2.2"
+            ],
+            [
+              "Depends:",
+              "R (≥ 2.10), abc.data , nnet , quantreg , MASS , locfit"
+            ],
+            [
+              "Published:",
+              "2024-12-03"
+            ],
+            [
+              "DOI:",
+              "10.32614/CRAN.package.abc"
+            ],
+            [
+              "Author:",
+              "Csillery Katalin [aut], Lemaire Louisiane [aut], Francois Olivier [aut], Blum Michael [aut, cre]"
+            ],
+            [
+              "Maintainer:",
+              "Blum Michael <michael.blum.temp at gmail.com>"
+            ],
+            [
+              "License:",
+              "GPL (≥ 3)"
+            ],
+            [
+              "NeedsCompilation:",
+              "no"
+            ],
+            [
+              "Citation:",
+              "abc citation info"
+            ],
+            [
+              "Materials:",
+              "README"
+            ],
+            [
+              "In views:",
+              "Bayesian"
+            ],
+            [
+              "CRAN checks:",
+              "abc results"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Documentation:",
+          "type": "h4"
+        },
+        {
+          "rows": [
+            [
+              "Reference manual:",
+              "abc.html , abc.pdf"
+            ],
+            [
+              "Vignettes:",
+              "ABC ( source , R code )"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Downloads:",
+          "type": "h4"
+        },
+        {
+          "rows": [
+            [
+              "Package source:",
+              "abc_2.2.2.tar.gz"
+            ],
+            [
+              "Windows binaries:",
+              "r-devel: abc_2.2.2.zip , r-release: abc_2.2.2.zip , r-oldrel: abc_2.2.2.zip"
+            ],
+            [
+              "macOS binaries:",
+              "r-release (arm64): abc_2.2.2.tgz , r-oldrel (arm64): abc_2.2.2.tgz , r-release (x86_64): abc_2.2.2.tgz , r-oldrel (x86_64): abc_2.2.2.tgz"
+            ],
+            [
+              "Old sources:",
+              "abc archive"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Reverse dependencies:",
+          "type": "h4"
+        },
+        {
+          "rows": [
+            [
+              "Reverse depends:",
+              "abctools , EasyABC"
+            ],
+            [
+              "Reverse imports:",
+              "eam , ecolottery , MaxWiK , poems"
+            ],
+            [
+              "Reverse suggests:",
+              "abcpp , coala , multiRL"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Linking:",
+          "type": "h4"
+        },
+        {
+          "text": "Please use the canonical form https://CRAN.R-project.org/package=abc to link to this page.",
+          "type": "p"
+        }
+      ]
+    },
+    {
+      "id": 2272,
+      "url": "https://cran.r-project.org/web/packages/abctools/index.html",
+      "site": "cran",
+      "version": 1,
+      "hash": "0412273768bd574a072ee126c0a79c44517325006afd970d3b3a7301b7d8e78e",
+      "removed": false,
+      "title": "CRAN: Package abctools",
+      "fields": {
+        "author": "Matt Nunes [aut, cre], Dennis Prangle [aut], Guilherme Rodrigues [ctb]",
+        "depends": "R (≥ 2.10), abc , abind , parallel , plyr , Hmisc",
+        "imports": "methods",
+        "license": "GPL-2 | GPL-3 [expanded from: GPL (≥ 2)]",
+        "package": "abctools",
+        "version": "1.1.8",
+        "suggests": "ggplot2 , abc.data",
+        "published": "2025-07-25",
+        "maintainer": "Matt Nunes <nunesrpackages at gmail.com>",
+        "needscompilation": "yes"
+      },
+      "blocks": [
+        {
+          "text": "abctools: Tools for ABC Analyses",
+          "type": "h2"
+        },
+        {
+          "text": "Tools for approximate Bayesian computation including summary statistic selection and assessing coverage. See Nunes and Prangle (2015) < doi:10.32614/RJ-2015-030 > and Rodrigues, Prangle and Sisson (2018) < doi:10.1016/j.csda.2018.04.004 >.",
+          "type": "p"
+        },
+        {
+          "rows": [
+            [
+              "Version:",
+              "1.1.8"
+            ],
+            [
+              "Depends:",
+              "R (≥ 2.10), abc , abind , parallel , plyr , Hmisc"
+            ],
+            [
+              "Imports:",
+              "methods"
+            ],
+            [
+              "Suggests:",
+              "ggplot2 , abc.data"
+            ],
+            [
+              "Published:",
+              "2025-07-25"
+            ],
+            [
+              "DOI:",
+              "10.32614/CRAN.package.abctools"
+            ],
+            [
+              "Author:",
+              "Matt Nunes [aut, cre], Dennis Prangle [aut], Guilherme Rodrigues [ctb]"
+            ],
+            [
+              "Maintainer:",
+              "Matt Nunes <nunesrpackages at gmail.com>"
+            ],
+            [
+              "BugReports:",
+              "https://github.com/dennisprangle/abctools/issues"
+            ],
+            [
+              "License:",
+              "GPL-2 | GPL-3 [expanded from: GPL (≥ 2)]"
+            ],
+            [
+              "URL:",
+              "https://github.com/dennisprangle/abctools"
+            ],
+            [
+              "NeedsCompilation:",
+              "yes"
+            ],
+            [
+              "Citation:",
+              "abctools citation info"
+            ],
+            [
+              "CRAN checks:",
+              "abctools results"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Documentation:",
+          "type": "h4"
+        },
+        {
+          "rows": [
+            [
+              "Reference manual:",
+              "abctools.html , abctools.pdf"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Downloads:",
+          "type": "h4"
+        },
+        {
+          "rows": [
+            [
+              "Package source:",
+              "abctools_1.1.8.tar.gz"
+            ],
+            [
+              "Windows binaries:",
+              "r-devel: abctools_1.1.8.zip , r-release: abctools_1.1.8.zip , r-oldrel: abctools_1.1.8.zip"
+            ],
+            [
+              "macOS binaries:",
+              "r-release (arm64): abctools_1.1.8.tgz , r-oldrel (arm64): abctools_1.1.8.tgz , r-release (x86_64): abctools_1.1.8.tgz , r-oldrel (x86_64): abctools_1.1.8.tgz"
+            ],
+            [
+              "Old sources:",
+              "abctools archive"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Linking:",
+          "type": "h4"
+        },
+        {
+          "text": "Please use the canonical form https://CRAN.R-project.org/package=abctools to link to this page.",
+          "type": "p"
+        }
+      ]
+    },
+    {
+      "id": 2281,
+      "url": "https://cran.r-project.org/web/packages/abind/index.html",
+      "site": "cran",
+      "version": 1,
+      "hash": "861a11f552d838f036d9a55f9c30cd466c07b2632385887dc9c9b4d7b104e65d",
+      "removed": false,
+      "title": "CRAN: Package abind",
+      "fields": {
+        "author": "Tony Plate [aut, cre], Richard Heiberger [aut]",
+        "depends": "R (≥ 1.5.0)",
+        "imports": "methods , utils",
+        "license": "MIT + file LICENSE",
+        "package": "abind",
+        "version": "1.4-8",
+        "published": "2024-09-12",
+        "maintainer": "Tony Plate <tplate at acm.org>",
+        "needscompilation": "no"
+      },
+      "blocks": [
+        {
+          "text": "abind: Combine Multidimensional Arrays",
+          "type": "h2"
+        },
+        {
+          "text": "Combine multidimensional arrays into a single array. This is a generalization of 'cbind' and 'rbind'. Works with vectors, matrices, and higher-dimensional arrays (aka tensors). Also provides functions 'adrop', 'asub', and 'afill' for manipulating, extracting and replacing data in arrays.",
+          "type": "p"
+        },
+        {
+          "rows": [
+            [
+              "Version:",
+              "1.4-8"
+            ],
+            [
+              "Depends:",
+              "R (≥ 1.5.0)"
+            ],
+            [
+              "Imports:",
+              "methods , utils"
+            ],
+            [
+              "Published:",
+              "2024-09-12"
+            ],
+            [
+              "DOI:",
+              "10.32614/CRAN.package.abind"
+            ],
+            [
+              "Author:",
+              "Tony Plate [aut, cre], Richard Heiberger [aut]"
+            ],
+            [
+              "Maintainer:",
+              "Tony Plate <tplate at acm.org>"
+            ],
+            [
+              "License:",
+              "MIT + file LICENSE"
+            ],
+            [
+              "NeedsCompilation:",
+              "no"
+            ],
+            [
+              "Materials:",
+              "ChangeLog"
+            ],
+            [
+              "CRAN checks:",
+              "abind results"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Documentation:",
+          "type": "h4"
+        },
+        {
+          "rows": [
+            [
+              "Reference manual:",
+              "abind.html , abind.pdf"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Downloads:",
+          "type": "h4"
+        },
+        {
+          "rows": [
+            [
+              "Package source:",
+              "abind_1.4-8.tar.gz"
+            ],
+            [
+              "Windows binaries:",
+              "r-devel: abind_1.4-8.zip , r-release: abind_1.4-8.zip , r-oldrel: abind_1.4-8.zip"
+            ],
+            [
+              "macOS binaries:",
+              "r-release (arm64): abind_1.4-8.tgz , r-oldrel (arm64): abind_1.4-8.tgz , r-release (x86_64): abind_1.4-8.tgz , r-oldrel (x86_64): abind_1.4-8.tgz"
+            ],
+            [
+              "Old sources:",
+              "abind archive"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Reverse dependencies:",
+          "type": "h4"
+        },
+        {
+          "rows": [
+            [
+              "Reverse depends:",
+              "abctools , adsasi , BCBCSF , bootkmeans , CNORdt , CPMCGLM , crrcbcv , FactorCopula , FISHalyseR , forestplot , fractaldim , funLBM , magic , mlogitBMA , multipol , mvmesh , mvProbit , mvSLOUCH , plfm , pop.lion , pop.wolf , population , RcmdrPlugin.EBM , riboSeqR , rpm , S4Arrays , smfsb , spatstat.sparse , SphericalCubature , stars , zoib"
+            ],
+            [
+              "Reverse imports:",
+              "aae.pop , ActiveLearning4SPM , aihuman , ALDEx3 , AlignLV , alleHap , APRScenario , arm , Arothron , autonomics , baker , bamp , bartXViz , BATSS , BayesBrainMap , BayesForge , bayesPop , BayesS5 , baySeq , BCClong , BEclear , bedrock , berryFunctions , BGVAR , BigVAR , biomod2 , bmco , BMIselect , bootnet , boral , brainGraph , brms , car , Cascade , CatsCradle , CFC , charisma , cito , cogirt , colordistance , cols4all , conos , copre , CoTiMA , crunch , CSDownscale , CSTools , curvir , cypress , deepgp , diceR , dmbc , DRsurvCRT , easyNCDF , EBImage , EBMAforecast , EMC2 , EventPointer , eventstream , expertsurv , eyetools , fect , fic , FINN , fishpond , fitnmr , FKmL , FLAMES , flocker , flowcatchR , funData , gasmodel , GCPBayes , GenericML , GeomArchetypal , georob , geostatsp , ggimg , ggspatial , GGUM , glmfitmiss , Gmisc , grec , greta , GWEX , h5vc , hdiVAR , HH , HiLDA , HLSM , hmetad , Hmsc , IAcsSPCR , imcRtools , iNEXT.beta3D , integIRTy , interplot , IPMbook , ISLET , islify , isoWater , JMbayes2 , Karen , kerasnip , kgschart , lacunr , lame , latentnet , lavaSearch2 , ldsep , LeMaRns , LifeInsureR , limorhyde2 , LOCOM2 , LOMAR , long2lstmarray , LSDinterface , LSDirf , LSDsensitivity , MachineShop , magclass , mariner , mashr , MAST , mbest , mcmcr , mcmsupply , merTools , metabom8 , MFPCA , mgc , micemd , MicroMoB , misaem , mlma , mlVAR , MM , mMARCH.AC , modnets , mpower , mrfDepth , MSEtool , multilevelcoda , MultiNMix , ncdfCF , nerfplus , NetRep , NetworkChange , neurobase , neuroim , nlist , oceanmap , OncoBayes2 , openCR , OpenRepGrid , OPI , opImputation , ordbetareg , origami , oro.nifti , PAIRADISE , PartialNetwork , patternize , Patterns , pcalg , PCMBase , PCMBaseCpp , PLMIX , pmlsp , poliscidata , polykde , polyqtlR , posterior , postpack , pressuRe , ProfileGLMM , profoc , projpred , proteus , qgraph , quantspec , quest , r.jive , R2jags , RBesT , Rcmdr , RcmdrMisc , recolorize , rerddapXtracto , resourcecode , rfPermute , RItools , RLumCarlo , RNCEP , rofanova , RootscanR , rrscale , RSTr , rtide , s2dv , salmonMSE , SAMGEP , SAMtool , sbivar , scpi , scTensor , sdmTMB , secr , secrdesign , segmentSeq , SelectBoost , sharp , sjSDM , skiftiTools , smacpod , smcfcs , snfa , SOMMD , SoundShape , spAbundance , spagmix , spant , SparseTSCGM , SpatialDownscaling , spatPomp , spatstat.explore , spatstat.model , SpecDetec , spFFBS , spinner , spNetwork , spOccupancy , StabMap , startR , stfit , str2str , stratastats , swfscMisc , targeted , telescope , templateICAr , tensorBSS , tensorTS , tetragon , tinyVAST , torchvision , treeclim , tsgc , TSLSTMplus , tsmarch , TTR.PGM , twig , Umatrix , unfold , uniformly , viewpoly , wavScalogram , webSDM , xLLiM , ZVCV"
+            ],
+            [
+              "Reverse suggests:",
+              "Anthropometry , autoimage , BayesfMRI , BGGM , bioimagetools , BloodCancerMultiOmics2017 , bpcp , broadcast , bsitar , camtrapR , changepoints , copula , detrendr , drake , einops , fmriAR , greta.dynamics , hilbertSimilarity , Hmisc , hyper2 , ijtiff , kyotil , mimager , multivator , mvtweedie , nandb , netify , paleomorph , plyr , RcmdrPlugin.EZR , RcmdrPlugin.NMBU , rosm , spBPS , specieschrom , starsTileServer , TensorTest2D , tfhub"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Linking:",
+          "type": "h4"
+        },
+        {
+          "text": "Please use the canonical form https://CRAN.R-project.org/package=abind to link to this page.",
+          "type": "p"
+        }
+      ]
+    },
+    {
+      "id": 2333,
+      "url": "https://cran.r-project.org/web/packages/acepack/index.html",
+      "site": "cran",
+      "version": 1,
+      "hash": "3e9564167dbc4bdb4505b87b0fbcb4b59883a0acb2c57fa3302c7824d489047c",
+      "removed": false,
+      "title": "CRAN: Package acepack",
+      "fields": {
+        "author": "Phil Spector [aut], Jerome Friedman [aut], Robert Tibshirani [aut], Thomas Lumley [aut], Shawn Garbett [cre, aut], Jonathan Baron [aut], Bernhard Klar [aut], Scott Chasalow [aut]",
+        "license": "MIT + file LICENSE",
+        "package": "acepack",
+        "version": "1.6.3",
+        "suggests": "testthat , roxygen2",
+        "published": "2025-08-29",
+        "maintainer": "Shawn Garbett <shawn.garbett at vumc.org>",
+        "needscompilation": "yes"
+      },
+      "blocks": [
+        {
+          "text": "acepack: ACE and AVAS for Selecting Multiple Regression Transformations",
+          "type": "h2"
+        },
+        {
+          "text": "Two nonparametric methods for multiple regression transform selection are provided. The first, Alternating Conditional Expectations (ACE), is an algorithm to find the fixed point of maximal correlation, i.e. it finds a set of transformed response variables that maximizes R^2 using smoothing functions [see Breiman, L., and J.H. Friedman. 1985. \"Estimating Optimal Transformations for Multiple Regression and Correlation\". Journal of the American Statistical Association. 80:580-598. < doi:10.1080/01621459.1985.10478157 >]. Also included is the Additivity Variance Stabilization (AVAS) method which works better than ACE when correlation is low [see Tibshirani, R. 1986. \"Estimating Transformations for Regression via Additivity and Variance Stabilization\". Journal of the American Statistical Association. 83:394-405. < doi:10.1080/01621459.1988.10478610 >]. A good introduction to these two methods is in chapter 16 of Frank Harrell's \"Regression Modeling Strategies\" in the Springer Series in Statistics. A permutation independence test is included from [Holzmann, H., Klar, B. 2025. \"Lancaster correlation - a new dependence measure linked to maximum correlation\". Scandinavian Journal of Statistics. 52(1):145-169 < doi:10.1111/sjos.12733 >].",
+          "type": "p"
+        },
+        {
+          "rows": [
+            [
+              "Version:",
+              "1.6.3"
+            ],
+            [
+              "Suggests:",
+              "testthat , roxygen2"
+            ],
+            [
+              "Published:",
+              "2025-08-29"
+            ],
+            [
+              "DOI:",
+              "10.32614/CRAN.package.acepack"
+            ],
+            [
+              "Author:",
+              "Phil Spector [aut], Jerome Friedman [aut], Robert Tibshirani [aut], Thomas Lumley [aut], Shawn Garbett [cre, aut], Jonathan Baron [aut], Bernhard Klar [aut], Scott Chasalow [aut]"
+            ],
+            [
+              "Maintainer:",
+              "Shawn Garbett <shawn.garbett at vumc.org>"
+            ],
+            [
+              "License:",
+              "MIT + file LICENSE"
+            ],
+            [
+              "NeedsCompilation:",
+              "yes"
+            ],
+            [
+              "Materials:",
+              "README , NEWS"
+            ],
+            [
+              "CRAN checks:",
+              "acepack results"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Documentation:",
+          "type": "h4"
+        },
+        {
+          "rows": [
+            [
+              "Reference manual:",
+              "acepack.html , acepack.pdf"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Downloads:",
+          "type": "h4"
+        },
+        {
+          "rows": [
+            [
+              "Package source:",
+              "acepack_1.6.3.tar.gz"
+            ],
+            [
+              "Windows binaries:",
+              "r-devel: acepack_1.6.3.zip , r-release: acepack_1.6.3.zip , r-oldrel: acepack_1.6.3.zip"
+            ],
+            [
+              "macOS binaries:",
+              "r-release (arm64): acepack_1.6.3.tgz , r-oldrel (arm64): acepack_1.6.3.tgz , r-release (x86_64): acepack_1.6.3.tgz , r-oldrel (x86_64): acepack_1.6.3.tgz"
+            ],
+            [
+              "Old sources:",
+              "acepack archive"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Reverse dependencies:",
+          "type": "h4"
+        },
+        {
+          "rows": [
+            [
+              "Reverse depends:",
+              "nlts"
+            ],
+            [
+              "Reverse imports:",
+              "stops"
+            ],
+            [
+              "Reverse suggests:",
+              "bullseye , Hmisc"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Linking:",
+          "type": "h4"
+        },
+        {
+          "text": "Please use the canonical form https://CRAN.R-project.org/package=acepack to link to this page.",
+          "type": "p"
+        }
+      ]
+    },
+    {
+      "id": 2366,
+      "url": "https://cran.r-project.org/web/packages/actibase/index.html",
+      "site": "cran",
+      "version": 1,
+      "hash": "df02f6bd87adf3e156b9711f3ac2daa3913c33959aea49beaa67945132ce6d01",
+      "removed": false,
+      "title": "CRAN: Package actibase",
+      "fields": {
+        "author": "John Muschelli [aut, cre]",
+        "depends": "R (≥ 4.1.0)",
+        "imports": "magrittr , dplyr , lubridate (≥ 1.9.0), hms , tidyr , assertthat , vctrs",
+        "license": "GPL-3",
+        "package": "actibase",
+        "version": "0.9.0",
+        "suggests": "testthat (≥ 3.0.0), utils , covr , knitr , rmarkdown , readr",
+        "published": "2026-11-16",
+        "maintainer": "John Muschelli <muschellij2 at gmail.com>",
+        "needscompilation": "no"
+      },
+      "blocks": [
+        {
+          "text": "actibase: Baseline Functions for Actigraphy and Activity Processing and Analysis",
+          "type": "h2"
+        },
+        {
+          "text": "Provides baseline functions for actigraphy and activity data. This package is intended to be extended by downstream overlays such as 'actiread', 'actimetrics', and 'stepcount'.",
+          "type": "p"
+        },
+        {
+          "rows": [
+            [
+              "Version:",
+              "0.9.0"
+            ],
+            [
+              "Depends:",
+              "R (≥ 4.1.0)"
+            ],
+            [
+              "Imports:",
+              "magrittr , dplyr , lubridate (≥ 1.9.0), hms , tidyr , assertthat , vctrs"
+            ],
+            [
+              "Suggests:",
+              "testthat (≥ 3.0.0), utils , covr , knitr , rmarkdown , readr"
+            ],
+            [
+              "Published:",
+              "2026-11-16"
+            ],
+            [
+              "DOI:",
+              "10.32614/CRAN.package.actibase"
+            ],
+            [
+              "Author:",
+              "John Muschelli [aut, cre]"
+            ],
+            [
+              "Maintainer:",
+              "John Muschelli <muschellij2 at gmail.com>"
+            ],
+            [
+              "BugReports:",
+              "https://github.com/jhuwit/actibase/issues"
+            ],
+            [
+              "License:",
+              "GPL-3"
+            ],
+            [
+              "URL:",
+              "https://github.com/jhuwit/actibase , https://jhuwit.github.io/actibase/"
+            ],
+            [
+              "NeedsCompilation:",
+              "no"
+            ],
+            [
+              "Materials:",
+              "README , NEWS"
+            ],
+            [
+              "CRAN checks:",
+              "actibase results"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Documentation:",
+          "type": "h4"
+        },
+        {
+          "rows": [
+            [
+              "Reference manual:",
+              "actibase.html , actibase.pdf"
+            ],
+            [
+              "Vignettes:",
+              "Mapping NHANES PAM quality flags ( source , R code )"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Downloads:",
+          "type": "h4"
+        },
+        {
+          "rows": [
+            [
+              "Package source:",
+              "actibase_0.9.0.tar.gz"
+            ],
+            [
+              "Windows binaries:",
+              "r-devel: actibase_0.9.0.zip , r-release: actibase_0.9.0.zip , r-oldrel: actibase_0.9.0.zip"
+            ],
+            [
+              "macOS binaries:",
+              "r-release (arm64): actibase_0.9.0.tgz , r-oldrel (arm64): actibase_0.9.0.tgz , r-release (x86_64): actibase_0.9.0.tgz , r-oldrel (x86_64): actibase_0.9.0.tgz"
+            ],
+            [
+              "Old sources:",
+              "actibase archive"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Reverse dependencies:",
+          "type": "h4"
+        },
+        {
+          "rows": [
+            [
+              "Reverse imports:",
+              "actimetrics , actiplot , actiread , actisensorlog , actisomni , rester , walking"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Linking:",
+          "type": "h4"
+        },
+        {
+          "text": "Please use the canonical form https://CRAN.R-project.org/package=actibase to link to this page.",
+          "type": "p"
+        }
+      ]
+    },
+    {
+      "id": 2372,
+      "url": "https://cran.r-project.org/web/packages/actiplot/index.html",
+      "site": "cran",
+      "version": 1,
+      "hash": "991648a830949fff8e40b4aadbd155a4b5376545118b720fbc5fdc2f803d26b1",
+      "removed": false,
+      "title": "CRAN: Package actiplot",
+      "fields": {
+        "author": "John Muschelli [aut, cre]",
+        "depends": "R (≥ 3.5)",
+        "imports": "actibase (≥ 0.6.0), ggplot2 , hms , rlang",
+        "license": "GPL-3",
+        "package": "actiplot",
+        "version": "0.1.0",
+        "suggests": "testthat (≥ 3.0.0), covr , knitr , rmarkdown , dplyr , vdiffr",
+        "published": "2026-10-16",
+        "maintainer": "John Muschelli <muschellij2 at gmail.com>",
+        "needscompilation": "no"
+      },
+      "blocks": [
+        {
+          "text": "actiplot: Plotting Minute-Level Activity Data",
+          "type": "h2"
+        },
+        {
+          "text": "Provides 'ggplot2' plots for minute-level activity data, including step counts and activity counts. Time series can be displayed over the full recording period or aligned by time of day and faceted into one row per date. Includes example activity data described by Chadwell et al. (2019) < doi:10.1038/s41597-019-0211-6 >.",
+          "type": "p"
+        },
+        {
+          "rows": [
+            [
+              "Version:",
+              "0.1.0"
+            ],
+            [
+              "Depends:",
+              "R (≥ 3.5)"
+            ],
+            [
+              "Imports:",
+              "actibase (≥ 0.6.0), ggplot2 , hms , rlang"
+            ],
+            [
+              "Suggests:",
+              "testthat (≥ 3.0.0), covr , knitr , rmarkdown , dplyr , vdiffr"
+            ],
+            [
+              "Published:",
+              "2026-10-16"
+            ],
+            [
+              "DOI:",
+              "10.32614/CRAN.package.actiplot"
+            ],
+            [
+              "Author:",
+              "John Muschelli [aut, cre]"
+            ],
+            [
+              "Maintainer:",
+              "John Muschelli <muschellij2 at gmail.com>"
+            ],
+            [
+              "BugReports:",
+              "https://github.com/jhuwit/actiplot/issues"
+            ],
+            [
+              "License:",
+              "GPL-3"
+            ],
+            [
+              "URL:",
+              "https://github.com/jhuwit/actiplot , https://jhuwit.github.io/actiplot/"
+            ],
+            [
+              "NeedsCompilation:",
+              "no"
+            ],
+            [
+              "Materials:",
+              "README , NEWS"
+            ],
+            [
+              "CRAN checks:",
+              "actiplot results"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Documentation:",
+          "type": "h4"
+        },
+        {
+          "rows": [
+            [
+              "Reference manual:",
+              "actiplot.html , actiplot.pdf"
+            ],
+            [
+              "Vignettes:",
+              "Plotting Minute-Level Activity Data ( source , R code )"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Downloads:",
+          "type": "h4"
+        },
+        {
+          "rows": [
+            [
+              "Package source:",
+              "actiplot_0.1.0.tar.gz"
+            ],
+            [
+              "Windows binaries:",
+              "r-devel: actiplot_0.1.0.zip , r-release: actiplot_0.1.0.zip , r-oldrel: actiplot_0.1.0.zip"
+            ],
+            [
+              "macOS binaries:",
+              "r-release (arm64): actiplot_0.1.0.tgz , r-oldrel (arm64): actiplot_0.1.0.tgz , r-release (x86_64): actiplot_0.1.0.tgz , r-oldrel (x86_64): actiplot_0.1.0.tgz"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Linking:",
+          "type": "h4"
+        },
+        {
+          "text": "Please use the canonical form https://CRAN.R-project.org/package=actiplot to link to this page.",
+          "type": "p"
+        }
+      ]
+    },
+    {
+      "id": 2373,
+      "url": "https://cran.r-project.org/web/packages/actiread/index.html",
+      "site": "cran",
+      "version": 1,
+      "hash": "aab0f69ca3a83f45a28bc42aa522ad457e273866219fcbd575c3a574dfe574b2",
+      "removed": false,
+      "title": "CRAN: Package actiread",
+      "fields": {
+        "author": "John Muschelli [aut, cre]",
+        "depends": "R (≥ 4.1.0)",
+        "imports": "actibase (≥ 0.9.0), GGIRread , read.gt3x (≥ 0.2.0), R.utils , dplyr , lubridate , assertthat , cli , tibble , readr , tools , utils",
+        "license": "GPL-3",
+        "package": "actiread",
+        "version": "0.10.0",
+        "suggests": "testthat (≥ 3.0.0), covr , knitr , rmarkdown , reticulate , arrow",
+        "published": "2026-11-24",
+        "maintainer": "John Muschelli <muschellij2 at gmail.com>",
+        "needscompilation": "no"
+      },
+      "blocks": [
+        {
+          "text": "actiread: Baseline Package for Reading Actigraphy and Activity Data",
+          "type": "h2"
+        },
+        {
+          "text": "Provides baseline functions for reading actigraphy and activity data, relying on baseline functions from 'actibase'. Reads data from 'Axivity' 'CWA' < https://axivity.com/ >, ActiGraph 'GT3X' < https://academic.ametris.com/actigraph-wgt3x-bt >, 'GENEActiv' and 'Genea' binary files, 'Parmay Tech Matrix' binary files, 'SensorLog' < https://sensorlog.berndthomas.net/ >, and 'SensorLogger' < https://www.tszheichoi.com/sensorlogger > zipped CSV files.",
+          "type": "p"
+        },
+        {
+          "rows": [
+            [
+              "Version:",
+              "0.10.0"
+            ],
+            [
+              "Depends:",
+              "R (≥ 4.1.0)"
+            ],
+            [
+              "Imports:",
+              "actibase (≥ 0.9.0), GGIRread , read.gt3x (≥ 0.2.0), R.utils , dplyr , lubridate , assertthat , cli , tibble , readr , tools , utils"
+            ],
+            [
+              "Suggests:",
+              "testthat (≥ 3.0.0), covr , knitr , rmarkdown , reticulate , arrow"
+            ],
+            [
+              "Published:",
+              "2026-11-24"
+            ],
+            [
+              "DOI:",
+              "10.32614/CRAN.package.actiread"
+            ],
+            [
+              "Author:",
+              "John Muschelli [aut, cre]"
+            ],
+            [
+              "Maintainer:",
+              "John Muschelli <muschellij2 at gmail.com>"
+            ],
+            [
+              "BugReports:",
+              "https://github.com/jhuwit/actiread/issues"
+            ],
+            [
+              "License:",
+              "GPL-3"
+            ],
+            [
+              "URL:",
+              "https://github.com/jhuwit/actiread , https://jhuwit.github.io/actiread/"
+            ],
+            [
+              "NeedsCompilation:",
+              "no"
+            ],
+            [
+              "Materials:",
+              "README , NEWS"
+            ],
+            [
+              "CRAN checks:",
+              "actiread results"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Documentation:",
+          "type": "h4"
+        },
+        {
+          "rows": [
+            [
+              "Reference manual:",
+              "actiread.html , actiread.pdf"
+            ],
+            [
+              "Vignettes:",
+              "Reading and Manipulating Activity Data ( source , R code )"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Downloads:",
+          "type": "h4"
+        },
+        {
+          "rows": [
+            [
+              "Package source:",
+              "actiread_0.10.0.tar.gz"
+            ],
+            [
+              "Windows binaries:",
+              "r-devel: actiread_0.10.0.zip , r-release: actiread_0.10.0.zip , r-oldrel: actiread_0.10.0.zip"
+            ],
+            [
+              "macOS binaries:",
+              "r-release (arm64): actiread_0.10.0.tgz , r-oldrel (arm64): actiread_0.10.0.tgz , r-release (x86_64): actiread_0.10.0.tgz , r-oldrel (x86_64): actiread_0.10.0.tgz"
+            ],
+            [
+              "Old sources:",
+              "actiread archive"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Reverse dependencies:",
+          "type": "h4"
+        },
+        {
+          "rows": [
+            [
+              "Reverse imports:",
+              "actimetrics , actisensorlog , rester"
+            ],
+            [
+              "Reverse suggests:",
+              "actisomni"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Linking:",
+          "type": "h4"
+        },
+        {
+          "text": "Please use the canonical form https://CRAN.R-project.org/package=actiread to link to this page.",
+          "type": "p"
+        }
+      ]
+    },
+    {
+      "id": 2249,
+      "url": "https://cran.r-project.org/web/packages/actisensorlog/index.html",
+      "site": "cran",
+      "version": 1,
+      "hash": "bb97f0a59b33d108b69598efefd2cf3e5ebaa0c137eac5bf823ab26a852bc69e",
+      "removed": false,
+      "title": "CRAN: Package actisensorlog",
+      "fields": {
+        "author": "John Muschelli [aut, cre]",
+        "depends": "R (≥ 4.1.0)",
+        "imports": "actibase (≥ 0.8.0), actiread , assertthat , dplyr , geosphere , janitor , lubridate , lutz , tidyr",
+        "license": "GPL-3",
+        "package": "actisensorlog",
+        "version": "0.3.0",
+        "suggests": "testthat (≥ 3.0.0), covr , knitr , rmarkdown",
+        "published": "2026-10-22",
+        "maintainer": "John Muschelli <muschellij2 at gmail.com>",
+        "needscompilation": "no"
+      },
+      "blocks": [
+        {
+          "text": "actisensorlog: Summarize 'SensorLog'/'SensorLogger' Activity Data",
+          "type": "h2"
+        },
+        {
+          "text": "Provides functions for analyzing 'SensorLog' < https://sensorlog.berndthomas.net/ > and 'SensorLogger' < https://www.tszheichoi.com/sensorlogger > data.",
+          "type": "p"
+        },
+        {
+          "rows": [
+            [
+              "Version:",
+              "0.3.0"
+            ],
+            [
+              "Depends:",
+              "R (≥ 4.1.0)"
+            ],
+            [
+              "Imports:",
+              "actibase (≥ 0.8.0), actiread , assertthat , dplyr , geosphere , janitor , lubridate , lutz , tidyr"
+            ],
+            [
+              "Suggests:",
+              "testthat (≥ 3.0.0), covr , knitr , rmarkdown"
+            ],
+            [
+              "Published:",
+              "2026-10-22"
+            ],
+            [
+              "DOI:",
+              "10.32614/CRAN.package.actisensorlog"
+            ],
+            [
+              "Author:",
+              "John Muschelli [aut, cre]"
+            ],
+            [
+              "Maintainer:",
+              "John Muschelli <muschellij2 at gmail.com>"
+            ],
+            [
+              "BugReports:",
+              "https://github.com/jhuwit/actisensorlog/issues"
+            ],
+            [
+              "License:",
+              "GPL-3"
+            ],
+            [
+              "URL:",
+              "https://github.com/jhuwit/actisensorlog , https://jhuwit.github.io/actisensorlog/"
+            ],
+            [
+              "NeedsCompilation:",
+              "no"
+            ],
+            [
+              "Materials:",
+              "README , NEWS"
+            ],
+            [
+              "CRAN checks:",
+              "actisensorlog results"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Documentation:",
+          "type": "h4"
+        },
+        {
+          "rows": [
+            [
+              "Reference manual:",
+              "actisensorlog.html , actisensorlog.pdf"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Downloads:",
+          "type": "h4"
+        },
+        {
+          "rows": [
+            [
+              "Package source:",
+              "actisensorlog_0.3.0.tar.gz"
+            ],
+            [
+              "Windows binaries:",
+              "r-devel: actisensorlog_0.3.0.zip , r-release: actisensorlog_0.3.0.zip , r-oldrel: actisensorlog_0.3.0.zip"
+            ],
+            [
+              "macOS binaries:",
+              "r-release (arm64): actisensorlog_0.3.0.tgz , r-oldrel (arm64): actisensorlog_0.3.0.tgz , r-release (x86_64): actisensorlog_0.3.0.tgz , r-oldrel (x86_64): actisensorlog_0.3.0.tgz"
+            ],
+            [
+              "Old sources:",
+              "actisensorlog archive"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Linking:",
+          "type": "h4"
+        },
+        {
+          "text": "Please use the canonical form https://CRAN.R-project.org/package=actisensorlog to link to this page.",
+          "type": "p"
+        }
+      ]
+    },
+    {
+      "id": 2250,
+      "url": "https://cran.r-project.org/web/packages/actisomni/index.html",
+      "site": "cran",
+      "version": 1,
+      "hash": "ce67e3c383f15dda3837341c7729d09ff955cfadc8b801a46010e45beb776209",
+      "removed": false,
+      "title": "CRAN: Package actisomni",
+      "fields": {
+        "author": "John Muschelli [aut, cre]",
+        "depends": "R (≥ 4.1.0)",
+        "imports": "actibase (≥ 0.8.0), dplyr , lubridate , assertthat , tibble , stats , asleep (≥ 0.4.0), sleeper",
+        "license": "GPL-3",
+        "package": "actisomni",
+        "version": "0.5.0",
+        "suggests": "testthat (≥ 3.0.0), utils , covr , knitr , httr , rmarkdown , data.table , reticulate , callr , GGIR , rlang , actimetrics , actiread , rester",
+        "published": "2026-11-13",
+        "maintainer": "John Muschelli <muschellij2 at gmail.com>",
+        "needscompilation": "no"
+      },
+      "blocks": [
+        {
+          "text": "actisomni: Create Sleep Measures of Actigraphy and Activity Analysis",
+          "type": "h2"
+        },
+        {
+          "text": "Estimates sleep from wrist accelerometry and epoch-level activity data. Implements sleep-period-time guiders based on angle changes, posture, least-active periods, sustained inactivity, low activity, and diary or fixed time windows; combines guider windows with sustained-inactivity bouts to produce sleep/wake labels and consensus estimates. Provides diary helpers, and interfaces to the 'asleep', 'sleeper', and 'rester' machine-learning estimators. The angle-based and sustained-inactivity methods are described by van Hees et al. (2015) < doi:10.1371/journal.pone.0142533 > and van Hees et al. (2018) < doi:10.1038/s41598-018-31266-z >; the model estimators are described by Yuan et al. (2024) < doi:10.1038/s41746-024-01065-0 >, Sundararajan et al. (2021) < doi:10.1038/s41598-020-79217-x >, and Lorenzen et al. (2026) < doi:10.64898/2026.01.28.26345056 >.",
+          "type": "p"
+        },
+        {
+          "rows": [
+            [
+              "Version:",
+              "0.5.0"
+            ],
+            [
+              "Depends:",
+              "R (≥ 4.1.0)"
+            ],
+            [
+              "Imports:",
+              "actibase (≥ 0.8.0), dplyr , lubridate , assertthat , tibble , stats , asleep (≥ 0.4.0), sleeper"
+            ],
+            [
+              "Suggests:",
+              "testthat (≥ 3.0.0), utils , covr , knitr , httr , rmarkdown , data.table , reticulate , callr , GGIR , rlang , actimetrics , actiread , rester"
+            ],
+            [
+              "Published:",
+              "2026-11-13"
+            ],
+            [
+              "DOI:",
+              "10.32614/CRAN.package.actisomni"
+            ],
+            [
+              "Author:",
+              "John Muschelli [aut, cre]"
+            ],
+            [
+              "Maintainer:",
+              "John Muschelli <muschellij2 at gmail.com>"
+            ],
+            [
+              "BugReports:",
+              "https://github.com/jhuwit/actisomni/issues"
+            ],
+            [
+              "License:",
+              "GPL-3"
+            ],
+            [
+              "URL:",
+              "https://github.com/jhuwit/actisomni , https://jhuwit.github.io/actisomni/"
+            ],
+            [
+              "NeedsCompilation:",
+              "no"
+            ],
+            [
+              "Materials:",
+              "README , NEWS"
+            ],
+            [
+              "CRAN checks:",
+              "actisomni results"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Documentation:",
+          "type": "h4"
+        },
+        {
+          "rows": [
+            [
+              "Reference manual:",
+              "actisomni.html , actisomni.pdf"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Downloads:",
+          "type": "h4"
+        },
+        {
+          "rows": [
+            [
+              "Package source:",
+              "actisomni_0.5.0.tar.gz"
+            ],
+            [
+              "Windows binaries:",
+              "r-devel: actisomni_0.5.0.zip , r-release: actisomni_0.5.0.zip , r-oldrel: actisomni_0.5.0.zip"
+            ],
+            [
+              "macOS binaries:",
+              "r-release (arm64): actisomni_0.5.0.tgz , r-oldrel (arm64): actisomni_0.5.0.tgz , r-release (x86_64): actisomni_0.5.0.tgz , r-oldrel (x86_64): actisomni_0.5.0.tgz"
+            ],
+            [
+              "Old sources:",
+              "actisomni archive"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Linking:",
+          "type": "h4"
+        },
+        {
+          "text": "Please use the canonical form https://CRAN.R-project.org/package=actisomni to link to this page.",
+          "type": "p"
+        }
+      ]
+    },
+    {
+      "id": 2614,
+      "url": "https://r-pkg.org/pkg/AATtools",
+      "site": "metacran",
+      "version": 1,
+      "hash": "162563f9196494c5e520ab91ab8df5ce09a37e6b00fc7addd9f5df7f097210fc",
+      "removed": false,
+      "title": "AATtools @ METACRAN",
+      "fields": {},
+      "blocks": [
+        {
+          "text": "AATtools",
+          "type": "h1"
+        },
+        {
+          "text": "Reliability and Scoring Routines for the Approach-Avoidance Task",
+          "type": "h1"
+        },
+        {
+          "text": "Compute approach bias scores using different scoring algorithms, compute bootstrapped and exact split-half reliability estimates, and compute confidence intervals for individual participant scores.",
+          "type": "p"
+        },
+        {
+          "text": "Reference manual",
+          "type": "h1"
+        },
+        {
+          "text": "It appears you don't have a PDF plugin for this browser. You can click here to download the reference manual.",
+          "type": "p"
+        },
+        {
+          "text": "0.0.3 by Sercan Kahveci , 2 years ago",
+          "type": "p"
+        },
+        {
+          "text": "Report a bug at https://github.com/Spiritspeak/AATtools/issues",
+          "type": "p"
+        },
+        {
+          "text": "Browse source code at https://github.com/cran/AATtools",
+          "type": "p"
+        },
+        {
+          "text": "Authors: Sercan Kahveci [aut, cre]",
+          "type": "p"
+        },
+        {
+          "text": "Documentation: PDF Manual",
+          "type": "p"
+        },
+        {
+          "text": "GPL-3 license",
+          "type": "p"
+        },
+        {
+          "text": "Imports magrittr , dplyr , doParallel , foreach",
+          "type": "p"
+        },
+        {
+          "text": "See at CRAN",
+          "type": "p"
+        },
+        {
+          "text": "R links",
+          "type": "h3"
+        },
+        {
+          "text": "R homepage",
+          "type": "h4"
+        },
+        {
+          "text": "Download R",
+          "type": "h4"
+        },
+        {
+          "text": "Mailing lists",
+          "type": "h4"
+        },
+        {
+          "text": "R documentation",
+          "type": "h3"
+        },
+        {
+          "text": "R manuals",
+          "type": "h4"
+        },
+        {
+          "text": "R FAQs",
+          "type": "h4"
+        },
+        {
+          "text": "The R Journal",
+          "type": "h4"
+        },
+        {
+          "text": "CRAN links",
+          "type": "h3"
+        },
+        {
+          "text": "CRAN homepage",
+          "type": "h4"
+        },
+        {
+          "text": "CRAN repository policy",
+          "type": "h4"
+        },
+        {
+          "text": "Submit a package",
+          "type": "h4"
+        },
+        {
+          "text": "METACRAN stuff",
+          "type": "h3"
+        },
+        {
+          "text": "About METACRAN",
+          "type": "h4"
+        },
+        {
+          "text": "At github",
+          "type": "h4"
+        },
+        {
+          "text": "Report a bug",
+          "type": "h4"
+        }
+      ]
+    },
+    {
+      "id": 2625,
+      "url": "https://r-pkg.org/pkg/ABACUS",
+      "site": "metacran",
+      "version": 1,
+      "hash": "c5efa3330e31e9e47713ff9feb901dc0f95314f47be1866791f6eadc2942859e",
+      "removed": false,
+      "title": "ABACUS @ METACRAN",
+      "fields": {},
+      "blocks": [
+        {
+          "text": "ABACUS",
+          "type": "h1"
+        },
+        {
+          "text": "Apps Based Activities for Communicating and Understanding Statistics",
+          "type": "h1"
+        },
+        {
+          "text": "A set of Shiny apps for effective communication and understanding in statistics. The current version includes properties of normal distribution, properties of sampling distribution, one-sample z and t tests, two samples independent (unpaired) t test and analysis of variance.",
+          "type": "p"
+        },
+        {
+          "text": "Reference manual",
+          "type": "h1"
+        },
+        {
+          "text": "It appears you don't have a PDF plugin for this browser. You can click here to download the reference manual.",
+          "type": "p"
+        },
+        {
+          "text": "1.0.0 by Mintu Nath , 7 years ago",
+          "type": "p"
+        },
+        {
+          "text": "https://shiny.abdn.ac.uk/Stats/apps/",
+          "type": "p"
+        },
+        {
+          "text": "Browse source code at https://github.com/cran/ABACUS",
+          "type": "p"
+        },
+        {
+          "text": "Authors: Mintu Nath [aut, cre]",
+          "type": "p"
+        },
+        {
+          "text": "Documentation: PDF Manual",
+          "type": "p"
+        },
+        {
+          "text": "GPL-3 license",
+          "type": "p"
+        },
+        {
+          "text": "Imports ggplot2 , shiny",
+          "type": "p"
+        },
+        {
+          "text": "Suggests rmarkdown , knitr",
+          "type": "p"
+        },
+        {
+          "text": "See at CRAN",
+          "type": "p"
+        },
+        {
+          "text": "R links",
+          "type": "h3"
+        },
+        {
+          "text": "R homepage",
+          "type": "h4"
+        },
+        {
+          "text": "Download R",
+          "type": "h4"
+        },
+        {
+          "text": "Mailing lists",
+          "type": "h4"
+        },
+        {
+          "text": "R documentation",
+          "type": "h3"
+        },
+        {
+          "text": "R manuals",
+          "type": "h4"
+        },
+        {
+          "text": "R FAQs",
+          "type": "h4"
+        },
+        {
+          "text": "The R Journal",
+          "type": "h4"
+        },
+        {
+          "text": "CRAN links",
+          "type": "h3"
+        },
+        {
+          "text": "CRAN homepage",
+          "type": "h4"
+        },
+        {
+          "text": "CRAN repository policy",
+          "type": "h4"
+        },
+        {
+          "text": "Submit a package",
+          "type": "h4"
+        },
+        {
+          "text": "METACRAN stuff",
+          "type": "h3"
+        },
+        {
+          "text": "About METACRAN",
+          "type": "h4"
+        },
+        {
+          "text": "At github",
+          "type": "h4"
+        },
+        {
+          "text": "Report a bug",
+          "type": "h4"
+        }
+      ]
+    },
+    {
+      "id": 2612,
+      "url": "https://r-pkg.org/pkg/a11yShiny",
+      "site": "metacran",
+      "version": 1,
+      "hash": "88fdb2e03989daaef6d1992ed15035c0f7c58701029d5c43bebc7cdc40d6d73e",
+      "removed": false,
+      "title": "a11yShiny @ METACRAN",
+      "fields": {},
+      "blocks": [
+        {
+          "text": "a11yShiny",
+          "type": "h1"
+        },
+        {
+          "text": "Accessibility Enhancements to Popular R Shiny Functions",
+          "type": "h1"
+        },
+        {
+          "text": "Accessible wrappers for popular 'shiny' UI components, enforcing ARIA attributes and structural requirements in line with BITV 2.0 (Barrierefreie-Informationstechnik-Verordnung) and WCAG 2.1 AA. Covers action buttons, text and select inputs, fluid page layouts with HTML landmarks and skip links, 'DT' data tables, and bar and line graphs from 'ggplot2'. Components validate label presence, expose keyboard-accessible ARIA states, and provide a high-contrast toggle. This package was developed by d-fine GmbH on behalf of the German Federal Ministry of Research, Technology and Space (BMFTR).",
+          "type": "p"
+        },
+        {
+          "text": "a11yShiny",
+          "type": "h1"
+        },
+        {
+          "text": "Accessible wrappers for popular R Shiny UI components, enforcing ARIA attributes and structural requirements in line with BITV 2.0 and WCAG 2.1 AA.",
+          "type": "p"
+        },
+        {
+          "text": "Installation",
+          "type": "h2"
+        },
+        {
+          "text": "Install the package directly from GitLab:",
+          "type": "p"
+        },
+        {
+          "text": "Alternatively, clone the repository and use renv for reproducible dependency management:",
+          "type": "p"
+        },
+        {
+          "text": "Getting Started",
+          "type": "h2"
+        },
+        {
+          "text": "Load the package and replace standard Shiny UI functions with their accessible counterparts:",
+          "type": "p"
+        },
+        {
+          "text": "For accessible DataTables and basic line/bar charts:",
+          "type": "p"
+        },
+        {
+          "text": "A full demo app is included in the package:",
+          "type": "p"
+        },
+        {
+          "text": "For detailed documentation on each function, see the package reference ( ?a11y_fluidPage , ?a11y_actionButton , etc.) and the examples in inst/examples/ .",
+          "type": "p"
+        },
+        {
+          "text": "Core Functions & Accessibility Features",
+          "type": "h2"
+        },
+        {
+          "text": "Layout & Structure",
+          "type": "h3"
+        },
+        {
+          "text": "a11y_fluidPage, a11y_fluidRow, a11y_column:",
+          "type": "h4"
+        },
+        {
+          "text": "Wrappers for fluidPage(), fluidRow() and column().",
+          "type": "p"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Sets and validates <title> title, <lang> language, and unique <main> landmark.",
+            "Ensures flexible layout with classes .a11y-flow , .a11y-row , .a11y-col and optional header/nav/footer.",
+            "Ensures that only a11y_columns are used within a11y_fluidRow() (not the standard shiny column() function).",
+            "Validates sum of column widths and offset (12) and single column width and offset (1–12) within a11y_fluidRow() (only for direct children columns).",
+            "Warnings if nested fluidRows are detected because it can potentially create problems for keyboard users.",
+            "Optional aria-labels can be added.",
+            "BITV 2.0 Criteria: 9.2.4.2, 9.3.1.1, 9.2.4.1, 9.1.4.10, 9.1.3.4, 9.1.4.4",
+            "Limitations: Heading levels/order ( <h1> , <h2> , ...) is not enforced. No validation of meanigful (ARIA) text label ( 9.2.4.6 ). If nested fluidRows are used seamless keyboard navigation is not guaranteed ( 9.2.1.1 )"
+          ]
+        },
+        {
+          "text": "Inputs",
+          "type": "h3"
+        },
+        {
+          "text": "a11y_actionButton",
+          "type": "h4"
+        },
+        {
+          "text": "Wrapper for actionButton().",
+          "type": "p"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Sets and validates visible label or non-visible aria-label.",
+            "Sets and validates aria-label for icon-only buttons for screenreader users.",
+            "Ensures clear contrast and focus styling with class .a11y-btn .",
+            "BITV 2.0 Criteria: 9.1.1.1a, 9.1.4.1, 9.1.4.11, 9.1.4.3, 9.2.1.1, 9.2.4.7, 9.2.5.3, 9.4.1.2",
+            "Limitations: No validation of meanigful text label ( 9.2.4.6 )."
+          ]
+        },
+        {
+          "text": "a11y_selectInput(), a11y_numericInput(), a11y_textInput, a11y_dateInput, a11y_radioButtons",
+          "type": "h4"
+        },
+        {
+          "text": "Wrapper for selectInput(), numericInput(), textInput(), dateInput() and radioButtons().",
+          "type": "p"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Sets and validates visible label.",
+            "Optional headline marking (aria-level) can be added (1-6 for <h1> - <h6> ).",
+            "Optional helping description (aria-describedby) can be added - either reference an existing text (via ID) or add a non-visible text which only Screenreaders can read (via class .a11y-sr-only ).",
+            "Ensures clear contrast and focus styling with classes .a11y-select , .a11y-numeric , .a11y-text , .a11y-date and .a11y-radio .",
+            "BITV 2.0 Criteria: 9.3.3.2, 9.1.3.1a, 9.1.3.1h, 9.1.4.1, 9.1.3.2, 9.1.4.3, 9.1.4.11, 9.1.4.13, 9.2.1.1, 9.2.4.7, 9.2.5.3, 9.4.1.2",
+            "Limitations: No validation of correct headline order ( 9.1.3.1a ), meanigful text label ( 9.2.4.6 ). Semantic groupings of combined input elements is not covered."
+          ]
+        },
+        {
+          "text": "a11y_textButtonGroup()",
+          "type": "h4"
+        },
+        {
+          "text": "Composite wrapper combining a labeled text input and an action button (e. g. for a search bar with button).",
+          "type": "p"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Internally uses a11y_textInput() and a11y_actionButton() with their validations and CSS focus styling.",
+            "Adds aria-controls to the button, by default pointing to the text input ID (configurable), so assistive technologies understand which control is affected by the button.",
+            "Optional helping description (aria-describedby) can be added - either reference an existing text (via ID) or add a non-visible text which only Screenreaders can read (via class .a11y-sr-only ).",
+            "Supports different layout modes (e.g. inline vs. stacked) via .a11y-text-action-group and modifier classes.",
+            "Each inner element has its own ID and can be addressed separately in server logic and UI.",
+            "BITV 2.0 Criteria: 9.1.1.1a, 9.1.3.1a, 9.1.3.1h, 9.1.3.2, 9.1.4.1, 9.1.4.3, 9.1.4.11, 9.2.1.1, 9.2.4.7, 9.2.5.3, 9.3.3.2, 9.4.1.2",
+            "Limitations: No automatic validation of semantic button text or the precise semantics of aria-controls ( 9.2.4.6 ). Correct wiring between button and controlled element remains responsibility of the user."
+          ]
+        },
+        {
+          "text": "a11y_textInputsGroup()",
+          "type": "h4"
+        },
+        {
+          "text": "Wrapper for a group of related textInput elements inside a <fieldset> with <legend> (e.g. address fields, date components, grouped inputs).",
+          "type": "p"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Renders a <fieldset> with a visible <legend> as group label and marks it with role=\"group\" and aria-labelledby to the legend.",
+            "Each inner text input: Sets and validates visible label. Optional headline marking (aria-level) can be added (1-6 for <h1> - <h6> ). Optional helping description (aria-describedby) can be added - either reference an existing text (via ID) or add a non-visible text which only Screenreaders can read (via class .a11y-sr-only ). Ensures clear contrast and focus styling with class .a11y-text .",
+            "BITV 2.0 Criteria: 9.1.3.1a, 9.1.3.1h, 9.1.3.2, 9.1.4.1, 9.1.4.3, 9.2.1.1, 9.2.4.7, 9.2.5.3, 9.3.3.2, 9.4.1.2",
+            "Limitations: No validation of the semantic correctness of group labels or titles; it only enforces that an accessible name is present. Logical grouping and content semantics must be chosen by the user."
+          ]
+        },
+        {
+          "text": "Tables",
+          "type": "h3"
+        },
+        {
+          "text": "a11y_renderDataTable()",
+          "type": "h4"
+        },
+        {
+          "text": "Wrapper for renderDataTable().",
+          "type": "p"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Sets and validates language (supports German and English by default).",
+            "Optional language can be set (other than de/en) via dt_language file internationalization.",
+            "Warnings if non-accessible \"Copy\", \"Pdf\" and \"Print\" export functions are used.",
+            "Warnings if non-accessible dataTable filter in numeric columns are used.",
+            "Sets KeyTab keyboard navigation as default.",
+            "Optional clear contrast and focus styling with the class .a11y-dt : To enable CSS style, wrap dataTableOutput() in a div with a custom class, e.g.:"
+          ]
+        },
+        {
+          "type": "ul",
+          "items": [
+            "BITV 2.0 Criteria: 9.3.1.2, 9.1.3.1e, 9.2.4.7, 9.1.4.3, 9.1.3.4, 9.1.4.4",
+            "Limitations: DataTable can adapt to different screen sizes (smaller displays, mobile) only via horizontal scrolling ( 9.1.4.10 ). Setting a language attribute (lang) or other ARIA attributes around the DataTable is not reliably possible using a wrapper because after rendering the JavaScript/widget binding replaces or overwrites some attributes and may reset or remove classes/IDs/ARIA attributes - it must be set individually by the user if it differs from the language in the body ( 9.3.1.2 )."
+          ]
+        },
+        {
+          "text": "Charts",
+          "type": "h3"
+        },
+        {
+          "text": "A generic wrapper for ggplot2/ggplotly charts is not recommended due to low flexibility and high risk of errors. Several approaches for accessible diagram wrappers were evaluated, but due to limitations, only the first option was implemented in this package as a minimal example:",
+          "type": "p"
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Minimal ggplot2 Wrapper per Chart Type which can be manipulated afterwards (see a11y_ggplot2_bar/line ). Limitation: Must be created for every chart type; user modifications after the wrapper can impair accessibility.",
+            "Full Chart Wrapper with Internal ggplotly Conversion which create a complete interactive chart. Limitation: Most accessible, but least flexible -- only practical for fixed chart formats.",
+            "Generic ggplotly Wrapper which patches accessibility features into a ggplot2 object after creation. Limitation: Messy and error-prone; post-hoc changes often fail as ggplotly may not reliably map all properties.",
+            "A wrapper for plotlyOutput which adds landmarks and ARIA attributes (aria-describedby). Limitation: plotlyOutput first renders a simple DIV placeholder in the UI, but after rendering the JavaScript/widget binding replaces or overwrites some attributes and may reset or remove classes/IDs/ARIA attributes; the attribute is not always guaranteed to be visible in the finished DOM tree. It must be set individually by the user."
+          ]
+        },
+        {
+          "text": "Support for pattern fills, certain ARIA attributes, or colorblind-friendly mapping is always limited by ggplot2/plotly's underlying capabilities and design. Instead users should follow accessibility guidelines for charts. Best practice: Users should",
+          "type": "p"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "use high-contrast palettes, distinct markers for different groups/lines, outlines for bars, clear labeling,",
+            "add additional labels, descriptions, and helper texts accessible for keyboards and screenreaders."
+          ]
+        },
+        {
+          "text": "a11y_ggplot2_line() / a11y_ggplot2_bar()",
+          "type": "h4"
+        },
+        {
+          "text": "Minimal wrapper for ggplot2() for a multi-line and simple bar chart.",
+          "type": "p"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Pre-set accessible color palette (3:1 contrast to white) and warning if user overwrites color palette.",
+            "Pre-set markers (line) and black outline (bar).",
+            "Optional setting of legend title (which prevents legend title duplication due to marker and color legend).",
+            "Wrapper can be flexibly adjusted with ggplot2 (see example in inst/examples/demo/app.R ).",
+            "BITV 2.0 Criteria: 9.1.4.1, 9.1.4.11",
+            "Limitations: ARIA/landmark features for charts must be set via JS or on container level. Minimal wrapper for each chart type needed; modifying chart after wrapper may impair accessibility. No wrapper can guarantee full accessibility once plots are heavily adapted post-hoc."
+          ]
+        },
+        {
+          "text": "High-contrast mode",
+          "type": "h3"
+        },
+        {
+          "text": "Wrapper for a global high-contrast mode toggle button.",
+          "type": "p"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Renders a clearly emphasized high-contrast button with its own strong contrast style , independent of whether high-contrast mode is active.",
+            "On click it toggles the high-contrast class on the <body> element: All standard Shiny buttons, form controls and dataTable controls switch to a high-contrast style (inverted colors, clear borders and focus outline)",
+            "Sets and updates aria-pressed=\"true\"/\"false\" on the button so screen readers can understand the toggle state.",
+            "Internally uses a11y_actionButton() and inherits its validation.",
+            "Receives an additional class .a11y-high-contrast-toggle that the JS and CSS high-contrast styling are attached to.",
+            "BITV 2.0 Criteria: 9.1.4.1, 9.1.4.3, 9.1.4.11, 9.2.4.7",
+            "Limitations: High-contrast mode is applied globally via a CSS class on . Components with heavily customized styles may need additional adjustments to ensure sufficient contrast and visible focus states in high-contrast mode."
+          ]
+        },
+        {
+          "text": "Utility Functions",
+          "type": "h3"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "add_aria, add_aria_inside, find_html_tags, find_direct_children_without_class, is_nonblank_string Utility functions to add ARIA attributes and search tags for custom accessibility patterns."
+          ]
+        },
+        {
+          "text": "Known Limitations",
+          "type": "h2"
+        },
+        {
+          "text": "Limitations are mainly library-dependent. Some specific capabilities (modal copy dialogs, responsive DT layouts, numeric DT filters, chart tooltips) cannot yet be made fully accessible through wrappers alone. Always test your outputs with accessibility auditing tools (see below).",
+          "type": "p"
+        },
+        {
+          "text": "Getting Help",
+          "type": "h2"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "For bug reports, please use the issue tracker .",
+            "For accessibility testing, the following tools are recommended: BITV Test Toolkit WAVE Evaluation Tool Firefox Web Developer Add-on Chrome Lighthouse"
+          ]
+        },
+        {
+          "text": "Contributing",
+          "type": "h2"
+        },
+        {
+          "text": "Contributions to a11yShiny are welcome. Please open an issue or submit a merge request on the GitLab repository .",
+          "type": "p"
+        },
+        {
+          "text": "License",
+          "type": "h2"
+        },
+        {
+          "text": "a11yShiny is licensed under the European Union Public Licence (EUPL) v1.2.",
+          "type": "p"
+        },
+        {
+          "text": "R Version Support",
+          "type": "h2"
+        },
+        {
+          "text": "a11yShiny requires R >= 4.1.",
+          "type": "p"
+        },
+        {
+          "text": "Reference manual",
+          "type": "h1"
+        },
+        {
+          "text": "It appears you don't have a PDF plugin for this browser. You can click here to download the reference manual.",
+          "type": "p"
+        },
+        {
+          "text": "0.1.4 by Jan Liebnitzky , 6 months ago",
+          "type": "p"
+        },
+        {
+          "text": "https://gitlab.opencode.de/bmbf/datenlabor/barrierefrei-r",
+          "type": "p"
+        },
+        {
+          "text": "Report a bug at https://gitlab.opencode.de/bmbf/datenlabor/barrierefrei-r/-/issues",
+          "type": "p"
+        },
+        {
+          "text": "Browse source code at https://github.com/cran/a11yShiny",
+          "type": "p"
+        },
+        {
+          "text": "Authors: Jan Liebnitzky [aut, cre]",
+          "type": "p"
+        },
+        {
+          "text": "Documentation: PDF Manual",
+          "type": "p"
+        },
+        {
+          "text": "EUPL-1.2 license",
+          "type": "p"
+        },
+        {
+          "text": "Imports shiny , htmltools , DT , ggplot2 , rlang",
+          "type": "p"
+        },
+        {
+          "text": "Suggests devtools , covr , knitr , rmarkdown , bslib , testthat",
+          "type": "p"
+        },
+        {
+          "text": "See at CRAN",
+          "type": "p"
+        },
+        {
+          "text": "R links",
+          "type": "h3"
+        },
+        {
+          "text": "R homepage",
+          "type": "h4"
+        },
+        {
+          "text": "Download R",
+          "type": "h4"
+        },
+        {
+          "text": "Mailing lists",
+          "type": "h4"
+        },
+        {
+          "text": "R documentation",
+          "type": "h3"
+        },
+        {
+          "text": "R manuals",
+          "type": "h4"
+        },
+        {
+          "text": "R FAQs",
+          "type": "h4"
+        },
+        {
+          "text": "The R Journal",
+          "type": "h4"
+        },
+        {
+          "text": "CRAN links",
+          "type": "h3"
+        },
+        {
+          "text": "CRAN homepage",
+          "type": "h4"
+        },
+        {
+          "text": "CRAN repository policy",
+          "type": "h4"
+        },
+        {
+          "text": "Submit a package",
+          "type": "h4"
+        },
+        {
+          "text": "METACRAN stuff",
+          "type": "h3"
+        },
+        {
+          "text": "About METACRAN",
+          "type": "h4"
+        },
+        {
+          "text": "At github",
+          "type": "h4"
+        },
+        {
+          "text": "Report a bug",
+          "type": "h4"
+        }
+      ]
+    },
+    {
+      "id": 2629,
+      "url": "https://r-pkg.org/pkg/abctools",
+      "site": "metacran",
+      "version": 1,
+      "hash": "de90871d046bdebab5d07e08f4a47ca8d572a89bd0a2f8a8bca10d2003259ebc",
+      "removed": false,
+      "title": "abctools @ METACRAN",
+      "fields": {},
+      "blocks": [
+        {
+          "text": "abctools",
+          "type": "h1"
+        },
+        {
+          "text": "Tools for ABC Analyses",
+          "type": "h1"
+        },
+        {
+          "text": "Tools for approximate Bayesian computation including summary statistic selection and assessing coverage. See Nunes and Prangle (2015) and Rodrigues, Prangle and Sisson (2018) .",
+          "type": "p"
+        },
+        {
+          "text": "Reference manual",
+          "type": "h1"
+        },
+        {
+          "text": "It appears you don't have a PDF plugin for this browser. You can click here to download the reference manual.",
+          "type": "p"
+        },
+        {
+          "text": "1.1.8 by Matt Nunes , a year ago",
+          "type": "p"
+        },
+        {
+          "text": "https://github.com/dennisprangle/abctools",
+          "type": "p"
+        },
+        {
+          "text": "Report a bug at https://github.com/dennisprangle/abctools/issues",
+          "type": "p"
+        },
+        {
+          "text": "Browse source code at https://github.com/cran/abctools",
+          "type": "p"
+        },
+        {
+          "text": "Authors: Matt Nunes [aut, cre] , Dennis Prangle [aut] , Guilherme Rodrigues [ctb]",
+          "type": "p"
+        },
+        {
+          "text": "Documentation: PDF Manual",
+          "type": "p"
+        },
+        {
+          "text": "GPL (>= 2) license",
+          "type": "p"
+        },
+        {
+          "text": "Imports methods",
+          "type": "p"
+        },
+        {
+          "text": "Depends on abc , abind , parallel , plyr , Hmisc",
+          "type": "p"
+        },
+        {
+          "text": "Suggests ggplot2 , abc.data",
+          "type": "p"
+        },
+        {
+          "text": "See at CRAN",
+          "type": "p"
+        },
+        {
+          "text": "R links",
+          "type": "h3"
+        },
+        {
+          "text": "R homepage",
+          "type": "h4"
+        },
+        {
+          "text": "Download R",
+          "type": "h4"
+        },
+        {
+          "text": "Mailing lists",
+          "type": "h4"
+        },
+        {
+          "text": "R documentation",
+          "type": "h3"
+        },
+        {
+          "text": "R manuals",
+          "type": "h4"
+        },
+        {
+          "text": "R FAQs",
+          "type": "h4"
+        },
+        {
+          "text": "The R Journal",
+          "type": "h4"
+        },
+        {
+          "text": "CRAN links",
+          "type": "h3"
+        },
+        {
+          "text": "CRAN homepage",
+          "type": "h4"
+        },
+        {
+          "text": "CRAN repository policy",
+          "type": "h4"
+        },
+        {
+          "text": "Submit a package",
+          "type": "h4"
+        },
+        {
+          "text": "METACRAN stuff",
+          "type": "h3"
+        },
+        {
+          "text": "About METACRAN",
+          "type": "h4"
+        },
+        {
+          "text": "At github",
+          "type": "h4"
+        },
+        {
+          "text": "Report a bug",
+          "type": "h4"
+        }
+      ]
+    },
+    {
+      "id": 2638,
+      "url": "https://r-pkg.org/pkg/abind",
+      "site": "metacran",
+      "version": 1,
+      "hash": "3b6d9ad2e6b677431db03eed92b2c7050168c1634e3ebecccdcf0a8e2f7a7602",
+      "removed": false,
+      "title": "abind @ METACRAN",
+      "fields": {},
+      "blocks": [
+        {
+          "text": "abind",
+          "type": "h1"
+        },
+        {
+          "text": "Combine Multidimensional Arrays",
+          "type": "h1"
+        },
+        {
+          "text": "Combine multidimensional arrays into a single array. This is a generalization of 'cbind' and 'rbind'. Works with vectors, matrices, and higher-dimensional arrays (aka tensors). Also provides functions 'adrop', 'asub', and 'afill' for manipulating, extracting and replacing data in arrays.",
+          "type": "p"
+        },
+        {
+          "text": "Reference manual",
+          "type": "h1"
+        },
+        {
+          "text": "It appears you don't have a PDF plugin for this browser. You can click here to download the reference manual.",
+          "type": "p"
+        },
+        {
+          "text": "1.4-8 by Tony Plate , 2 years ago",
+          "type": "p"
+        },
+        {
+          "text": "Browse source code at https://github.com/cran/abind",
+          "type": "p"
+        },
+        {
+          "text": "Authors: Tony Plate [aut, cre] , Richard Heiberger [aut]",
+          "type": "p"
+        },
+        {
+          "text": "Documentation: PDF Manual",
+          "type": "p"
+        },
+        {
+          "text": "MIT + file LICENSE license",
+          "type": "p"
+        },
+        {
+          "text": "Imports methods , utils",
+          "type": "p"
+        },
+        {
+          "text": "Imported by ALDEx3 , APRScenario , ActiveLearning4SPM , AlignLV , Arothron , BATSS , BCClong , BGVAR , BMIselect , BayesBrainMap , BayesForge , BayesS5 , BigVAR , CFC , CSDownscale , CSTools , Cascade , CoTiMA , DRsurvCRT , EBMAforecast , EMC2 , FINN , FKmL , GCPBayes , GGUM , GWEX , GenericML , GeomArchetypal , Gmisc , HH , HLSM , Hmsc , IAcsSPCR , IPMbook , JMbayes2 , Karen , LOCOM2 , LOMAR , LSDinterface , LSDirf , LSDsensitivity , LeMaRns , LifeInsureR , MFPCA , MM , MSEtool , MachineShop , MicroMoB , MultiNMix , NetRep , NetworkChange , OPI , OncoBayes2 , OpenRepGrid , PCMBase , PCMBaseCpp , PLMIX , PartialNetwork , Patterns , ProfileGLMM , R2jags , RBesT , RItools , RLumCarlo , RNCEP , RSTr , Rcmdr , RcmdrMisc , RootscanR , SAMGEP , SAMtool , SOMMD , SelectBoost , SoundShape , SparseTSCGM , SpatialDownscaling , SpecDetec , TSLSTMplus , TTR.PGM , Umatrix , ZVCV , aae.pop , aihuman , alleHap , arm , baker , bamp , bartXViz , bayesPop , bedrock , berryFunctions , biomod2 , bmco , bootnet , boral , brainGraph , brms , car , charisma , cito , cogirt , colordistance , cols4all , conos , copre , crunch , curvir , deepgp , diceR , dmbc , easyNCDF , eventstream , expertsurv , eyetools , fect , fic , fitnmr , flocker , funData , gasmodel , georob , geostatsp , ggimg , ggspatial , glmfitmiss , grec , greta , hdiVAR , hmetad , iNEXT.beta3D , integIRTy , interplot , isoWater , kerasnip , kgschart , lacunr , lame , latentnet , lavaSearch2 , ldsep , limorhyde2 , long2lstmarray , mMARCH.AC , magclass , mashr , mbest , mcmcr , mcmsupply , merTools , mgc , micemd , misaem , mlVAR , mlma , modnets , mpower , mrfDepth , multilevelcoda , ncdfCF , nerfplus , neurobase , neuroim , nlist , oceanmap , opImputation , openCR , ordbetareg , origami , oro.nifti , patternize , pcalg , pmlsp , poliscidata , polykde , polyqtlR , posterior , postpack , pressuRe , profoc , projpred , proteus , qgraph , quantspec , quest , r.jive , recolorize , rerddapXtracto , resourcecode , rfPermute , rofanova , rrscale , rtide , s2dv , salmonMSE , scpi , sdmTMB , secr , secrdesign , sharp , sjSDM , skiftiTools , smacpod , smcfcs , snfa , spAbundance , spFFBS , spNetwork , spOccupancy , spagmix , spant , spatPomp , spatstat.explore , spatstat.model , spinner , startR , stfit , str2str , stratastats , swfscMisc , targeted , telescope , templateICAr , tensorBSS , tensorTS , tetragon , tinyVAST , torchvision , treeclim , tsgc , tsmarch , twig , unfold , uniformly , viewpoly , wavScalogram , webSDM , xLLiM .",
+          "type": "p"
+        },
+        {
+          "text": "Depended on by BCBCSF , CPMCGLM , FactorCopula , RcmdrPlugin.EBM , SphericalCubature , abctools , adsasi , bootkmeans , crrcbcv , forestplot , fractaldim , funLBM , magic , mlogitBMA , multipol , mvProbit , mvSLOUCH , mvmesh , plfm , pop.lion , pop.wolf , population , rpm , smfsb , spatstat.sparse , stars , zoib .",
+          "type": "p"
+        },
+        {
+          "text": "Suggested by Anthropometry , BGGM , BayesfMRI , Hmisc , RcmdrPlugin.EZR , RcmdrPlugin.NMBU , TensorTest2D , autoimage , bioimagetools , bpcp , broadcast , bsitar , camtrapR , changepoints , copula , detrendr , drake , einops , fmriAR , greta.dynamics , hilbertSimilarity , hyper2 , ijtiff , kyotil , multivator , mvtweedie , nandb , netify , paleomorph , plyr , rosm , spBPS , specieschrom , starsTileServer , tfhub .",
+          "type": "p"
+        },
+        {
+          "text": "See at CRAN",
+          "type": "p"
+        },
+        {
+          "text": "R links",
+          "type": "h3"
+        },
+        {
+          "text": "R homepage",
+          "type": "h4"
+        },
+        {
+          "text": "Download R",
+          "type": "h4"
+        },
+        {
+          "text": "Mailing lists",
+          "type": "h4"
+        },
+        {
+          "text": "R documentation",
+          "type": "h3"
+        },
+        {
+          "text": "R manuals",
+          "type": "h4"
+        },
+        {
+          "text": "R FAQs",
+          "type": "h4"
+        },
+        {
+          "text": "The R Journal",
+          "type": "h4"
+        },
+        {
+          "text": "CRAN links",
+          "type": "h3"
+        },
+        {
+          "text": "CRAN homepage",
+          "type": "h4"
+        },
+        {
+          "text": "CRAN repository policy",
+          "type": "h4"
+        },
+        {
+          "text": "Submit a package",
+          "type": "h4"
+        },
+        {
+          "text": "METACRAN stuff",
+          "type": "h3"
+        },
+        {
+          "text": "About METACRAN",
+          "type": "h4"
+        },
+        {
+          "text": "At github",
+          "type": "h4"
+        },
+        {
+          "text": "Report a bug",
+          "type": "h4"
+        }
+      ]
+    },
+    {
+      "id": 2429,
+      "url": "https://rdrr.io/cran/a11yShiny/",
+      "site": "rdrr",
+      "version": 1,
+      "hash": "64d8cdc56323dbe5cdbb78f25db949d7d60f84e0c67994addf764cd90c1b1aba",
+      "removed": false,
+      "title": "a11yShiny: Accessibility Enhancements to Popular R Shiny Functions version 0.1.4 from CRAN",
+      "fields": {
+        "author": "Jan Liebnitzky [aut, cre]",
+        "license": "EUPL-1.2",
+        "package": "a11yShiny",
+        "version": "0.1.4",
+        "maintainer": "Jan Liebnitzky <datenlabor@bmftr.bund.de>"
+      },
+      "blocks": [
+        {
+          "text": "a11yShiny Accessibility Enhancements to Popular R Shiny Functions",
+          "type": "h3"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "README.md",
+            "Getting Started with a11yShiny"
+          ]
+        },
+        {
+          "type": "ul",
+          "items": [
+            "a11y_actionButton: Accessible action button",
+            "a11y_column: Accessible column",
+            "a11y_dateInput: Accessible date input",
+            "a11y_fluidPage: Accessible fluid page",
+            "a11y_fluidRow: Accessible fluid row",
+            "a11y_ggplot2_bar: Accessible bar chart",
+            "a11y_ggplot2_line: Accessible line chart",
+            "a11y_highContrastButton: Accessible high-contrast toggle button",
+            "a11y_numericInput: Accessible numeric input",
+            "a11y_radioButtons: Accessible radio buttons",
+            "a11y_renderDataTable: Accessible DataTable renderer",
+            "a11y_selectInput: Accessible select input",
+            "a11y_textButtonGroup: Accessible text input with action button",
+            "a11y_textInput: Accessible text input",
+            "a11y_textInputsGroup: Accessible group of text inputs",
+            "Browse all..."
+          ]
+        },
+        {
+          "text": "a11yShiny: Accessibility Enhancements to Popular R Shiny Functions",
+          "type": "h1"
+        },
+        {
+          "text": "Accessible wrappers for popular 'shiny' UI components, enforcing ARIA attributes and structural requirements in line with BITV 2.0 (Barrierefreie-Informationstechnik-Verordnung) and WCAG 2.1 AA. Covers action buttons, text and select inputs, fluid page layouts with HTML landmarks and skip links, 'DT' data tables, and bar and line graphs from 'ggplot2'. Components validate label presence, expose keyboard-accessible ARIA states, and provide a high-contrast toggle. This package was developed by d-fine GmbH on behalf of the German Federal Ministry of Research, Technology and Space (BMFTR).",
+          "type": "p"
+        },
+        {
+          "text": "Getting started",
+          "type": "h2"
+        },
+        {
+          "text": "Browse package contents",
+          "type": "h2"
+        },
+        {
+          "rows": [
+            [
+              "Package details"
+            ],
+            [
+              "Author",
+              "Jan Liebnitzky [aut, cre]"
+            ],
+            [
+              "Maintainer",
+              "Jan Liebnitzky <datenlabor@bmftr.bund.de>"
+            ],
+            [
+              "License",
+              "EUPL-1.2"
+            ],
+            [
+              "Version",
+              "0.1.4"
+            ],
+            [
+              "URL",
+              "https://gitlab.opencode.de/bmbf/datenlabor/barrierefrei-r"
+            ],
+            [
+              "Package repository",
+              "View on CRAN"
+            ],
+            [
+              "Installation",
+              "Install the latest version of this package by entering the following in R: install.packages(\"a11yShiny\")"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Try the a11yShiny package in your browser",
+          "type": "h2"
+        },
+        {
+          "text": "Any scripts or data that you put into this service are public.",
+          "type": "p"
+        },
+        {
+          "text": "R Package Documentation",
+          "type": "h4"
+        },
+        {
+          "text": "Browse R Packages",
+          "type": "h4"
+        },
+        {
+          "text": "We want your feedback!",
+          "type": "h4"
+        },
+        {
+          "text": "Add the following code to your website.",
+          "type": "p"
+        },
+        {
+          "text": "REMOVE THIS Copy to clipboard",
+          "type": "p"
+        },
+        {
+          "text": "For more information on customizing the embed code, read Embedding Snippets .",
+          "type": "p"
+        }
+      ]
+    },
+    {
+      "id": 2456,
+      "url": "https://rdrr.io/cran/abctools/",
+      "site": "rdrr",
+      "version": 1,
+      "hash": "1acc46cda7061976b85f5cfac5c854711815922e9ebadec6bd6b790027a43bff",
+      "removed": false,
+      "title": "abctools: Tools for ABC Analyses version 1.1.7 from CRAN",
+      "fields": {
+        "author": "Matt Nunes [aut, cre], Dennis Prangle [aut], Guilherme Rodrigues [ctb]",
+        "license": "GPL (>= 2)",
+        "package": "abctools",
+        "version": "1.1.7",
+        "maintainer": "Matt Nunes <nunesrpackages@gmail.com>"
+      },
+      "blocks": [
+        {
+          "text": "abctools Tools for ABC Analyses",
+          "type": "h3"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Package overview"
+          ]
+        },
+        {
+          "type": "ul",
+          "items": [
+            "abctools-package: Tools for ABC analyses",
+            "AS.select: Summary statistics selection using approximate sufficiency.",
+            "AS.test: Test for relative approximate sufficiency between two...",
+            "coal: Examples of coalescent data",
+            "combmat: table of combinations",
+            "cov.pi: Coverage property diagnostics",
+            "mc.ci: Diagnostic plots for model choice coverage output",
+            "mincrit: Summary statistics selection by minimizing a posterior sample...",
+            "nn.ent: Works out entropy of a sample.",
+            "recalibrationABC: ABC inference with a recalibration adjustment",
+            "rsse: Simulation error measures.",
+            "saABC: Summary statistic construction by semi-automatic ABC",
+            "selectsumm: Generic function for selecting summary statistics in ABC...",
+            "semiauto.abc: Performs semi-automatic ABC based on summary statistics...",
+            "stage2: stage2",
+            "Browse all..."
+          ]
+        },
+        {
+          "text": "abctools: Tools for ABC Analyses",
+          "type": "h1"
+        },
+        {
+          "text": "Tools for approximate Bayesian computation including summary statistic selection and assessing coverage. See Nunes and Prangle (2015) <doi:10.32614/RJ-2015-030> and Rodrigues, Prangle and Sisson (2018) <doi:10.1016/j.csda.2018.04.004>.",
+          "type": "p"
+        },
+        {
+          "text": "Getting started",
+          "type": "h2"
+        },
+        {
+          "text": "Browse package contents",
+          "type": "h2"
+        },
+        {
+          "rows": [
+            [
+              "Package details"
+            ],
+            [
+              "Author",
+              "Matt Nunes [aut, cre], Dennis Prangle [aut], Guilherme Rodrigues [ctb]"
+            ],
+            [
+              "Maintainer",
+              "Matt Nunes <nunesrpackages@gmail.com>"
+            ],
+            [
+              "License",
+              "GPL (>= 2)"
+            ],
+            [
+              "Version",
+              "1.1.7"
+            ],
+            [
+              "URL",
+              "https://github.com/dennisprangle/abctools"
+            ],
+            [
+              "Package repository",
+              "View on CRAN"
+            ],
+            [
+              "Installation",
+              "Install the latest version of this package by entering the following in R: install.packages(\"abctools\")"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Try the abctools package in your browser",
+          "type": "h2"
+        },
+        {
+          "text": "Any scripts or data that you put into this service are public.",
+          "type": "p"
+        },
+        {
+          "text": "R Package Documentation",
+          "type": "h4"
+        },
+        {
+          "text": "Browse R Packages",
+          "type": "h4"
+        },
+        {
+          "text": "We want your feedback!",
+          "type": "h4"
+        },
+        {
+          "text": "Add the following code to your website.",
+          "type": "p"
+        },
+        {
+          "text": "REMOVE THIS Copy to clipboard",
+          "type": "p"
+        },
+        {
+          "text": "For more information on customizing the embed code, read Embedding Snippets .",
+          "type": "p"
+        }
+      ]
+    },
+    {
+      "id": 2467,
+      "url": "https://rdrr.io/cran/abind/",
+      "site": "rdrr",
+      "version": 1,
+      "hash": "1228c4466af00ef648cce460920273783f1c399b7ef1b5e4e7e6694f09da6e61",
+      "removed": false,
+      "title": "abind: Combine Multidimensional Arrays version 1.4-8 from CRAN",
+      "fields": {
+        "author": "Tony Plate [aut, cre], Richard Heiberger [aut]",
+        "license": "MIT + file LICENSE",
+        "package": "abind",
+        "version": "1.4-8",
+        "maintainer": "Tony Plate <tplate@acm.org>"
+      },
+      "blocks": [
+        {
+          "text": "abind Combine Multidimensional Arrays",
+          "type": "h3"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "abind: Combine multi-dimensional arrays",
+            "acorn: Return a corner of an array object (like head)",
+            "adrop: Drop dimensions of an array object",
+            "afill: Fill an array with subarrays",
+            "asub: Arbitrary subsetting of array-like objects at specified...",
+            "Browse all..."
+          ]
+        },
+        {
+          "text": "abind: Combine Multidimensional Arrays",
+          "type": "h1"
+        },
+        {
+          "text": "Combine multidimensional arrays into a single array. This is a generalization of 'cbind' and 'rbind'. Works with vectors, matrices, and higher-dimensional arrays (aka tensors). Also provides functions 'adrop', 'asub', and 'afill' for manipulating, extracting and replacing data in arrays.",
+          "type": "p"
+        },
+        {
+          "text": "Getting started",
+          "type": "h2"
+        },
+        {
+          "text": "Browse package contents",
+          "type": "h2"
+        },
+        {
+          "rows": [
+            [
+              "Package details"
+            ],
+            [
+              "Author",
+              "Tony Plate [aut, cre], Richard Heiberger [aut]"
+            ],
+            [
+              "Maintainer",
+              "Tony Plate <tplate@acm.org>"
+            ],
+            [
+              "License",
+              "MIT + file LICENSE"
+            ],
+            [
+              "Version",
+              "1.4-8"
+            ],
+            [
+              "Package repository",
+              "View on CRAN"
+            ],
+            [
+              "Installation",
+              "Install the latest version of this package by entering the following in R: install.packages(\"abind\")"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Try the abind package in your browser",
+          "type": "h2"
+        },
+        {
+          "text": "Any scripts or data that you put into this service are public.",
+          "type": "p"
+        },
+        {
+          "text": "R Package Documentation",
+          "type": "h4"
+        },
+        {
+          "text": "Browse R Packages",
+          "type": "h4"
+        },
+        {
+          "text": "We want your feedback!",
+          "type": "h4"
+        },
+        {
+          "text": "Add the following code to your website.",
+          "type": "p"
+        },
+        {
+          "text": "REMOVE THIS Copy to clipboard",
+          "type": "p"
+        },
+        {
+          "text": "For more information on customizing the embed code, read Embedding Snippets .",
+          "type": "p"
+        }
+      ]
+    },
+    {
+      "id": 2529,
+      "url": "https://rdrr.io/cran/acepack/",
+      "site": "rdrr",
+      "version": 1,
+      "hash": "5dc6f992d57fb207e705c026d86c1f0d627e1de3a2c0ca4c51ea24b2d1408628",
+      "removed": false,
+      "title": "acepack: ACE and AVAS for Selecting Multiple Regression Transformations version 1.6.1 from CRAN",
+      "fields": {
+        "author": "Phil Spector [aut], Jerome Friedman [aut], Robert Tibshirani [aut], Thomas Lumley [aut], Shawn Garbett [cre, aut] (<https://orcid.org/0000-0003-4079-5621>), Jonathan Baron [aut], Bernhard Klar [aut], Scott Chasalow [aut]",
+        "license": "MIT + file LICENSE",
+        "package": "acepack",
+        "version": "1.6.1",
+        "maintainer": "Shawn Garbett <shawn.garbett@vumc.org>"
+      },
+      "blocks": [
+        {
+          "text": "acepack ACE and AVAS for Selecting Multiple Regression Transformations",
+          "type": "h3"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "README.md"
+          ]
+        },
+        {
+          "type": "ul",
+          "items": [
+            "ace: Alternating Conditional Expectations",
+            "ace.test: ACE permutation test of independence",
+            "avas: Additivity and variance stabilization for regression",
+            "set_control: Set internal parameters that control ACE and AVAS algorithms",
+            "Browse all..."
+          ]
+        },
+        {
+          "text": "acepack: ACE and AVAS for Selecting Multiple Regression Transformations",
+          "type": "h1"
+        },
+        {
+          "text": "Two nonparametric methods for multiple regression transform selection are provided. The first, Alternating Conditional Expectations (ACE), is an algorithm to find the fixed point of maximal correlation, i.e. it finds a set of transformed response variables that maximizes R^2 using smoothing functions [see Breiman, L., and J.H. Friedman. 1985. \"Estimating Optimal Transformations for Multiple Regression and Correlation\". Journal of the American Statistical Association. 80:580-598. <doi:10.1080/01621459.1985.10478157>]. Also included is the Additivity Variance Stabilization (AVAS) method which works better than ACE when correlation is low [see Tibshirani, R. 1986. \"Estimating Transformations for Regression via Additivity and Variance Stabilization\". Journal of the American Statistical Association. 83:394-405. <doi:10.1080/01621459.1988.10478610>]. A good introduction to these two methods is in chapter 16 of Frank Harrell's \"Regression Modeling Strategies\" in the Springer Series in Statistics. A permutation independence test is included from [Holzmann, H., Klar, B. 2025. \"Lancaster correlation - a new dependence measure linked to maximum correlation\". Scandinavian Journal of Statistics. 52(1):145-169 <doi:10.1111/sjos.12733>].",
+          "type": "p"
+        },
+        {
+          "text": "Getting started",
+          "type": "h2"
+        },
+        {
+          "text": "Browse package contents",
+          "type": "h2"
+        },
+        {
+          "rows": [
+            [
+              "Package details"
+            ],
+            [
+              "Author",
+              "Phil Spector [aut], Jerome Friedman [aut], Robert Tibshirani [aut], Thomas Lumley [aut], Shawn Garbett [cre, aut] (<https://orcid.org/0000-0003-4079-5621>), Jonathan Baron [aut], Bernhard Klar [aut], Scott Chasalow [aut]"
+            ],
+            [
+              "Maintainer",
+              "Shawn Garbett <shawn.garbett@vumc.org>"
+            ],
+            [
+              "License",
+              "MIT + file LICENSE"
+            ],
+            [
+              "Version",
+              "1.6.1"
+            ],
+            [
+              "Package repository",
+              "View on CRAN"
+            ],
+            [
+              "Installation",
+              "Install the latest version of this package by entering the following in R: install.packages(\"acepack\")"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Try the acepack package in your browser",
+          "type": "h2"
+        },
+        {
+          "text": "Any scripts or data that you put into this service are public.",
+          "type": "p"
+        },
+        {
+          "text": "R Package Documentation",
+          "type": "h4"
+        },
+        {
+          "text": "Browse R Packages",
+          "type": "h4"
+        },
+        {
+          "text": "We want your feedback!",
+          "type": "h4"
+        },
+        {
+          "text": "Add the following code to your website.",
+          "type": "p"
+        },
+        {
+          "text": "REMOVE THIS Copy to clipboard",
+          "type": "p"
+        },
+        {
+          "text": "For more information on customizing the embed code, read Embedding Snippets .",
+          "type": "p"
+        }
+      ]
+    },
+    {
+      "id": 2567,
+      "url": "https://rdrr.io/cran/actibase/",
+      "site": "rdrr",
+      "version": 1,
+      "hash": "c4efebdcadf53382f986173279ae35fb717435fc5cca0daccfcc2a470ed11957",
+      "removed": false,
+      "title": "actibase: Baseline Functions for Actigraphy and Activity Processing and Analysis version 0.6.0 from CRAN",
+      "fields": {
+        "author": "John Muschelli [aut, cre] (ORCID: <https://orcid.org/0000-0001-6469-1750>)",
+        "license": "GPL-3",
+        "package": "actibase",
+        "version": "0.6.0",
+        "maintainer": "John Muschelli <muschellij2@gmail.com>"
+      },
+      "blocks": [
+        {
+          "text": "actibase Baseline Functions for Actigraphy and Activity Processing and Analysis",
+          "type": "h3"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "README.md"
+          ]
+        },
+        {
+          "type": "ul",
+          "items": [
+            "acti_day_index: Calculate a Baseline-Relative Activity-Day Index",
+            "acti_day_start: Find the Start of an Activity Day",
+            "acti_fill_zeros: Fill in Zeros",
+            "acti_hms_to_minute: Convert an HMS Time to a Minute Index",
+            "acti_minute_to_hms: Convert a Minute Index to an HMS Time",
+            "acti_raw_data: Example Actigraphy/Activity Raw Data",
+            "acti_repeat_time_of_day: Repeat a Time of Day Across a Recording",
+            "acti_resample: Resample 3-axial input signal to a specific sampling rate",
+            "acti_separate_time: Separate Times into Date, Hour, and Minute",
+            "acti_split_intervals_at_midnight: Split Intervals at Midnight",
+            "acti_standardize_data: Standardize the Accelerometry Data",
+            "acti_tidy_axes: Tidy axes to a long format",
+            "acti_time_of_day: Extract the Time of Day",
+            "acti_time_to_minute: Convert a Time of Day to a Minute Index",
+            "as_convert_safe: Convert vectors ensuring no new NA",
+            "create_day_inclusion: Create Day-Level Inclusion information",
+            "flag_qc: Flag Quality Control Values",
+            "flag_spike: Flag Spikes",
+            "get_dynamic_range: Get Dynamic Range",
+            "get_sample_rate: Get Sample Rate",
+            "get_transformations: Get Transformations",
+            "is.AccData: Is the object of class 'AccData'",
+            "mark_condition: Mark a Condition of a Specified Minimum Length",
+            "strip_hour_shift: Strip Hour Shift from Character Time Vector",
+            "xyz: Vector of X, Y, Z, and maybe time",
+            "Browse all..."
+          ]
+        },
+        {
+          "text": "actibase: Baseline Functions for Actigraphy and Activity Processing and Analysis",
+          "type": "h1"
+        },
+        {
+          "text": "Provides baseline functions for actigraphy and activity data. This package is intended to be extended by downstream overlays such as 'actiread', 'actimetrics', and 'stepcount'.",
+          "type": "p"
+        },
+        {
+          "text": "Getting started",
+          "type": "h2"
+        },
+        {
+          "text": "Browse package contents",
+          "type": "h2"
+        },
+        {
+          "rows": [
+            [
+              "Package details"
+            ],
+            [
+              "Author",
+              "John Muschelli [aut, cre] (ORCID: <https://orcid.org/0000-0001-6469-1750>)"
+            ],
+            [
+              "Maintainer",
+              "John Muschelli <muschellij2@gmail.com>"
+            ],
+            [
+              "License",
+              "GPL-3"
+            ],
+            [
+              "Version",
+              "0.6.0"
+            ],
+            [
+              "URL",
+              "https://github.com/jhuwit/actibase https://jhuwit.github.io/actibase/"
+            ],
+            [
+              "Package repository",
+              "View on CRAN"
+            ],
+            [
+              "Installation",
+              "Install the latest version of this package by entering the following in R: install.packages(\"actibase\")"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Try the actibase package in your browser",
+          "type": "h2"
+        },
+        {
+          "text": "Any scripts or data that you put into this service are public.",
+          "type": "p"
+        },
+        {
+          "text": "R Package Documentation",
+          "type": "h4"
+        },
+        {
+          "text": "Browse R Packages",
+          "type": "h4"
+        },
+        {
+          "text": "We want your feedback!",
+          "type": "h4"
+        },
+        {
+          "text": "Add the following code to your website.",
+          "type": "p"
+        },
+        {
+          "text": "REMOVE THIS Copy to clipboard",
+          "type": "p"
+        },
+        {
+          "text": "For more information on customizing the embed code, read Embedding Snippets .",
+          "type": "p"
+        }
+      ]
+    },
+    {
+      "id": 2573,
+      "url": "https://rdrr.io/cran/actiread/",
+      "site": "rdrr",
+      "version": 1,
+      "hash": "0c44c46c71ccbf24051f8b87896ff3853865cfec211ff16782883e0aad2986d3",
+      "removed": false,
+      "title": "actiread: Baseline Package for Reading Actigraphy and Activity Data version 0.10.0 from CRAN",
+      "fields": {
+        "author": "John Muschelli [aut, cre] (ORCID: <https://orcid.org/0000-0001-6469-1750>)",
+        "license": "GPL-3",
+        "package": "actiread",
+        "version": "0.10.0",
+        "maintainer": "John Muschelli <muschellij2@gmail.com>"
+      },
+      "blocks": [
+        {
+          "text": "actiread Baseline Package for Reading Actigraphy and Activity Data",
+          "type": "h3"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "README.md",
+            "Reading and Manipulating Activity Data"
+          ]
+        },
+        {
+          "type": "ul",
+          "items": [
+            "acti_convert_sensorlogger_time: Convert vectors ensuring no new NA",
+            "acti_decompress_file: Decompress an Activity-data File",
+            "acti_example_data: Activity/Actigraphy Example Data",
+            "acti_py_read_cwa: Read CWA File with 'actipy'",
+            "acti_read: Read an actigraphy or sensor file",
+            "acti_read_cwa: Read CWA File",
+            "acti_read_genea: Read Genea Binary File",
+            "acti_read_geneactiv: Read GENEActiv Binary File",
+            "acti_read_gt3x: Read GT3X file",
+            "acti_read_parmay_matrix: Read Parmay Tech Matrix Binary File",
+            "acti_read_sensorlog: Read SensorLog Data",
+            "acti_read_sensorlogger: Read SensorLogger Data",
+            "acti_require_actipy: Require 'actipy' for 'reticulate'",
+            "acti_rewrite_sensorlog_csv: Rewrite a CSV that may have issues with export from SensorLog",
+            "reexports: Objects exported from other packages",
+            "Browse all..."
+          ]
+        },
+        {
+          "text": "actiread: Baseline Package for Reading Actigraphy and Activity Data",
+          "type": "h1"
+        },
+        {
+          "text": "Provides baseline functions for reading actigraphy and activity data, relying on baseline functions from 'actibase'. Reads data from 'Axivity' 'CWA' <https://axivity.com/>, ActiGraph 'GT3X' <https://academic.ametris.com/actigraph-wgt3x-bt>, 'GENEActiv' and 'Genea' binary files, 'Parmay Tech Matrix' binary files, 'SensorLog' <https://sensorlog.berndthomas.net/>, and 'SensorLogger' <https://www.tszheichoi.com/sensorlogger> zipped CSV files.",
+          "type": "p"
+        },
+        {
+          "text": "Getting started",
+          "type": "h2"
+        },
+        {
+          "text": "Browse package contents",
+          "type": "h2"
+        },
+        {
+          "rows": [
+            [
+              "Package details"
+            ],
+            [
+              "Author",
+              "John Muschelli [aut, cre] (ORCID: <https://orcid.org/0000-0001-6469-1750>)"
+            ],
+            [
+              "Maintainer",
+              "John Muschelli <muschellij2@gmail.com>"
+            ],
+            [
+              "License",
+              "GPL-3"
+            ],
+            [
+              "Version",
+              "0.10.0"
+            ],
+            [
+              "URL",
+              "https://github.com/jhuwit/actiread https://jhuwit.github.io/actiread/"
+            ],
+            [
+              "Package repository",
+              "View on CRAN"
+            ],
+            [
+              "Installation",
+              "Install the latest version of this package by entering the following in R: install.packages(\"actiread\")"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Try the actiread package in your browser",
+          "type": "h2"
+        },
+        {
+          "text": "Any scripts or data that you put into this service are public.",
+          "type": "p"
+        },
+        {
+          "text": "R Package Documentation",
+          "type": "h4"
+        },
+        {
+          "text": "Browse R Packages",
+          "type": "h4"
+        },
+        {
+          "text": "We want your feedback!",
+          "type": "h4"
+        },
+        {
+          "text": "Add the following code to your website.",
+          "type": "p"
+        },
+        {
+          "text": "REMOVE THIS Copy to clipboard",
+          "type": "p"
+        },
+        {
+          "text": "For more information on customizing the embed code, read Embedding Snippets .",
+          "type": "p"
+        }
+      ]
+    }
+  ]
+}

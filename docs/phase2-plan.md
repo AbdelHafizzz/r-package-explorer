@@ -1,6 +1,6 @@
 # Phase 2 implementation plan: RAG and GraphRAG
 
-Status: Track 1 confirmed. Step 1 accepted by the user and merged into `main` from `phase2/step-01-audit`. Steps 2-10 have not started.
+Status: Track 1 confirmed. Step 1 accepted and merged into `main`. Step 2 completed on `phase2/step-02-ontology-eval`, awaiting user acceptance and merge. Steps 3-10 have not started.
 
 Assignment: *Distributed Web Scraper - Phase 2: RAG and GraphRAG*, dated November 22, 2026.
 
@@ -56,6 +56,8 @@ Result: [Step 1 readiness audit](phase2-step1-audit.md), with [live corpus evide
 
 ## Step 2 - Define ontology and evaluation set
 
+Result: [Step 2 review](phase2-step2-review.md), [ontology](../graph/ontology.md), and [30-question review](../eval/question-review.md). Six node types and eight edge types are defined; all 30 questions and 49 evidence excerpts passed live-corpus validation against 860 eligible package pages. Corpus preparation remains a prerequisite of Step 4 indexing. This step is not yet accepted or merged.
+
 ### Work
 
 - Create `graph/ontology.md` before coding graph extraction.
@@ -106,6 +108,7 @@ Result: [Step 1 readiness audit](phase2-step1-audit.md), with [live corpus evide
 
 ### Work
 
+- Implement and verify the accepted [corpus preparation contract](phase2-corpus-preparation.md), including version-preserving METACRAN backfill and exclusion of discovery listings. Explicitly rebase the evaluation snapshot after backfill before comparing retrieval settings.
 - Chunk by headings and structured blocks, using sentence-aware splitting/overlap where needed.
 - Never split a table mid-row.
 - Preserve document ID, version, source URL, heading path, content hash, and configuration on each chunk.

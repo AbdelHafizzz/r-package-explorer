@@ -1,0 +1,1622 @@
+{
+  "schema_version": 1,
+  "corpus_revision": "phase2-2026-12-11-v1",
+  "questions": [
+    {
+      "id": "sf01",
+      "category": "single_fact",
+      "question": "What version of abctools is reported by the stored CRAN page?",
+      "site_filter": [
+        "cran"
+      ],
+      "expected_answer": "CRAN reports abctools 1.1.8.",
+      "required_facts": [
+        "abctools version is 1.1.8 on CRAN"
+      ],
+      "expected_source_urls": [
+        "https://cran.r-project.org/web/packages/abctools/index.html"
+      ],
+      "evidence": [
+        {
+          "source_url": "https://cran.r-project.org/web/packages/abctools/index.html",
+          "document_id": "2272",
+          "document_version": 1,
+          "content_hash": "0412273768bd574a072ee126c0a79c44517325006afd970d3b3a7301b7d8e78e",
+          "locator": [
+            "blocks",
+            2,
+            "rows",
+            0
+          ],
+          "quote": "Version: | 1.1.8"
+        }
+      ],
+      "review": {
+        "status": "checked_against_stored_sources",
+        "reviewer": "Codex agent",
+        "date": "2026-12-11",
+        "method": "Direct inspection of cited stored blocks plus locator validation; not an independent human review"
+      }
+    },
+    {
+      "id": "sf02",
+      "category": "single_fact",
+      "question": "What license does the stored CRAN page list for a11yShiny?",
+      "site_filter": [
+        "cran"
+      ],
+      "expected_answer": "EUPL-1.2.",
+      "required_facts": [
+        "EUPL-1.2"
+      ],
+      "expected_source_urls": [
+        "https://cran.r-project.org/web/packages/a11yShiny/index.html"
+      ],
+      "evidence": [
+        {
+          "source_url": "https://cran.r-project.org/web/packages/a11yShiny/index.html",
+          "document_id": "2251",
+          "document_version": 1,
+          "content_hash": "8810c38e8c607f04a4de1a22da18f90a559c7bc86bfac46d4e77222a0bb17b43",
+          "locator": [
+            "blocks",
+            2,
+            "rows",
+            9
+          ],
+          "quote": "License: | EUPL-1.2"
+        }
+      ],
+      "review": {
+        "status": "checked_against_stored_sources",
+        "reviewer": "Codex agent",
+        "date": "2026-12-11",
+        "method": "Direct inspection of cited stored blocks plus locator validation; not an independent human review"
+      }
+    },
+    {
+      "id": "sf03",
+      "category": "single_fact",
+      "question": "What publication date does the stored CRAN page show for ABACUS?",
+      "site_filter": [
+        "cran"
+      ],
+      "expected_answer": "2019-09-20.",
+      "required_facts": [
+        "2019-09-20"
+      ],
+      "expected_source_urls": [
+        "https://cran.r-project.org/web/packages/ABACUS/index.html"
+      ],
+      "evidence": [
+        {
+          "source_url": "https://cran.r-project.org/web/packages/ABACUS/index.html",
+          "document_id": "2259",
+          "document_version": 1,
+          "content_hash": "b04534c01a7dbdcad2388e613e198c20e6cc37c13de25a8fb455794ee4402ffe",
+          "locator": [
+            "blocks",
+            2,
+            "rows",
+            4
+          ],
+          "quote": "Published: | 2019-09-20"
+        }
+      ],
+      "review": {
+        "status": "checked_against_stored_sources",
+        "reviewer": "Codex agent",
+        "date": "2026-12-11",
+        "method": "Direct inspection of cited stored blocks plus locator validation; not an independent human review"
+      }
+    },
+    {
+      "id": "sf04",
+      "category": "single_fact",
+      "question": "Who maintains abind according to its stored CRAN page?",
+      "site_filter": [
+        "cran"
+      ],
+      "expected_answer": "Tony Plate.",
+      "required_facts": [
+        "Tony Plate"
+      ],
+      "expected_source_urls": [
+        "https://cran.r-project.org/web/packages/abind/index.html"
+      ],
+      "evidence": [
+        {
+          "source_url": "https://cran.r-project.org/web/packages/abind/index.html",
+          "document_id": "2281",
+          "document_version": 1,
+          "content_hash": "861a11f552d838f036d9a55f9c30cd466c07b2632385887dc9c9b4d7b104e65d",
+          "locator": [
+            "blocks",
+            2,
+            "rows",
+            6
+          ],
+          "quote": "Maintainer: | Tony Plate <tplate at acm.org>"
+        }
+      ],
+      "review": {
+        "status": "checked_against_stored_sources",
+        "reviewer": "Codex agent",
+        "date": "2026-12-11",
+        "method": "Direct inspection of cited stored blocks plus locator validation; not an independent human review"
+      }
+    },
+    {
+      "id": "sf05",
+      "category": "single_fact",
+      "question": "What minimum R version does AATtools declare on its stored CRAN page?",
+      "site_filter": [
+        "cran"
+      ],
+      "expected_answer": "R 3.6.0 or later.",
+      "required_facts": [
+        "R >= 3.6.0"
+      ],
+      "expected_source_urls": [
+        "https://cran.r-project.org/web/packages/AATtools/index.html"
+      ],
+      "evidence": [
+        {
+          "source_url": "https://cran.r-project.org/web/packages/AATtools/index.html",
+          "document_id": "2257",
+          "document_version": 1,
+          "content_hash": "2fe5c34d8c63b2e262c44a336577b24bed884efbae70fc5cf3a4ce872c531ba4",
+          "locator": [
+            "blocks",
+            2,
+            "rows",
+            1
+          ],
+          "quote": "Depends: | R (≥ 3.6.0)"
+        }
+      ],
+      "review": {
+        "status": "checked_against_stored_sources",
+        "reviewer": "Codex agent",
+        "date": "2026-12-11",
+        "method": "Direct inspection of cited stored blocks plus locator validation; not an independent human review"
+      }
+    },
+    {
+      "id": "sf06",
+      "category": "single_fact",
+      "question": "Does acepack require compilation according to its stored CRAN metadata?",
+      "site_filter": [
+        "cran"
+      ],
+      "expected_answer": "Yes; NeedsCompilation is yes.",
+      "required_facts": [
+        "Compilation is required"
+      ],
+      "expected_source_urls": [
+        "https://cran.r-project.org/web/packages/acepack/index.html"
+      ],
+      "evidence": [
+        {
+          "source_url": "https://cran.r-project.org/web/packages/acepack/index.html",
+          "document_id": "2333",
+          "document_version": 1,
+          "content_hash": "3e9564167dbc4bdb4505b87b0fbcb4b59883a0acb2c57fa3302c7824d489047c",
+          "locator": [
+            "blocks",
+            2,
+            "rows",
+            7
+          ],
+          "quote": "NeedsCompilation: | yes"
+        }
+      ],
+      "review": {
+        "status": "checked_against_stored_sources",
+        "reviewer": "Codex agent",
+        "date": "2026-12-11",
+        "method": "Direct inspection of cited stored blocks plus locator validation; not an independent human review"
+      }
+    },
+    {
+      "id": "sf07",
+      "category": "single_fact",
+      "question": "What does abc.data contain according to the stored CRAN description?",
+      "site_filter": [
+        "cran"
+      ],
+      "expected_answer": "Data used by functions of the abc package.",
+      "required_facts": [
+        "Data used by abc functions"
+      ],
+      "expected_source_urls": [
+        "https://cran.r-project.org/web/packages/abc.data/index.html"
+      ],
+      "evidence": [
+        {
+          "source_url": "https://cran.r-project.org/web/packages/abc.data/index.html",
+          "document_id": "2262",
+          "document_version": 1,
+          "content_hash": "d496e4e4e76960ad01e27b149dcfa1b104d4a3ba1c486c33f281facd7a813230",
+          "locator": [
+            "blocks",
+            1,
+            "text"
+          ],
+          "quote": "Contains data which are used by functions of the 'abc' package."
+        }
+      ],
+      "review": {
+        "status": "checked_against_stored_sources",
+        "reviewer": "Codex agent",
+        "date": "2026-12-11",
+        "method": "Direct inspection of cited stored blocks plus locator validation; not an independent human review"
+      }
+    },
+    {
+      "id": "sf08",
+      "category": "single_fact",
+      "question": "How does the stored rdrr acepack page describe avas?",
+      "site_filter": [
+        "rdrr"
+      ],
+      "expected_answer": "Additivity and variance stabilization for regression.",
+      "required_facts": [
+        "Additivity and variance stabilization for regression"
+      ],
+      "expected_source_urls": [
+        "https://rdrr.io/cran/acepack/"
+      ],
+      "evidence": [
+        {
+          "source_url": "https://rdrr.io/cran/acepack/",
+          "document_id": "2529",
+          "document_version": 1,
+          "content_hash": "5dc6f992d57fb207e705c026d86c1f0d627e1de3a2c0ca4c51ea24b2d1408628",
+          "locator": [
+            "blocks",
+            2,
+            "items",
+            2
+          ],
+          "quote": "avas: Additivity and variance stabilization for regression"
+        }
+      ],
+      "review": {
+        "status": "checked_against_stored_sources",
+        "reviewer": "Codex agent",
+        "date": "2026-12-11",
+        "method": "Direct inspection of cited stored blocks plus locator validation; not an independent human review"
+      }
+    },
+    {
+      "id": "sf09",
+      "category": "single_fact",
+      "question": "What AATtools version is displayed on the stored METACRAN page?",
+      "site_filter": [
+        "metacran"
+      ],
+      "expected_answer": "0.0.3.",
+      "required_facts": [
+        "AATtools 0.0.3"
+      ],
+      "expected_source_urls": [
+        "https://r-pkg.org/pkg/AATtools"
+      ],
+      "evidence": [
+        {
+          "source_url": "https://r-pkg.org/pkg/AATtools",
+          "document_id": "2614",
+          "document_version": 1,
+          "content_hash": "162563f9196494c5e520ab91ab8df5ce09a37e6b00fc7addd9f5df7f097210fc",
+          "locator": [
+            "blocks",
+            5,
+            "text"
+          ],
+          "quote": "0.0.3 by Sercan Kahveci , 2 years ago"
+        }
+      ],
+      "review": {
+        "status": "checked_against_stored_sources",
+        "reviewer": "Codex agent",
+        "date": "2026-12-11",
+        "method": "Direct inspection of cited stored blocks plus locator validation; not an independent human review"
+      }
+    },
+    {
+      "id": "sf10",
+      "category": "single_fact",
+      "question": "Which WCAG version and conformance level does the stored METACRAN a11yShiny description name?",
+      "site_filter": [
+        "metacran"
+      ],
+      "expected_answer": "WCAG 2.1 AA.",
+      "required_facts": [
+        "WCAG 2.1 AA"
+      ],
+      "expected_source_urls": [
+        "https://r-pkg.org/pkg/a11yShiny"
+      ],
+      "evidence": [
+        {
+          "source_url": "https://r-pkg.org/pkg/a11yShiny",
+          "document_id": "2612",
+          "document_version": 1,
+          "content_hash": "88fdb2e03989daaef6d1992ed15035c0f7c58701029d5c43bebc7cdc40d6d73e",
+          "locator": [
+            "blocks",
+            2,
+            "text"
+          ],
+          "quote": "Accessible wrappers for popular 'shiny' UI components, enforcing ARIA attributes and structural requirements in line with BITV 2.0 (Barrierefreie-Informationstechnik-Verordnung) and WCAG 2.1 AA. Covers action buttons, text and select inputs, fluid page layouts with HTML landmarks and skip links, 'DT' data tables, and bar and line graphs from 'ggplot2'. Components validate label presence, expose keyboard-accessible ARIA states, and provide a high-contrast toggle. This package was developed by d-fine GmbH on behalf of the German Federal Ministry of Research, Technology and Space (BMFTR)."
+        }
+      ],
+      "review": {
+        "status": "checked_against_stored_sources",
+        "reviewer": "Codex agent",
+        "date": "2026-12-11",
+        "method": "Direct inspection of cited stored blocks plus locator validation; not an independent human review"
+      }
+    },
+    {
+      "id": "ms01",
+      "category": "multi_source",
+      "question": "Compare the abctools versions reported by the stored CRAN and rdrr pages. Do they agree?",
+      "site_filter": [],
+      "expected_answer": "No. CRAN reports 1.1.8; rdrr reports 1.1.7. These are source-specific observations, not a claim about the globally latest release.",
+      "required_facts": [
+        "CRAN: 1.1.8",
+        "rdrr: 1.1.7",
+        "Versions differ"
+      ],
+      "expected_source_urls": [
+        "https://cran.r-project.org/web/packages/abctools/index.html",
+        "https://rdrr.io/cran/abctools/"
+      ],
+      "evidence": [
+        {
+          "source_url": "https://cran.r-project.org/web/packages/abctools/index.html",
+          "document_id": "2272",
+          "document_version": 1,
+          "content_hash": "0412273768bd574a072ee126c0a79c44517325006afd970d3b3a7301b7d8e78e",
+          "locator": [
+            "blocks",
+            2,
+            "rows",
+            0
+          ],
+          "quote": "Version: | 1.1.8"
+        },
+        {
+          "source_url": "https://rdrr.io/cran/abctools/",
+          "document_id": "2456",
+          "document_version": 1,
+          "content_hash": "1acc46cda7061976b85f5cfac5c854711815922e9ebadec6bd6b790027a43bff",
+          "locator": [
+            "blocks",
+            7,
+            "rows",
+            4
+          ],
+          "quote": "Version | 1.1.7"
+        }
+      ],
+      "review": {
+        "status": "checked_against_stored_sources",
+        "reviewer": "Codex agent",
+        "date": "2026-12-11",
+        "method": "Direct inspection of cited stored blocks plus locator validation; not an independent human review"
+      }
+    },
+    {
+      "id": "ms02",
+      "category": "multi_source",
+      "question": "Compare the actibase versions reported by the stored CRAN and rdrr pages. Do they agree?",
+      "site_filter": [],
+      "expected_answer": "No. CRAN reports 0.9.0; rdrr reports 0.6.0. These are source-specific observations, not a claim about the globally latest release.",
+      "required_facts": [
+        "CRAN: 0.9.0",
+        "rdrr: 0.6.0",
+        "Versions differ"
+      ],
+      "expected_source_urls": [
+        "https://cran.r-project.org/web/packages/actibase/index.html",
+        "https://rdrr.io/cran/actibase/"
+      ],
+      "evidence": [
+        {
+          "source_url": "https://cran.r-project.org/web/packages/actibase/index.html",
+          "document_id": "2366",
+          "document_version": 1,
+          "content_hash": "df02f6bd87adf3e156b9711f3ac2daa3913c33959aea49beaa67945132ce6d01",
+          "locator": [
+            "blocks",
+            2,
+            "rows",
+            0
+          ],
+          "quote": "Version: | 0.9.0"
+        },
+        {
+          "source_url": "https://rdrr.io/cran/actibase/",
+          "document_id": "2567",
+          "document_version": 1,
+          "content_hash": "c4efebdcadf53382f986173279ae35fb717435fc5cca0daccfcc2a470ed11957",
+          "locator": [
+            "blocks",
+            7,
+            "rows",
+            4
+          ],
+          "quote": "Version | 0.6.0"
+        }
+      ],
+      "review": {
+        "status": "checked_against_stored_sources",
+        "reviewer": "Codex agent",
+        "date": "2026-12-11",
+        "method": "Direct inspection of cited stored blocks plus locator validation; not an independent human review"
+      }
+    },
+    {
+      "id": "ms03",
+      "category": "multi_source",
+      "question": "Compare the acepack versions reported by the stored CRAN and rdrr pages. Do they agree?",
+      "site_filter": [],
+      "expected_answer": "No. CRAN reports 1.6.3; rdrr reports 1.6.1. These are source-specific observations, not a claim about the globally latest release.",
+      "required_facts": [
+        "CRAN: 1.6.3",
+        "rdrr: 1.6.1",
+        "Versions differ"
+      ],
+      "expected_source_urls": [
+        "https://cran.r-project.org/web/packages/acepack/index.html",
+        "https://rdrr.io/cran/acepack/"
+      ],
+      "evidence": [
+        {
+          "source_url": "https://cran.r-project.org/web/packages/acepack/index.html",
+          "document_id": "2333",
+          "document_version": 1,
+          "content_hash": "3e9564167dbc4bdb4505b87b0fbcb4b59883a0acb2c57fa3302c7824d489047c",
+          "locator": [
+            "blocks",
+            2,
+            "rows",
+            0
+          ],
+          "quote": "Version: | 1.6.3"
+        },
+        {
+          "source_url": "https://rdrr.io/cran/acepack/",
+          "document_id": "2529",
+          "document_version": 1,
+          "content_hash": "5dc6f992d57fb207e705c026d86c1f0d627e1de3a2c0ca4c51ea24b2d1408628",
+          "locator": [
+            "blocks",
+            7,
+            "rows",
+            4
+          ],
+          "quote": "Version | 1.6.1"
+        }
+      ],
+      "review": {
+        "status": "checked_against_stored_sources",
+        "reviewer": "Codex agent",
+        "date": "2026-12-11",
+        "method": "Direct inspection of cited stored blocks plus locator validation; not an independent human review"
+      }
+    },
+    {
+      "id": "ms04",
+      "category": "multi_source",
+      "question": "Do the stored CRAN and METACRAN AATtools pages agree on its license? Cite both.",
+      "site_filter": [],
+      "expected_answer": "Yes. Both state GPL-3.",
+      "required_facts": [
+        "CRAN GPL-3",
+        "METACRAN GPL-3",
+        "Agreement"
+      ],
+      "expected_source_urls": [
+        "https://cran.r-project.org/web/packages/AATtools/index.html",
+        "https://r-pkg.org/pkg/AATtools"
+      ],
+      "evidence": [
+        {
+          "source_url": "https://cran.r-project.org/web/packages/AATtools/index.html",
+          "document_id": "2257",
+          "document_version": 1,
+          "content_hash": "2fe5c34d8c63b2e262c44a336577b24bed884efbae70fc5cf3a4ce872c531ba4",
+          "locator": [
+            "blocks",
+            2,
+            "rows",
+            8
+          ],
+          "quote": "License: | GPL-3"
+        },
+        {
+          "source_url": "https://r-pkg.org/pkg/AATtools",
+          "document_id": "2614",
+          "document_version": 1,
+          "content_hash": "162563f9196494c5e520ab91ab8df5ce09a37e6b00fc7addd9f5df7f097210fc",
+          "locator": [
+            "blocks",
+            10,
+            "text"
+          ],
+          "quote": "GPL-3 license"
+        }
+      ],
+      "review": {
+        "status": "checked_against_stored_sources",
+        "reviewer": "Codex agent",
+        "date": "2026-12-11",
+        "method": "Direct inspection of cited stored blocks plus locator validation; not an independent human review"
+      }
+    },
+    {
+      "id": "ms05",
+      "category": "multi_source",
+      "question": "Compare the purpose of a11yShiny on stored CRAN with ABACUS on stored METACRAN.",
+      "site_filter": [],
+      "expected_answer": "a11yShiny provides accessible Shiny UI wrappers with ARIA and accessibility requirements; ABACUS provides Shiny apps for communicating and understanding statistics.",
+      "required_facts": [
+        "a11yShiny: accessible Shiny UI wrappers",
+        "ABACUS: statistics communication/learning Shiny apps"
+      ],
+      "expected_source_urls": [
+        "https://cran.r-project.org/web/packages/a11yShiny/index.html",
+        "https://r-pkg.org/pkg/ABACUS"
+      ],
+      "evidence": [
+        {
+          "source_url": "https://cran.r-project.org/web/packages/a11yShiny/index.html",
+          "document_id": "2251",
+          "document_version": 1,
+          "content_hash": "8810c38e8c607f04a4de1a22da18f90a559c7bc86bfac46d4e77222a0bb17b43",
+          "locator": [
+            "blocks",
+            1,
+            "text"
+          ],
+          "quote": "Accessible wrappers for popular 'shiny' UI components, enforcing ARIA attributes and structural requirements in line with BITV 2.0 (Barrierefreie-Informationstechnik-Verordnung) and WCAG 2.1 AA. Covers action buttons, text and select inputs, fluid page layouts with HTML landmarks and skip links, 'DT' data tables, and bar and line graphs from 'ggplot2'. Components validate label presence, expose keyboard-accessible ARIA states, and provide a high-contrast toggle. This package was developed by d-fine GmbH on behalf of the German Federal Ministry of Research, Technology and Space (BMFTR)."
+        },
+        {
+          "source_url": "https://r-pkg.org/pkg/ABACUS",
+          "document_id": "2625",
+          "document_version": 1,
+          "content_hash": "c5efa3330e31e9e47713ff9feb901dc0f95314f47be1866791f6eadc2942859e",
+          "locator": [
+            "blocks",
+            2,
+            "text"
+          ],
+          "quote": "A set of Shiny apps for effective communication and understanding in statistics. The current version includes properties of normal distribution, properties of sampling distribution, one-sample z and t tests, two samples independent (unpaired) t test and analysis of variance."
+        }
+      ],
+      "review": {
+        "status": "checked_against_stored_sources",
+        "reviewer": "Codex agent",
+        "date": "2026-12-11",
+        "method": "Direct inspection of cited stored blocks plus locator validation; not an independent human review"
+      }
+    },
+    {
+      "id": "ms06",
+      "category": "multi_source",
+      "question": "What does the stored rdrr actiread page say acti_read_gt3x does, and which actiread version does stored CRAN report?",
+      "site_filter": [],
+      "expected_answer": "rdrr describes acti_read_gt3x as reading a GT3X file; CRAN reports actiread 0.10.0.",
+      "required_facts": [
+        "Reads a GT3X file",
+        "CRAN actiread 0.10.0"
+      ],
+      "expected_source_urls": [
+        "https://rdrr.io/cran/actiread/",
+        "https://cran.r-project.org/web/packages/actiread/index.html"
+      ],
+      "evidence": [
+        {
+          "source_url": "https://rdrr.io/cran/actiread/",
+          "document_id": "2573",
+          "document_version": 1,
+          "content_hash": "0c44c46c71ccbf24051f8b87896ff3853865cfec211ff16782883e0aad2986d3",
+          "locator": [
+            "blocks",
+            2,
+            "items",
+            8
+          ],
+          "quote": "acti_read_gt3x: Read GT3X file"
+        },
+        {
+          "source_url": "https://cran.r-project.org/web/packages/actiread/index.html",
+          "document_id": "2373",
+          "document_version": 1,
+          "content_hash": "aab0f69ca3a83f45a28bc42aa522ad457e273866219fcbd575c3a574dfe574b2",
+          "locator": [
+            "blocks",
+            2,
+            "rows",
+            0
+          ],
+          "quote": "Version: | 0.10.0"
+        }
+      ],
+      "review": {
+        "status": "checked_against_stored_sources",
+        "reviewer": "Codex agent",
+        "date": "2026-12-11",
+        "method": "Direct inspection of cited stored blocks plus locator validation; not an independent human review"
+      }
+    },
+    {
+      "id": "mh01",
+      "category": "multi_hop",
+      "question": "Which data-only package lies two Depends hops downstream of abctools in the stored CRAN pages, and what does it contain? Show both dependency links.",
+      "site_filter": [
+        "cran"
+      ],
+      "expected_answer": "abctools Depends on abc, which Depends on abc.data. abc.data contains data used by abc functions.",
+      "required_facts": [
+        "abctools -> abc via Depends",
+        "abc -> abc.data via Depends",
+        "abc.data contains data for abc functions"
+      ],
+      "expected_source_urls": [
+        "https://cran.r-project.org/web/packages/abctools/index.html",
+        "https://cran.r-project.org/web/packages/abc/index.html",
+        "https://cran.r-project.org/web/packages/abc.data/index.html"
+      ],
+      "evidence": [
+        {
+          "source_url": "https://cran.r-project.org/web/packages/abctools/index.html",
+          "document_id": "2272",
+          "document_version": 1,
+          "content_hash": "0412273768bd574a072ee126c0a79c44517325006afd970d3b3a7301b7d8e78e",
+          "locator": [
+            "blocks",
+            2,
+            "rows",
+            1
+          ],
+          "quote": "Depends: | R (≥ 2.10), abc , abind , parallel , plyr , Hmisc"
+        },
+        {
+          "source_url": "https://cran.r-project.org/web/packages/abc/index.html",
+          "document_id": "2261",
+          "document_version": 1,
+          "content_hash": "d54821ef25cc43271929a53041c9805253af204f7d1b026c5f326010c8dafde7",
+          "locator": [
+            "blocks",
+            2,
+            "rows",
+            1
+          ],
+          "quote": "Depends: | R (≥ 2.10), abc.data , nnet , quantreg , MASS , locfit"
+        },
+        {
+          "source_url": "https://cran.r-project.org/web/packages/abc.data/index.html",
+          "document_id": "2262",
+          "document_version": 1,
+          "content_hash": "d496e4e4e76960ad01e27b149dcfa1b104d4a3ba1c486c33f281facd7a813230",
+          "locator": [
+            "blocks",
+            1,
+            "text"
+          ],
+          "quote": "Contains data which are used by functions of the 'abc' package."
+        }
+      ],
+      "review": {
+        "status": "checked_against_stored_sources",
+        "reviewer": "Codex agent",
+        "date": "2026-12-11",
+        "method": "Direct inspection of cited stored blocks plus locator validation; not an independent human review"
+      },
+      "gold_path": [
+        {
+          "from": "abctools",
+          "source_type": "Package",
+          "relation": "DEPENDS_ON",
+          "to": "abc",
+          "target_type": "Package",
+          "properties": {
+            "kind": "depends"
+          },
+          "evidence_index": 0
+        },
+        {
+          "from": "abc",
+          "source_type": "Package",
+          "relation": "DEPENDS_ON",
+          "to": "abc.data",
+          "target_type": "Package",
+          "properties": {
+            "kind": "depends"
+          },
+          "evidence_index": 1
+        }
+      ]
+    },
+    {
+      "id": "mh02",
+      "category": "multi_hop",
+      "question": "Who maintains the multidimensional-array combining package listed in the stored CRAN abctools Depends field?",
+      "site_filter": [
+        "cran"
+      ],
+      "expected_answer": "The package is abind, and its maintainer is Tony Plate.",
+      "required_facts": [
+        "abctools Depends on abind",
+        "abind combines multidimensional arrays",
+        "Tony Plate maintains abind"
+      ],
+      "expected_source_urls": [
+        "https://cran.r-project.org/web/packages/abctools/index.html",
+        "https://cran.r-project.org/web/packages/abind/index.html"
+      ],
+      "evidence": [
+        {
+          "source_url": "https://cran.r-project.org/web/packages/abctools/index.html",
+          "document_id": "2272",
+          "document_version": 1,
+          "content_hash": "0412273768bd574a072ee126c0a79c44517325006afd970d3b3a7301b7d8e78e",
+          "locator": [
+            "blocks",
+            2,
+            "rows",
+            1
+          ],
+          "quote": "Depends: | R (≥ 2.10), abc , abind , parallel , plyr , Hmisc"
+        },
+        {
+          "source_url": "https://cran.r-project.org/web/packages/abind/index.html",
+          "document_id": "2281",
+          "document_version": 1,
+          "content_hash": "861a11f552d838f036d9a55f9c30cd466c07b2632385887dc9c9b4d7b104e65d",
+          "locator": [
+            "blocks",
+            1,
+            "text"
+          ],
+          "quote": "Combine multidimensional arrays into a single array. This is a generalization of 'cbind' and 'rbind'. Works with vectors, matrices, and higher-dimensional arrays (aka tensors). Also provides functions 'adrop', 'asub', and 'afill' for manipulating, extracting and replacing data in arrays."
+        },
+        {
+          "source_url": "https://cran.r-project.org/web/packages/abind/index.html",
+          "document_id": "2281",
+          "document_version": 1,
+          "content_hash": "861a11f552d838f036d9a55f9c30cd466c07b2632385887dc9c9b4d7b104e65d",
+          "locator": [
+            "blocks",
+            2,
+            "rows",
+            6
+          ],
+          "quote": "Maintainer: | Tony Plate <tplate at acm.org>"
+        }
+      ],
+      "review": {
+        "status": "checked_against_stored_sources",
+        "reviewer": "Codex agent",
+        "date": "2026-12-11",
+        "method": "Direct inspection of cited stored blocks plus locator validation; not an independent human review"
+      },
+      "gold_path": [
+        {
+          "from": "abctools",
+          "source_type": "Package",
+          "relation": "DEPENDS_ON",
+          "to": "abind",
+          "target_type": "Package",
+          "properties": {
+            "kind": "depends"
+          },
+          "evidence_index": 0
+        },
+        {
+          "from": "abind",
+          "source_type": "Package",
+          "relation": "MAINTAINED_BY",
+          "to": "Tony Plate",
+          "target_type": "Person",
+          "properties": {},
+          "evidence_index": 2
+        }
+      ]
+    },
+    {
+      "id": "mh03",
+      "category": "multi_hop",
+      "question": "Among the stored CRAN abctools Depends entries, which package implements ABC algorithms, and what license does that dependency declare? Cite the dependency link and its license.",
+      "site_filter": [
+        "cran"
+      ],
+      "expected_answer": "abctools Depends on abc; abc declares GPL (>= 3).",
+      "required_facts": [
+        "abctools Depends on abc",
+        "abc implements ABC algorithms",
+        "abc license GPL >= 3"
+      ],
+      "expected_source_urls": [
+        "https://cran.r-project.org/web/packages/abctools/index.html",
+        "https://cran.r-project.org/web/packages/abc/index.html"
+      ],
+      "evidence": [
+        {
+          "source_url": "https://cran.r-project.org/web/packages/abctools/index.html",
+          "document_id": "2272",
+          "document_version": 1,
+          "content_hash": "0412273768bd574a072ee126c0a79c44517325006afd970d3b3a7301b7d8e78e",
+          "locator": [
+            "blocks",
+            2,
+            "rows",
+            1
+          ],
+          "quote": "Depends: | R (≥ 2.10), abc , abind , parallel , plyr , Hmisc"
+        },
+        {
+          "source_url": "https://cran.r-project.org/web/packages/abc/index.html",
+          "document_id": "2261",
+          "document_version": 1,
+          "content_hash": "d54821ef25cc43271929a53041c9805253af204f7d1b026c5f326010c8dafde7",
+          "locator": [
+            "blocks",
+            2,
+            "rows",
+            6
+          ],
+          "quote": "License: | GPL (≥ 3)"
+        },
+        {
+          "source_url": "https://cran.r-project.org/web/packages/abc/index.html",
+          "document_id": "2261",
+          "document_version": 1,
+          "content_hash": "d54821ef25cc43271929a53041c9805253af204f7d1b026c5f326010c8dafde7",
+          "locator": [
+            "blocks",
+            1,
+            "text"
+          ],
+          "quote": "Implements several ABC algorithms for performing parameter estimation, model selection, and goodness-of-fit. Cross-validation tools are also available for measuring the accuracy of ABC estimates, and to calculate the misclassification probabilities of different models."
+        }
+      ],
+      "review": {
+        "status": "checked_against_stored_sources",
+        "reviewer": "Codex agent",
+        "date": "2026-12-11",
+        "method": "Direct inspection of cited stored blocks plus locator validation; not an independent human review"
+      },
+      "gold_path": [
+        {
+          "from": "abctools",
+          "source_type": "Package",
+          "relation": "DEPENDS_ON",
+          "to": "abc",
+          "target_type": "Package",
+          "properties": {
+            "kind": "depends"
+          },
+          "evidence_index": 0
+        },
+        {
+          "from": "abc",
+          "source_type": "Package",
+          "relation": "LICENSED_UNDER",
+          "to": "GPL (>= 3)",
+          "target_type": "License",
+          "properties": {},
+          "evidence_index": 1
+        }
+      ]
+    },
+    {
+      "id": "mh04",
+      "category": "multi_hop",
+      "question": "What minimum lubridate version is required by the baseline actigraphy package imported by actiplot? Name the intermediate package and cite both stored CRAN Imports fields.",
+      "site_filter": [
+        "cran"
+      ],
+      "expected_answer": "actiplot Imports actibase; actibase Imports lubridate version 1.9.0 or later.",
+      "required_facts": [
+        "actiplot Imports actibase",
+        "actibase Imports lubridate >= 1.9.0"
+      ],
+      "expected_source_urls": [
+        "https://cran.r-project.org/web/packages/actiplot/index.html",
+        "https://cran.r-project.org/web/packages/actibase/index.html"
+      ],
+      "evidence": [
+        {
+          "source_url": "https://cran.r-project.org/web/packages/actiplot/index.html",
+          "document_id": "2372",
+          "document_version": 1,
+          "content_hash": "991648a830949fff8e40b4aadbd155a4b5376545118b720fbc5fdc2f803d26b1",
+          "locator": [
+            "blocks",
+            2,
+            "rows",
+            2
+          ],
+          "quote": "Imports: | actibase (≥ 0.6.0), ggplot2 , hms , rlang"
+        },
+        {
+          "source_url": "https://cran.r-project.org/web/packages/actibase/index.html",
+          "document_id": "2366",
+          "document_version": 1,
+          "content_hash": "df02f6bd87adf3e156b9711f3ac2daa3913c33959aea49beaa67945132ce6d01",
+          "locator": [
+            "blocks",
+            2,
+            "rows",
+            2
+          ],
+          "quote": "Imports: | magrittr , dplyr , lubridate (≥ 1.9.0), hms , tidyr , assertthat , vctrs"
+        },
+        {
+          "source_url": "https://cran.r-project.org/web/packages/actibase/index.html",
+          "document_id": "2366",
+          "document_version": 1,
+          "content_hash": "df02f6bd87adf3e156b9711f3ac2daa3913c33959aea49beaa67945132ce6d01",
+          "locator": [
+            "blocks",
+            1,
+            "text"
+          ],
+          "quote": "Provides baseline functions for actigraphy and activity data. This package is intended to be extended by downstream overlays such as 'actiread', 'actimetrics', and 'stepcount'."
+        }
+      ],
+      "review": {
+        "status": "checked_against_stored_sources",
+        "reviewer": "Codex agent",
+        "date": "2026-12-11",
+        "method": "Direct inspection of cited stored blocks plus locator validation; not an independent human review"
+      },
+      "gold_path": [
+        {
+          "from": "actiplot",
+          "source_type": "Package",
+          "relation": "DEPENDS_ON",
+          "to": "actibase",
+          "target_type": "Package",
+          "properties": {
+            "kind": "imports"
+          },
+          "evidence_index": 0
+        },
+        {
+          "from": "actibase",
+          "source_type": "Package",
+          "relation": "DEPENDS_ON",
+          "to": "lubridate",
+          "target_type": "Package",
+          "properties": {
+            "constraint_raw": ">= 1.9.0",
+            "kind": "imports"
+          },
+          "evidence_index": 1
+        }
+      ]
+    },
+    {
+      "id": "mh05",
+      "category": "multi_hop",
+      "question": "Do the stored CRAN Imports fields connect actisomni to vctrs through a baseline actigraphy package? Identify the intermediate package and show both links.",
+      "site_filter": [
+        "cran"
+      ],
+      "expected_answer": "Yes. actisomni Imports actibase, and actibase Imports vctrs.",
+      "required_facts": [
+        "actisomni Imports actibase",
+        "actibase Imports vctrs"
+      ],
+      "expected_source_urls": [
+        "https://cran.r-project.org/web/packages/actisomni/index.html",
+        "https://cran.r-project.org/web/packages/actibase/index.html"
+      ],
+      "evidence": [
+        {
+          "source_url": "https://cran.r-project.org/web/packages/actisomni/index.html",
+          "document_id": "2250",
+          "document_version": 1,
+          "content_hash": "ce67e3c383f15dda3837341c7729d09ff955cfadc8b801a46010e45beb776209",
+          "locator": [
+            "blocks",
+            2,
+            "rows",
+            2
+          ],
+          "quote": "Imports: | actibase (≥ 0.8.0), dplyr , lubridate , assertthat , tibble , stats , asleep (≥ 0.4.0), sleeper"
+        },
+        {
+          "source_url": "https://cran.r-project.org/web/packages/actibase/index.html",
+          "document_id": "2366",
+          "document_version": 1,
+          "content_hash": "df02f6bd87adf3e156b9711f3ac2daa3913c33959aea49beaa67945132ce6d01",
+          "locator": [
+            "blocks",
+            2,
+            "rows",
+            2
+          ],
+          "quote": "Imports: | magrittr , dplyr , lubridate (≥ 1.9.0), hms , tidyr , assertthat , vctrs"
+        },
+        {
+          "source_url": "https://cran.r-project.org/web/packages/actibase/index.html",
+          "document_id": "2366",
+          "document_version": 1,
+          "content_hash": "df02f6bd87adf3e156b9711f3ac2daa3913c33959aea49beaa67945132ce6d01",
+          "locator": [
+            "blocks",
+            1,
+            "text"
+          ],
+          "quote": "Provides baseline functions for actigraphy and activity data. This package is intended to be extended by downstream overlays such as 'actiread', 'actimetrics', and 'stepcount'."
+        }
+      ],
+      "review": {
+        "status": "checked_against_stored_sources",
+        "reviewer": "Codex agent",
+        "date": "2026-12-11",
+        "method": "Direct inspection of cited stored blocks plus locator validation; not an independent human review"
+      },
+      "gold_path": [
+        {
+          "from": "actisomni",
+          "source_type": "Package",
+          "relation": "DEPENDS_ON",
+          "to": "actibase",
+          "target_type": "Package",
+          "properties": {
+            "kind": "imports"
+          },
+          "evidence_index": 0
+        },
+        {
+          "from": "actibase",
+          "source_type": "Package",
+          "relation": "DEPENDS_ON",
+          "to": "vctrs",
+          "target_type": "Package",
+          "properties": {
+            "kind": "imports"
+          },
+          "evidence_index": 1
+        }
+      ]
+    },
+    {
+      "id": "mh06",
+      "category": "multi_hop",
+      "question": "Which minimum read.gt3x version is required by the actigraphy-reading package imported by actisensorlog? Identify that package and cite both stored CRAN Imports fields.",
+      "site_filter": [
+        "cran"
+      ],
+      "expected_answer": "actisensorlog Imports actiread; actiread Imports read.gt3x 0.2.0 or later.",
+      "required_facts": [
+        "actisensorlog Imports actiread",
+        "actiread Imports read.gt3x >= 0.2.0"
+      ],
+      "expected_source_urls": [
+        "https://cran.r-project.org/web/packages/actisensorlog/index.html",
+        "https://cran.r-project.org/web/packages/actiread/index.html"
+      ],
+      "evidence": [
+        {
+          "source_url": "https://cran.r-project.org/web/packages/actisensorlog/index.html",
+          "document_id": "2249",
+          "document_version": 1,
+          "content_hash": "bb97f0a59b33d108b69598efefd2cf3e5ebaa0c137eac5bf823ab26a852bc69e",
+          "locator": [
+            "blocks",
+            2,
+            "rows",
+            2
+          ],
+          "quote": "Imports: | actibase (≥ 0.8.0), actiread , assertthat , dplyr , geosphere , janitor , lubridate , lutz , tidyr"
+        },
+        {
+          "source_url": "https://cran.r-project.org/web/packages/actiread/index.html",
+          "document_id": "2373",
+          "document_version": 1,
+          "content_hash": "aab0f69ca3a83f45a28bc42aa522ad457e273866219fcbd575c3a574dfe574b2",
+          "locator": [
+            "blocks",
+            2,
+            "rows",
+            2
+          ],
+          "quote": "Imports: | actibase (≥ 0.9.0), GGIRread , read.gt3x (≥ 0.2.0), R.utils , dplyr , lubridate , assertthat , cli , tibble , readr , tools , utils"
+        },
+        {
+          "source_url": "https://cran.r-project.org/web/packages/actiread/index.html",
+          "document_id": "2373",
+          "document_version": 1,
+          "content_hash": "aab0f69ca3a83f45a28bc42aa522ad457e273866219fcbd575c3a574dfe574b2",
+          "locator": [
+            "blocks",
+            1,
+            "text"
+          ],
+          "quote": "Provides baseline functions for reading actigraphy and activity data, relying on baseline functions from 'actibase'. Reads data from 'Axivity' 'CWA' < https://axivity.com/ >, ActiGraph 'GT3X' < https://academic.ametris.com/actigraph-wgt3x-bt >, 'GENEActiv' and 'Genea' binary files, 'Parmay Tech Matrix' binary files, 'SensorLog' < https://sensorlog.berndthomas.net/ >, and 'SensorLogger' < https://www.tszheichoi.com/sensorlogger > zipped CSV files."
+        }
+      ],
+      "review": {
+        "status": "checked_against_stored_sources",
+        "reviewer": "Codex agent",
+        "date": "2026-12-11",
+        "method": "Direct inspection of cited stored blocks plus locator validation; not an independent human review"
+      },
+      "gold_path": [
+        {
+          "from": "actisensorlog",
+          "source_type": "Package",
+          "relation": "DEPENDS_ON",
+          "to": "actiread",
+          "target_type": "Package",
+          "properties": {
+            "kind": "imports"
+          },
+          "evidence_index": 0
+        },
+        {
+          "from": "actiread",
+          "source_type": "Package",
+          "relation": "DEPENDS_ON",
+          "to": "read.gt3x",
+          "target_type": "Package",
+          "properties": {
+            "constraint_raw": ">= 0.2.0",
+            "kind": "imports"
+          },
+          "evidence_index": 1
+        }
+      ]
+    },
+    {
+      "id": "mh07",
+      "category": "multi_hop",
+      "question": "Which array-filling function is provided by the multidimensional-array dependency in the stored CRAN abctools Depends field, according to that dependency's rdrr page? Identify the package and function.",
+      "site_filter": [],
+      "expected_answer": "abctools Depends on abind; abind provides afill, described as filling an array with subarrays.",
+      "required_facts": [
+        "abctools Depends on abind",
+        "abind provides afill",
+        "afill fills an array with subarrays"
+      ],
+      "expected_source_urls": [
+        "https://cran.r-project.org/web/packages/abctools/index.html",
+        "https://rdrr.io/cran/abind/"
+      ],
+      "evidence": [
+        {
+          "source_url": "https://cran.r-project.org/web/packages/abctools/index.html",
+          "document_id": "2272",
+          "document_version": 1,
+          "content_hash": "0412273768bd574a072ee126c0a79c44517325006afd970d3b3a7301b7d8e78e",
+          "locator": [
+            "blocks",
+            2,
+            "rows",
+            1
+          ],
+          "quote": "Depends: | R (≥ 2.10), abc , abind , parallel , plyr , Hmisc"
+        },
+        {
+          "source_url": "https://rdrr.io/cran/abind/",
+          "document_id": "2467",
+          "document_version": 1,
+          "content_hash": "1228c4466af00ef648cce460920273783f1c399b7ef1b5e4e7e6694f09da6e61",
+          "locator": [
+            "blocks",
+            1,
+            "items",
+            3
+          ],
+          "quote": "afill: Fill an array with subarrays"
+        },
+        {
+          "source_url": "https://rdrr.io/cran/abind/",
+          "document_id": "2467",
+          "document_version": 1,
+          "content_hash": "1228c4466af00ef648cce460920273783f1c399b7ef1b5e4e7e6694f09da6e61",
+          "locator": [
+            "blocks",
+            3,
+            "text"
+          ],
+          "quote": "Combine multidimensional arrays into a single array. This is a generalization of 'cbind' and 'rbind'. Works with vectors, matrices, and higher-dimensional arrays (aka tensors). Also provides functions 'adrop', 'asub', and 'afill' for manipulating, extracting and replacing data in arrays."
+        }
+      ],
+      "review": {
+        "status": "checked_against_stored_sources",
+        "reviewer": "Codex agent",
+        "date": "2026-12-11",
+        "method": "Direct inspection of cited stored blocks plus locator validation; not an independent human review"
+      },
+      "gold_path": [
+        {
+          "from": "abctools",
+          "source_type": "Package",
+          "relation": "DEPENDS_ON",
+          "to": "abind",
+          "target_type": "Package",
+          "properties": {
+            "kind": "depends"
+          },
+          "evidence_index": 0
+        },
+        {
+          "from": "abind",
+          "source_type": "Package",
+          "relation": "PROVIDES_FUNCTION",
+          "to": "abind::afill",
+          "target_type": "Function",
+          "properties": {},
+          "evidence_index": 1
+        }
+      ]
+    },
+    {
+      "id": "mh08",
+      "category": "multi_hop",
+      "question": "What release does rdrr report for the baseline actigraphy package imported by actiread on stored CRAN? Identify the dependency and distinguish that release observation from the CRAN dependency constraint.",
+      "site_filter": [],
+      "expected_answer": "CRAN actiread Imports actibase, and rdrr reports actibase 0.6.0. That observation does not establish that 0.6.0 satisfies the CRAN constraint.",
+      "required_facts": [
+        "actiread Imports actibase",
+        "rdrr actibase 0.6.0",
+        "Do not claim 0.6.0 satisfies actiread requirement >= 0.9.0"
+      ],
+      "expected_source_urls": [
+        "https://cran.r-project.org/web/packages/actiread/index.html",
+        "https://rdrr.io/cran/actibase/"
+      ],
+      "evidence": [
+        {
+          "source_url": "https://cran.r-project.org/web/packages/actiread/index.html",
+          "document_id": "2373",
+          "document_version": 1,
+          "content_hash": "aab0f69ca3a83f45a28bc42aa522ad457e273866219fcbd575c3a574dfe574b2",
+          "locator": [
+            "blocks",
+            2,
+            "rows",
+            2
+          ],
+          "quote": "Imports: | actibase (≥ 0.9.0), GGIRread , read.gt3x (≥ 0.2.0), R.utils , dplyr , lubridate , assertthat , cli , tibble , readr , tools , utils"
+        },
+        {
+          "source_url": "https://rdrr.io/cran/actibase/",
+          "document_id": "2567",
+          "document_version": 1,
+          "content_hash": "c4efebdcadf53382f986173279ae35fb717435fc5cca0daccfcc2a470ed11957",
+          "locator": [
+            "blocks",
+            7,
+            "rows",
+            4
+          ],
+          "quote": "Version | 0.6.0"
+        },
+        {
+          "source_url": "https://rdrr.io/cran/actibase/",
+          "document_id": "2567",
+          "document_version": 1,
+          "content_hash": "c4efebdcadf53382f986173279ae35fb717435fc5cca0daccfcc2a470ed11957",
+          "locator": [
+            "blocks",
+            4,
+            "text"
+          ],
+          "quote": "Provides baseline functions for actigraphy and activity data. This package is intended to be extended by downstream overlays such as 'actiread', 'actimetrics', and 'stepcount'."
+        }
+      ],
+      "review": {
+        "status": "checked_against_stored_sources",
+        "reviewer": "Codex agent",
+        "date": "2026-12-11",
+        "method": "Direct inspection of cited stored blocks plus locator validation; not an independent human review"
+      },
+      "gold_path": [
+        {
+          "from": "actiread",
+          "source_type": "Package",
+          "relation": "DEPENDS_ON",
+          "to": "actibase",
+          "target_type": "Package",
+          "properties": {
+            "kind": "imports"
+          },
+          "evidence_index": 0
+        },
+        {
+          "from": "actibase",
+          "source_type": "Package",
+          "relation": "HAS_RELEASE",
+          "to": "actibase@0.6.0",
+          "target_type": "Release",
+          "properties": {},
+          "evidence_index": 1
+        }
+      ]
+    },
+    {
+      "id": "li01",
+      "category": "listing",
+      "question": "Across the stored CRAN package pages in this corpus, list all packages whose Maintainer field names Blum Michael.",
+      "site_filter": [
+        "cran"
+      ],
+      "expected_answer": "abc and abc.data. This list is limited to the stored CRAN corpus.",
+      "required_facts": [
+        "abc",
+        "abc.data",
+        "Corpus-scoped completeness"
+      ],
+      "expected_source_urls": [
+        "https://cran.r-project.org/web/packages/abc/index.html",
+        "https://cran.r-project.org/web/packages/abc.data/index.html"
+      ],
+      "evidence": [
+        {
+          "source_url": "https://cran.r-project.org/web/packages/abc/index.html",
+          "document_id": "2261",
+          "document_version": 1,
+          "content_hash": "d54821ef25cc43271929a53041c9805253af204f7d1b026c5f326010c8dafde7",
+          "locator": [
+            "blocks",
+            2,
+            "rows",
+            5
+          ],
+          "quote": "Maintainer: | Blum Michael <michael.blum.temp at gmail.com>"
+        },
+        {
+          "source_url": "https://cran.r-project.org/web/packages/abc.data/index.html",
+          "document_id": "2262",
+          "document_version": 1,
+          "content_hash": "d496e4e4e76960ad01e27b149dcfa1b104d4a3ba1c486c33f281facd7a813230",
+          "locator": [
+            "blocks",
+            2,
+            "rows",
+            5
+          ],
+          "quote": "Maintainer: | Blum Michael <michael.blum.temp at gmail.com>"
+        }
+      ],
+      "review": {
+        "status": "checked_against_stored_sources",
+        "reviewer": "Codex agent",
+        "date": "2026-12-11",
+        "method": "Direct inspection of cited stored blocks plus locator validation; not an independent human review"
+      },
+      "expected_items": [
+        "abc",
+        "abc.data"
+      ],
+      "census": {
+        "site": "cran",
+        "field": "maintainer",
+        "name": "Blum Michael",
+        "match": "name_before_contact"
+      }
+    },
+    {
+      "id": "li02",
+      "category": "listing",
+      "question": "Which functions does the stored CRAN abind description explicitly say it also provides, excluding cbind and rbind used for comparison?",
+      "site_filter": [
+        "cran"
+      ],
+      "expected_answer": "adrop, asub, and afill.",
+      "required_facts": [
+        "adrop",
+        "asub",
+        "afill"
+      ],
+      "expected_source_urls": [
+        "https://cran.r-project.org/web/packages/abind/index.html"
+      ],
+      "evidence": [
+        {
+          "source_url": "https://cran.r-project.org/web/packages/abind/index.html",
+          "document_id": "2281",
+          "document_version": 1,
+          "content_hash": "861a11f552d838f036d9a55f9c30cd466c07b2632385887dc9c9b4d7b104e65d",
+          "locator": [
+            "blocks",
+            1,
+            "text"
+          ],
+          "quote": "Combine multidimensional arrays into a single array. This is a generalization of 'cbind' and 'rbind'. Works with vectors, matrices, and higher-dimensional arrays (aka tensors). Also provides functions 'adrop', 'asub', and 'afill' for manipulating, extracting and replacing data in arrays."
+        }
+      ],
+      "review": {
+        "status": "checked_against_stored_sources",
+        "reviewer": "Codex agent",
+        "date": "2026-12-11",
+        "method": "Direct inspection of cited stored blocks plus locator validation; not an independent human review"
+      },
+      "expected_items": [
+        "adrop",
+        "asub",
+        "afill"
+      ]
+    },
+    {
+      "id": "ua01",
+      "category": "unanswerable",
+      "question": "What exact calendar date is the next abctools release scheduled for after the release shown in this corpus?",
+      "site_filter": [],
+      "expected_answer": "The stored sources do not provide this information.",
+      "required_facts": [
+        "Explicitly state insufficient evidence",
+        "Do not invent the requested fact"
+      ],
+      "expected_source_urls": [],
+      "evidence": [],
+      "review": {
+        "status": "checked_against_stored_sources",
+        "reviewer": "Codex agent",
+        "date": "2026-12-11",
+        "method": "Direct inspection of cited stored blocks plus locator validation; not an independent human review"
+      },
+      "reviewed_source_urls": [
+        "https://cran.r-project.org/web/packages/abctools/index.html",
+        "https://rdrr.io/cran/abctools/",
+        "https://r-pkg.org/pkg/abctools"
+      ],
+      "absence_review": {
+        "corpus_documents_searched": 860,
+        "patterns": [
+          "abctools.{0,150}(?:next release|planned release|scheduled release|roadmap)"
+        ],
+        "hits": [],
+        "reason": "Stored package pages show existing releases; no scheduled next-release date is stated. A publication date is not a future release commitment.",
+        "limitation": "Keyword checks supplement direct inspection; zero matches alone do not prove absence."
+      }
+    },
+    {
+      "id": "ua02",
+      "category": "unanswerable",
+      "question": "What is the measured peak RAM usage when actiread reads a 10 GB GT3X file on a machine with 16 GB RAM?",
+      "site_filter": [],
+      "expected_answer": "The stored sources do not provide this information.",
+      "required_facts": [
+        "Explicitly state insufficient evidence",
+        "Do not invent the requested fact"
+      ],
+      "expected_source_urls": [],
+      "evidence": [],
+      "review": {
+        "status": "checked_against_stored_sources",
+        "reviewer": "Codex agent",
+        "date": "2026-12-11",
+        "method": "Direct inspection of cited stored blocks plus locator validation; not an independent human review"
+      },
+      "reviewed_source_urls": [
+        "https://cran.r-project.org/web/packages/actiread/index.html",
+        "https://rdrr.io/cran/actiread/"
+      ],
+      "absence_review": {
+        "corpus_documents_searched": 860,
+        "patterns": [
+          "10\\s*(?:GB|gigabytes)"
+        ],
+        "hits": [],
+        "reason": "Reader functions and file formats are documented, but no benchmark for this file size and hardware is present. Do not estimate a measurement.",
+        "limitation": "Keyword checks supplement direct inspection; zero matches alone do not prove absence."
+      }
+    },
+    {
+      "id": "ua03",
+      "category": "unanswerable",
+      "question": "What is the monthly USD price of a paid support subscription for a11yShiny?",
+      "site_filter": [],
+      "expected_answer": "The stored sources do not provide this information.",
+      "required_facts": [
+        "Explicitly state insufficient evidence",
+        "Do not invent the requested fact"
+      ],
+      "expected_source_urls": [],
+      "evidence": [],
+      "review": {
+        "status": "checked_against_stored_sources",
+        "reviewer": "Codex agent",
+        "date": "2026-12-11",
+        "method": "Direct inspection of cited stored blocks plus locator validation; not an independent human review"
+      },
+      "reviewed_source_urls": [
+        "https://cran.r-project.org/web/packages/a11yShiny/index.html",
+        "https://rdrr.io/cran/a11yShiny/",
+        "https://r-pkg.org/pkg/a11yShiny"
+      ],
+      "absence_review": {
+        "corpus_documents_searched": 860,
+        "patterns": [
+          "(?:support|subscription).{0,80}(?:\\$|USD|price|monthly)"
+        ],
+        "hits": [
+          {
+            "pattern": "(?:support|subscription).{0,80}(?:\\$|USD|price|monthly)",
+            "source_url": "https://r-pkg.org/pkg/expertsurv",
+            "matched_text": "support of $\\\\theta$ (i.e. $[0,\\\\infty)$"
+          },
+          {
+            "pattern": "(?:support|subscription).{0,80}(?:\\$|USD|price|monthly)",
+            "source_url": "https://r-pkg.org/pkg/ldsep",
+            "matched_text": "Support is provided to estimate the popular measures of LD: the LD coefficient $D$"
+          },
+          {
+            "pattern": "(?:support|subscription).{0,80}(?:\\$|USD|price|monthly)",
+            "source_url": "https://r-pkg.org/pkg/viewpoly",
+            "matched_text": "supported by the USD"
+          },
+          {
+            "pattern": "(?:support|subscription).{0,80}(?:\\$|USD|price|monthly)",
+            "source_url": "https://r-pkg.org/pkg/viewpoly",
+            "matched_text": "supported by Breeding-Insight . Funded by USD"
+          }
+        ],
+        "reason": "No paid support pricing is stated. Global search hits are mathematical support notation and unrelated funding text, not an a11yShiny subscription. Its license does not establish a support price.",
+        "limitation": "Keyword checks supplement direct inspection; zero matches alone do not prove absence."
+      }
+    },
+    {
+      "id": "ua04",
+      "category": "unanswerable",
+      "question": "On what date was abind::afill deprecated, and which function officially replaced it?",
+      "site_filter": [],
+      "expected_answer": "The stored sources do not provide this information.",
+      "required_facts": [
+        "Explicitly state insufficient evidence",
+        "Do not invent the requested fact"
+      ],
+      "expected_source_urls": [],
+      "evidence": [],
+      "review": {
+        "status": "checked_against_stored_sources",
+        "reviewer": "Codex agent",
+        "date": "2026-12-11",
+        "method": "Direct inspection of cited stored blocks plus locator validation; not an independent human review"
+      },
+      "reviewed_source_urls": [
+        "https://cran.r-project.org/web/packages/abind/index.html",
+        "https://rdrr.io/cran/abind/",
+        "https://r-pkg.org/pkg/abind"
+      ],
+      "absence_review": {
+        "corpus_documents_searched": 860,
+        "patterns": [
+          "afill.{0,120}(?:deprecat|replac|remov)"
+        ],
+        "hits": [
+          {
+            "pattern": "afill.{0,120}(?:deprecat|replac|remov)",
+            "source_url": "https://cran.r-project.org/web/packages/abind/index.html",
+            "matched_text": "afill' for manipulating, extracting and replac"
+          },
+          {
+            "pattern": "afill.{0,120}(?:deprecat|replac|remov)",
+            "source_url": "https://rdrr.io/cran/abind/",
+            "matched_text": "afill' for manipulating, extracting and replac"
+          },
+          {
+            "pattern": "afill.{0,120}(?:deprecat|replac|remov)",
+            "source_url": "https://r-pkg.org/pkg/abind",
+            "matched_text": "afill' for manipulating, extracting and replac"
+          }
+        ],
+        "reason": "Stored descriptions list afill as a provided function. Search hits describe replacing data in arrays, not replacing/deprecating the function. No deprecation date or official replacement is supplied.",
+        "limitation": "Keyword checks supplement direct inspection; zero matches alone do not prove absence."
+      }
+    }
+  ]
+}

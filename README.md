@@ -6,6 +6,8 @@ A Node.js/TypeScript crawler for comparing R package documentation across CRAN, 
 
 Track 1 is selected. Phase 2 will extend this application with hybrid RAG, cited answers, and a provenance-backed knowledge graph in PostgreSQL. See [the implementation plan](docs/phase2-plan.md) and [the Step 1 readiness audit](docs/phase2-step1-audit.md). Each numbered step is implemented on a separate branch and merged into `main` only after user acceptance.
 
+Step 2 defines [the ontology](graph/ontology.md), [30 checked evaluation questions](eval/question-review.md), and [corpus preparation requirements](docs/phase2-corpus-preparation.md). See [the Step 2 review](docs/phase2-step2-review.md) for acceptance status. Run `python scripts/validate_phase2_eval.py` for offline evidence validation or add `--live` to verify the frozen corpus against PostgreSQL. Retrieval and answer-quality metrics will be produced after the RAG implementations exist.
+
 To reproduce the read-only corpus audit against the running Compose stack:
 
 ```powershell
