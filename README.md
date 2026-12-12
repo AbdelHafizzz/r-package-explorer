@@ -112,6 +112,8 @@ When you have a remote, push branch main and confirm passing CI before submittin
 
 ## Where to read the code
 
+Phase 2 Step 4 adds [version-aware chunking and indexing](docs/phase2-step4-indexing.md), including corpus-repair commands, indexing configuration hashes, progress endpoints, and verification. Hybrid retrieval and cited answers follow in Step 5.
+
 | Question | Files |
 |---|---|
 | How do multiple containers claim distinct jobs? | src/store.ts and src/worker.ts |

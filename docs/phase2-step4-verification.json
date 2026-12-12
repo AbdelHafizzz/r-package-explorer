@@ -1,0 +1,232 @@
+{
+  "status": "passed",
+  "step": 4,
+  "corpus_revision": "phase2-2026-12-12-v2",
+  "backfill": {
+    "dry": {
+      "mode": "dry-run",
+      "runId": "282e08b0-43af-4fe5-ad4e-7b94d4983958",
+      "extractorHash": "11dc3e2ef88553ee9e3ed403847d14a83b57de8cbea5751b4aba099693fa46b4",
+      "counts": {
+        "changed": 511,
+        "unchanged": 0,
+        "quarantined": 0,
+        "conflict": 0
+      },
+      "before": {
+        "raw": "ea79e658d2bedd2d98e9e8f27c4efedf",
+        "page_metadata": "9e44a3cb456518d62ca37df7c58f9f4b",
+        "versions": 1413
+      },
+      "after": {
+        "raw": "ea79e658d2bedd2d98e9e8f27c4efedf",
+        "page_metadata": "9e44a3cb456518d62ca37df7c58f9f4b",
+        "versions": 1413
+      }
+    },
+    "apply": {
+      "mode": "apply",
+      "runId": "688e84b6-411c-4566-af6e-56a8166a6b7e",
+      "extractorHash": "11dc3e2ef88553ee9e3ed403847d14a83b57de8cbea5751b4aba099693fa46b4",
+      "counts": {
+        "changed": 511,
+        "unchanged": 0,
+        "quarantined": 0,
+        "conflict": 0
+      },
+      "before": {
+        "raw": "ea79e658d2bedd2d98e9e8f27c4efedf",
+        "page_metadata": "9e44a3cb456518d62ca37df7c58f9f4b",
+        "versions": 1413
+      },
+      "after": {
+        "raw": "ea79e658d2bedd2d98e9e8f27c4efedf",
+        "page_metadata": "9e44a3cb456518d62ca37df7c58f9f4b",
+        "versions": 1924
+      }
+    },
+    "repeat": {
+      "mode": "apply",
+      "runId": "236c1a5f-e854-492b-a7fd-1ed605669ced",
+      "extractorHash": "11dc3e2ef88553ee9e3ed403847d14a83b57de8cbea5751b4aba099693fa46b4",
+      "counts": {
+        "changed": 0,
+        "unchanged": 511,
+        "quarantined": 0,
+        "conflict": 0
+      },
+      "before": {
+        "raw": "ea79e658d2bedd2d98e9e8f27c4efedf",
+        "page_metadata": "9e44a3cb456518d62ca37df7c58f9f4b",
+        "versions": 1924
+      },
+      "after": {
+        "raw": "ea79e658d2bedd2d98e9e8f27c4efedf",
+        "page_metadata": "9e44a3cb456518d62ca37df7c58f9f4b",
+        "versions": 1924
+      }
+    },
+    "final_repeat": {
+      "mode": "apply",
+      "runId": "c9f1518d-6c7a-47b8-acbe-5eb7c5ec2d9d",
+      "extractorHash": "11dc3e2ef88553ee9e3ed403847d14a83b57de8cbea5751b4aba099693fa46b4",
+      "counts": {
+        "changed": 0,
+        "unchanged": 511,
+        "quarantined": 0,
+        "conflict": 0
+      },
+      "before": {
+        "raw": "ea79e658d2bedd2d98e9e8f27c4efedf",
+        "page_metadata": "9e44a3cb456518d62ca37df7c58f9f4b",
+        "versions": 1924
+      },
+      "after": {
+        "raw": "ea79e658d2bedd2d98e9e8f27c4efedf",
+        "page_metadata": "9e44a3cb456518d62ca37df7c58f9f4b",
+        "versions": 1924
+      }
+    }
+  },
+  "preservation": {
+    "status": "passed",
+    "historicalVersionsUnchanged": 1413,
+    "rawFetchesUnchanged": 3255,
+    "unchangedPages": 885,
+    "repairedPages": 511,
+    "newVersions": 511,
+    "pageMetadataPreserved": true
+  },
+  "live_index": {
+    "status": "passed",
+    "backend": "real_ollama",
+    "configurations": [
+      {
+        "name": "broad",
+        "hash": "e76f9fc6f5933d3f05e223a970940764f1d5148dd44c8e69eceb2859f93e1128",
+        "eligibleDocuments": 860,
+        "chunks": 5966,
+        "configuration": {
+          "model": {
+            "name": "ollama",
+            "revision": "step3-trial-v1",
+            "embeddingModel": "nomic-embed-text",
+            "generationModel": "qwen2.5:7b"
+          },
+          "chunking": {
+            "version": "blocks-v1",
+            "maxChars": 3200,
+            "overlapChars": 400
+          },
+          "embeddingDigest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f"
+        }
+      },
+      {
+        "name": "compact",
+        "hash": "29048587f3dac80fa43765c9b16e9e2be75e2f6ee112e7bc0038bb683888ac16",
+        "eligibleDocuments": 860,
+        "chunks": 6724,
+        "configuration": {
+          "model": {
+            "name": "ollama",
+            "revision": "step3-trial-v1",
+            "embeddingModel": "nomic-embed-text",
+            "generationModel": "qwen2.5:7b"
+          },
+          "chunking": {
+            "version": "blocks-v1",
+            "maxChars": 1600,
+            "overlapChars": 200
+          },
+          "embeddingDigest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f"
+        }
+      }
+    ],
+    "usage": {
+      "calls": 6713,
+      "input_tokens": "1970231",
+      "api_cost_usd": 0
+    },
+    "fullChunkReproduction": true,
+    "unchangedRerunAdditionalModelCalls": 0,
+    "states": [
+      {
+        "status": "excluded",
+        "count": 1072
+      },
+      {
+        "status": "ready",
+        "count": 1720
+      }
+    ],
+    "embeddings": {
+      "chunk_links": 12690,
+      "unique_embeddings": 6713
+    },
+    "attempts": [
+      {
+        "status": "succeeded",
+        "count": 12690
+      }
+    ]
+  },
+  "lifecycle": {
+    "status": "passed",
+    "backend": "mock",
+    "configurations": 2,
+    "unchangedNoWork": true,
+    "rerunNoModelCalls": true,
+    "changedPageOnly": true,
+    "oldVersionsHidden": true,
+    "removedHidden": true,
+    "restoreUsesCache": true,
+    "failedIndexHidden": true,
+    "failedEmbeddingRecovery": true,
+    "discoveryExcluded": true,
+    "repairConcurrentVersionProtected": true,
+    "repairOutboxAtomic": true,
+    "invalidRepairQuarantined": true,
+    "restoreBeforeEmbedding": true
+  },
+  "api": {
+    "status": "passed",
+    "unauthorized": 401,
+    "viewerRead": 200,
+    "invalidPageId": 400,
+    "configurations": 2
+  },
+  "checks": {
+    "typescript_tests": 21,
+    "python_tests": 13,
+    "typecheck": "passed",
+    "lint": "passed"
+  },
+  "cost_note": "Local Ollama: zero API charges. Hardware/electricity are not measured. No retrieval/answer metrics are claimed.",
+  "queue_regression": {
+    "status": "passed",
+    "concurrentSubmissions": 8,
+    "successAttempts": 2,
+    "failedAttempts": 3,
+    "duplicateDeliveryCalls": 2,
+    "concurrentDeliveryCalls": 1,
+    "sharedCacheCalls": 1
+  },
+  "storage_regression": {
+    "status": "passed",
+    "invalidRowsRejected": 4,
+    "vectorDistance": 0,
+    "staleAndRemovedEvidenceHidden": true,
+    "rolledBack": true
+  },
+  "request_api_regression": {
+    "status": "passed",
+    "unauthorized": 401,
+    "viewerSubmission": 403,
+    "invalidPayload": 400,
+    "submission": 202,
+    "viewerPolling": 200,
+    "duplicateReused": true,
+    "dimensions": 768,
+    "usageRows": 1
+  }
+}

@@ -1,3 +1,4 @@
+import { dispatchIndexOutbox, failIndexRequest } from "./indexing.ts";
 import { hostname } from "node:os";
 import { boss, configure, pool, queue, transaction, settle, type Task } from "./store.ts";
 import { processTask } from "./crawl.ts";
@@ -51,18 +52,37 @@ async function main() {
   });
   await boss.work<{ requestId: string }>("phase2-model", {
     includeMetadata: true,
+    batchSize: 10,
+    pollingIntervalSeconds: 0.5,
     localConcurrency: Number(process.env.MODEL_WORKER_CONCURRENCY || 1)
-  }, async ([job]) => {
-    await runPhase2Job(job.data.requestId, job.retryCount + 1);
+  }, async jobs => {
+    // Finish every claimed job before reporting a batch failure. Successful
+    // siblings are idempotent on redelivery; rejected siblings retain retries/DLQ.
+    const results = await Promise.allSettled(jobs.map(job => runPhase2Job(job.data.requestId, job.retryCount + 1)));
+    const failed = results.find(result => result.status === "rejected");
+    if (failed?.status === "rejected") throw failed.reason;
   });
   await boss.work<{ requestId: string }>("phase2-model-dead", async ([job]) => {
-    await pool.query(`UPDATE phase2_requests SET status='failed',
+    await transaction(async c => {
+    await c.query(`UPDATE phase2_requests SET status='failed',
       error=coalesce(error,'Model worker exceeded its lease'),finished_at=now(),updated_at=now()
       WHERE id=$1 AND status IN ('queued','running')`, [job.data.requestId]);
+    await failIndexRequest(c, job.data.requestId);
+    });
   });
+  let dispatching = false;
+  const dispatch = async () => {
+    if (dispatching) return;
+    dispatching = true;
+    try { await dispatchIndexOutbox(); } catch (error) { console.error("Index outbox", error); }
+    finally { dispatching = false; }
+  };
+  await dispatch();
+  const indexTimer = setInterval(() => void dispatch(), 2000);
   console.log("Worker ready", id);
   process.once("SIGTERM", async () => {
     clearInterval(timer);
+    clearInterval(indexTimer);
     await pool.query("DELETE FROM workers WHERE id=$1", [id]).catch(console.error);
     await boss.stop();
     await pool.end();

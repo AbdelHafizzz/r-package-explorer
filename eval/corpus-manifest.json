@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "corpus_revision": "phase2-2026-12-11-v1",
-  "captured_at": "2026-12-11",
-  "source": "Live PostgreSQL current public versions, read-only snapshot; no recrawl",
+  "corpus_revision": "phase2-2026-12-12-v2",
+  "captured_at": "2026-12-12T11:07:17.725745+00:00",
+  "source": "Current PostgreSQL versions after audited metadata backfill; original raw fetches retained",
   "eligible_documents": 860,
   "site_counts": {
     "cran": 179,
@@ -21,7 +21,7 @@
     "https://rdrr.io/find/?repos=cran&page=2",
     "https://rdrr.io/find/?repos=cran&page=3"
   ],
-  "manifest_sha256": "4bc6ab538ca804a01c22b8fb38ff6a4e2187ce6930996d0297358fac0d1f0745",
+  "manifest_sha256": "3b248d0cae404c39363bf10f2674906e34fb829e7524f17a5e658805b79aad0e",
   "documents": [
     {
       "document_id": "2257",
@@ -1280,3578 +1280,3578 @@
       "document_id": "2614",
       "source_url": "https://r-pkg.org/pkg/AATtools",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "162563f9196494c5e520ab91ab8df5ce09a37e6b00fc7addd9f5df7f097210fc"
+      "document_version": 2,
+      "content_hash": "6f393fed75a445305f8d320a91b70c51d2b740c7fdbc61e57d32006a68488470"
     },
     {
       "document_id": "2625",
       "source_url": "https://r-pkg.org/pkg/ABACUS",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "c5efa3330e31e9e47713ff9feb901dc0f95314f47be1866791f6eadc2942859e"
+      "document_version": 2,
+      "content_hash": "0c60b0bd2b884461b73f19c69fcc0c259817f4e853717f3809b6bd0b20efe1e1"
     },
     {
       "document_id": "2620",
       "source_url": "https://r-pkg.org/pkg/ABC.RAP",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "9f305b969cc40c7f027c58ab723020ae712778140f5d4ceb12a4f6050daf3bd6"
+      "document_version": 2,
+      "content_hash": "3e0b765a69ec916f7d112f57024b625af594ef3b1da5c3f39dc8e308ac60f5b0"
     },
     {
       "document_id": "2622",
       "source_url": "https://r-pkg.org/pkg/ABCDscores",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "13a9618ac9eb8a792a83403594aec1f59352cd91f456e8ebef3bd3b70abe8dd1"
+      "document_version": 2,
+      "content_hash": "4b439223d829210ce52d1340772b1a8ba46d882f84bc1693593a4d0d0ed21552"
     },
     {
       "document_id": "2621",
       "source_url": "https://r-pkg.org/pkg/ABCanalysis",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "b8657e2f0c2f24360dc29abf6c65ed6a4585f6cb88966e4a0b0fd0da1888e919"
+      "document_version": 2,
+      "content_hash": "560c0f6c5f7f2ff3186afdce096877e7a9efea7b674e54665cf11b0157f501dc"
     },
     {
       "document_id": "2631",
       "source_url": "https://r-pkg.org/pkg/ABCoptim",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "fc7a6996842e7243474dc47fb7119cb9816ad18d58052146f675bdafa2f24a5b"
+      "document_version": 2,
+      "content_hash": "7e0e888bc3868106228e9486db9c6eb2f77550516e9dcf21f01fc70d20042777"
     },
     {
       "document_id": "2640",
       "source_url": "https://r-pkg.org/pkg/ABHgenotypeR",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "99f0c44dbbffd221864af55464f63ecb4d74c9b07c8f1b256d014860b6d6ccfd"
+      "document_version": 2,
+      "content_hash": "c3683c70cf89f06c3df586a69362dfb4783ece324b70e13fec34fec892de123a"
     },
     {
       "document_id": "2645",
       "source_url": "https://r-pkg.org/pkg/ABM",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "ece4ea34702f3f7e4e6f5fb8e0d562c186a45cf2c0fc6523589647700754698a"
+      "document_version": 2,
+      "content_hash": "1bc4b71fde62d341f78843b03ac5e0316ccb87a27627f332653d00c8066c006e"
     },
     {
       "document_id": "2646",
       "source_url": "https://r-pkg.org/pkg/ABPS",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "8e83e990877ba1c7471c1c68e788bcefdfa0956ccd6ee2b6ccf1938e989268ec"
+      "document_version": 2,
+      "content_hash": "89e537681411c48104bfe662b14e647057c795d35df281b1edd516a03986b7c2"
     },
     {
       "document_id": "2648",
       "source_url": "https://r-pkg.org/pkg/ABRSQOL",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "42c06256bb9a9afa86f0e04900fd2070e2288cb3100cfb1956691816f95fa348"
+      "document_version": 2,
+      "content_hash": "8d8113c1b952d3adcf3a924f12388b099c4942e76f9114a871e8cfbee1ff7b52"
     },
     {
       "document_id": "2657",
       "source_url": "https://r-pkg.org/pkg/ABSurvTDC",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "a2d420f2f3f70f406ddce7ea7d69517d7cd7d77df7941bd50cf8a94bd5f98113"
+      "document_version": 2,
+      "content_hash": "ddd2cd1e2de80d2b9ee15c52d12326aa2a08a8913af5bb2ea3a546b1c0a4dbf4"
     },
     {
       "document_id": "2684",
       "source_url": "https://r-pkg.org/pkg/ACDm",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "e6df021c834601092aee8fa5cf1ea8a4883e181425592f05088bc59246d4834d"
+      "document_version": 2,
+      "content_hash": "8bc5fc1f71721db49ad705aa1675db23ad25cfa7622fd587caccefd66c3b4cd1"
     },
     {
       "document_id": "2685",
       "source_url": "https://r-pkg.org/pkg/ACE.CoCo",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "0ae7e54d6496cad843abe1858d7e3ffaf79efb658ae485c27a652d7dc05bb8aa"
+      "document_version": 2,
+      "content_hash": "3afa803c99fa01cd2738d95f27fbb266e6053e2f1d4d4591bea2452b952d060a"
     },
     {
       "document_id": "2689",
       "source_url": "https://r-pkg.org/pkg/ACEP",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "19f1dcb4520a6a44970167b1e20e37f4e4f5d715d4a20b3e1dd43094bf5672b9"
+      "document_version": 2,
+      "content_hash": "a8a13c0caf006a90b08d42814789d17b59e5539a221426df975af67cb76350e0"
     },
     {
       "document_id": "2691",
       "source_url": "https://r-pkg.org/pkg/ACEsearch",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "f0bf262e993f177cb4131ccedffa1588d1d52ff1f19b73c3a17b6b74b9a58a2f"
+      "document_version": 2,
+      "content_hash": "4d512b8ae62b5648b1626068252b833feabc31b0b88037d81337fc7bb38bb7f0"
     },
     {
       "document_id": "2696",
       "source_url": "https://r-pkg.org/pkg/ACEsimFit",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "1685fd011da48d06839f82530a08d0ae1b501a832a19d4554e43593814921f53"
+      "document_version": 2,
+      "content_hash": "9941196d9f96fe5c984d950d1e0ac8fd18b7ef4e7fcd5521ec577ea7256d4ee7"
     },
     {
       "document_id": "2693",
       "source_url": "https://r-pkg.org/pkg/ACEt",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "be677014fe64db35ec2044591f921560f3816d6917d9954a2147c0ad02f3e85f"
+      "document_version": 2,
+      "content_hash": "bae1f47a614734543726c26425c6d943e8e7132a35f9ec5c6072fac2dd7f329a"
     },
     {
       "document_id": "2704",
       "source_url": "https://r-pkg.org/pkg/ACNE",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "ad4bcda7f27178c9b06f8c4a3fb278c545035cbf7645f33b612d1a87ef128a26"
+      "document_version": 2,
+      "content_hash": "539f73dc9c9b895681a5ddce68aaea966702b684690d4f4c8d34de5262598b39"
     },
     {
       "document_id": "2824",
       "source_url": "https://r-pkg.org/pkg/ALDEx3",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "f1a11ad96e4943bd882ecbdc05eb7a3f81165b8f04c3bbc11c8893f1d8b97145"
+      "document_version": 2,
+      "content_hash": "c58796b33f34d9083399c92ecae8c998bf0f8d42f353e5c9327c03f65b01078c"
     },
     {
       "document_id": "2825",
       "source_url": "https://r-pkg.org/pkg/APRScenario",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "e802222a9a5a20ea2a8c335420cf3b1760e781f1fe2360f57e931c7cd3077b4b"
+      "document_version": 2,
+      "content_hash": "44a9e6424a0ca021e72cb23b7c4254540aa39e88ed81ee19625251a695b4b81e"
     },
     {
       "document_id": "2610",
       "source_url": "https://r-pkg.org/pkg/AalenJohansen",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "eaf5536af9cd7afdcc39b3d4a6e6e9e1fc9664cc1285636cc8a3e2f1e9cf9781"
+      "document_version": 2,
+      "content_hash": "e0d0547f0e2d69c5d25a14208369235f4d2170bc57364dd959accc55736ceafa"
     },
     {
       "document_id": "2651",
       "source_url": "https://r-pkg.org/pkg/AbSolution",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "06aa703e0727cc6cda2dfbf6034d44e1e33d08d29924b4d3c98db7f8585c473c"
+      "document_version": 2,
+      "content_hash": "2be57bb80e437bd26e17517cb1b3c7d066558b8f5fe6f6e7587f2a966450a8f8"
     },
     {
       "document_id": "2659",
       "source_url": "https://r-pkg.org/pkg/Ac3net",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "528ccbb8cca89181626ff3b2cc1975a494dab31a39018805fa79b51af988bb7d"
+      "document_version": 2,
+      "content_hash": "8c5a2eea29ee7f356ef357da74cbf917f96d5d6e7fba70de9d5ae4d611eaf15c"
     },
     {
       "document_id": "2660",
       "source_url": "https://r-pkg.org/pkg/AcademicThemes",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "ee3db42d5b02365dda2ca53d35e4ad5caef7150ec49861609046d9e59c7bb371"
+      "document_version": 2,
+      "content_hash": "45976c0b1edab6079025d92e55224eca83dcd0fb93bb07d54c005f9639376d39"
     },
     {
       "document_id": "2676",
       "source_url": "https://r-pkg.org/pkg/AccSamplingDesign",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "d382b1a63a541c27788be0339f9937abbbb80a5636fe6d6e0fedf85f206e2f55"
+      "document_version": 2,
+      "content_hash": "debc6592fa0b901461655203c92b85c3c386574187ac3d8ae8dd55f96df9e409"
     },
     {
       "document_id": "2667",
       "source_url": "https://r-pkg.org/pkg/AccelStab",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "ae338910ff28080332aef9eaa0c1740dae61f7080f6aca91aa9320ae719c7e22"
+      "document_version": 2,
+      "content_hash": "3ea3fc3150073589d0457e1d60b8ea90462c559942a1fffea1fc7251b04b0191"
     },
     {
       "document_id": "2669",
       "source_url": "https://r-pkg.org/pkg/AcceptReject",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "3a99e4d86cc1bb88a686274dc889c3ad29d6d0a8b127f916a81389fbb6135866"
+      "document_version": 2,
+      "content_hash": "31ad67a20bca2d5d22cb0a1f21a7def3740a9e4db89c0f390326abca8a33b833"
     },
     {
       "document_id": "2670",
       "source_url": "https://r-pkg.org/pkg/AcceptanceSampling",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "fd8eed160d348007e67864891303f07ba2418ab75ceddec440a62a4a02761328"
+      "document_version": 2,
+      "content_hash": "546be86102f170d96513972029ccc3ec349cb2fab3d4b8333fc7303523063cef"
     },
     {
       "document_id": "2680",
       "source_url": "https://r-pkg.org/pkg/AccumulatR",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "1f870b00fc015607556b884f2cb44f428c9b65ecf0bb4338764cced156b20e69"
+      "document_version": 2,
+      "content_hash": "452792a25f0c4e67ecf0ef6a6dcb5a4ebb144cae51db10bda4b53d6b0c0924fb"
     },
     {
       "document_id": "2697",
       "source_url": "https://r-pkg.org/pkg/Achilles",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "02a7edaf771d51e9e3ff5fe377117cc888e8206ffe16aa9719a7a5c21e91e277"
+      "document_version": 2,
+      "content_hash": "968b066af3f4f39864ab10c66bc059c34869c2ec2244f3e76d0abb3879808dbc"
     },
     {
       "document_id": "2827",
       "source_url": "https://r-pkg.org/pkg/ActiveLearning4SPM",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "d7db4e2b8d773678dcb86143c1508ed828337ef15ffebc4ce5e235e3c6fc1653"
+      "document_version": 2,
+      "content_hash": "3b0a8c11a5b0150130e2804e2bf29dddf81831a8bccb4b07746f47dab454572d"
     },
     {
       "document_id": "2826",
       "source_url": "https://r-pkg.org/pkg/AlignLV",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "acdb8953715c61c0b68e750548182802e63a34bd1067b37608740edf1c9c048d"
+      "document_version": 2,
+      "content_hash": "fb3f5e01261731bffb88f4f57475d7363e745850925ceeb122892d5f6b88fd4d"
     },
     {
       "document_id": "3083",
       "source_url": "https://r-pkg.org/pkg/Anthropometry",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "62180c76a5bcc1c04ce263baf563bbd139dcf88bbc1f522e538c2982fb576c45"
+      "document_version": 2,
+      "content_hash": "bea2b2d2de1d56435b0826009d23c64b0e587f324a049da34f78c325361395fb"
     },
     {
       "document_id": "2828",
       "source_url": "https://r-pkg.org/pkg/Arothron",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "99e805a95069de106f207ac1e5ed5bf21f389b96a59b1b7e9de5f5d204d65bdb"
+      "document_version": 2,
+      "content_hash": "8e1425d75ebb0dd27dec3c96dccdd5d73336326540a250ccdc3b87211b4bb589"
     },
     {
       "document_id": "2829",
       "source_url": "https://r-pkg.org/pkg/BATSS",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "e9f17252a1070b4a69fefec6eb7f2201ff5cd9a3238beee1926b921d516bd92c"
+      "document_version": 2,
+      "content_hash": "3335d8606956333dc7c022f45a9839e0e329fb2b6db58525ad313a18f50132b8"
     },
     {
       "document_id": "3056",
       "source_url": "https://r-pkg.org/pkg/BCBCSF",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "17fb58442b0211ae6ff22af54ffe979fa19221a8dbd06e9fa9a9c01725b55c97"
+      "document_version": 2,
+      "content_hash": "05787447b44f268808a2cd2d22106ce2485146c4e6fd815f9d581bf32d9cde6a"
     },
     {
       "document_id": "2830",
       "source_url": "https://r-pkg.org/pkg/BCClong",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "1687931f1dbbb6fa3b67fa486da3ed5cd1270650c34fa0a421f15fb7b0d8112f"
+      "document_version": 2,
+      "content_hash": "3ede0db62c0affd5c2f5d23725026e64405b9b68e2f3178ad5cf1db48a8a5f21"
     },
     {
       "document_id": "3086",
       "source_url": "https://r-pkg.org/pkg/BGGM",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "b234d3e9d96e90faa6409ad6ff2241edcbaa774094e3bf8282a36964a381132a"
+      "document_version": 2,
+      "content_hash": "f6156817971668eedc92cd793cb61a239d82a2f7e477fcbc8f73d088e76c7b77"
     },
     {
       "document_id": "2832",
       "source_url": "https://r-pkg.org/pkg/BGVAR",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "66a90f9cca8f683def298575e8444c4d769c7be769789f2f333b661a5e52e4f5"
+      "document_version": 2,
+      "content_hash": "a6c465c4f382f851567611e493c76750d8091635654ecde1544e4a9bcfe9ca60"
     },
     {
       "document_id": "2831",
       "source_url": "https://r-pkg.org/pkg/BMIselect",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "c0ced4a3bca1ba3800ab56d40e5b6e8ad61540e8cff73926ee78b121ffa6e60c"
+      "document_version": 2,
+      "content_hash": "2d4c32f62d615e07b867a247bd039722d552c73c9e7ce9bcf43145144851e733"
     },
     {
       "document_id": "2834",
       "source_url": "https://r-pkg.org/pkg/BayesBrainMap",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "acffe61ad8cfb3d6960739abe89d1ddca784496cd5b5c2ce2d3a953545c6bcdc"
+      "document_version": 2,
+      "content_hash": "caf13fa289510d32319b3d2519f615f0aff9fa9338152034dec1716da4abddae"
     },
     {
       "document_id": "2833",
       "source_url": "https://r-pkg.org/pkg/BayesForge",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "fbc6ec429e6d35a4cf3142e6d93c406751fbf287bd477bb560dce3da2a0411cc"
+      "document_version": 2,
+      "content_hash": "40a0e32184244924757ebb6fc4c2c04e03992cb16b388ec863445e89d230dd0d"
     },
     {
       "document_id": "2835",
       "source_url": "https://r-pkg.org/pkg/BayesS5",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "c64b7ec47488d4b9a7792d03442296bca6da1d5d013cee6cd1ccf864e1a53959"
+      "document_version": 2,
+      "content_hash": "8847e229ab646ea16941648a177fb5db2fcc4be4f4cdfaf960e05f4335aacee5"
     },
     {
       "document_id": "3084",
       "source_url": "https://r-pkg.org/pkg/BayesfMRI",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "885203d9e1f99c7891b167536547659395c652e31f7ba576b5fb78ab28f0839d"
+      "document_version": 2,
+      "content_hash": "a98b88b91f7f640260321c287089eefb943ce7e6a743f125c9479d6face49917"
     },
     {
       "document_id": "2836",
       "source_url": "https://r-pkg.org/pkg/BigVAR",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "71931a36297e917956be722121373b3ee22def974d47e2a0d17ce9a77cfa6c95"
+      "document_version": 2,
+      "content_hash": "329ace4fcdad70974544e6673579cbbcbd54f4263618b6f23d16dda0b4fce711"
     },
     {
       "document_id": "2838",
       "source_url": "https://r-pkg.org/pkg/CFC",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "cb8ac71504e458b51adf42df52eaed6c1d52093cf8cb17085614ae334ee84755"
+      "document_version": 2,
+      "content_hash": "f999c76ab21a3f9851b685cef686936bada8d14085947f0f69b9fcf8048ffd66"
     },
     {
       "document_id": "3060",
       "source_url": "https://r-pkg.org/pkg/CPMCGLM",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "ed1aa774699cae34f43774cec5a8f7c0859cd0ccdb49be445804b08444cbb404"
+      "document_version": 2,
+      "content_hash": "934f9e91002c34b3ddf15f84becd11dc490ccdc9160c3dbf178af19a28700c35"
     },
     {
       "document_id": "2837",
       "source_url": "https://r-pkg.org/pkg/CSDownscale",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "1ce2cb7bdcac2d1bc965b27360c4c0352e11fa5897dc2bbf1e6415590ce0e290"
+      "document_version": 2,
+      "content_hash": "2b26fc9c73f1fd67e6f9bdebb217056983c64d84df4bcb14677b7740b7e57596"
     },
     {
       "document_id": "2839",
       "source_url": "https://r-pkg.org/pkg/CSTools",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "d9904ea8ed979942f8020f8e6678ebc9b29b42b0a0a88e10b7e78b9c288dba6b"
+      "document_version": 2,
+      "content_hash": "cc4fc9b23124a8a6111b7cccbc00036a124476d8a32a988b7f88fd98ed52a260"
     },
     {
       "document_id": "2841",
       "source_url": "https://r-pkg.org/pkg/Cascade",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "49de797cc50f36ae0f3d46fb9393ff8ff0200f8d1f8519eb2b91180945c6244f"
+      "document_version": 2,
+      "content_hash": "e4562ec25ffc8e6b1d1d8d21a02b704c5213114850f964290958aa31c5591250"
     },
     {
       "document_id": "2840",
       "source_url": "https://r-pkg.org/pkg/CoTiMA",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "0e080460110cefab30f21fba8e2f21c1b26690151dfe8a32f7723afa29f79b82"
+      "document_version": 2,
+      "content_hash": "f807ac2cb56d7a58ab061584b4f54748f0f17c59fce8d61e7b1257f1484de127"
     },
     {
       "document_id": "2734",
       "source_url": "https://r-pkg.org/pkg/DOS2",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "695e628bf723ad8f426ecefd98ebb228a35aec6c95ab8e94f2f806a308c9eb12"
+      "document_version": 2,
+      "content_hash": "77ea24987a6d04f18c251251a4e9261354664aa66f393181bed3a7839c6d6ab5"
     },
     {
       "document_id": "2842",
       "source_url": "https://r-pkg.org/pkg/DRsurvCRT",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "689a272fc2419477cf84cf2b6618caaa0f547a47118e5a8496c513d5c1e6a2db"
+      "document_version": 2,
+      "content_hash": "98cfb2e3d166d6eab11df0bdfe527dfb41e2264ab7b21901461b35aa697c6fca"
     },
     {
       "document_id": "2742",
       "source_url": "https://r-pkg.org/pkg/DT",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "2d46b8f03343dbacecaef0080f0f69bd7e75595fe7657f8e5e9c977a9d4754c7"
+      "document_version": 2,
+      "content_hash": "88dd6521cf4caaa06d42bb238153eee1ba5aeafb35c9b3b454a8b24022d5d1af"
     },
     {
       "document_id": "2776",
       "source_url": "https://r-pkg.org/pkg/DataVisualizations",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "3075f9934df8783c85f502e7c4d70ee5bec6bf857b9ef1547831ad642a7f6ccc"
+      "document_version": 2,
+      "content_hash": "4bd79d848e52e35bd3f7ecd9969331c5bd0d8c2e314b6b218521cf1c407d0aa8"
     },
     {
       "document_id": "2775",
       "source_url": "https://r-pkg.org/pkg/DatabionicSwarm",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "c684fa769691773598bf6c370bee2631d5bbd384bdea697ae678c5b8ac362c12"
+      "document_version": 2,
+      "content_hash": "937830a0fb7de703f111944a8bd69a0612520c0f430989d5422f34479d644912"
     },
     {
       "document_id": "2728",
       "source_url": "https://r-pkg.org/pkg/DiagrammeR",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "e3c74c297f0b504caefb9334ebb55984ce937edad95911c6d4bf938e8d4719e6"
+      "document_version": 2,
+      "content_hash": "0b9654c5b5d1562e5f0fe2cda60b8283359e88f53ce6022eb2f231fb532a4c8f"
     },
     {
       "document_id": "2850",
       "source_url": "https://r-pkg.org/pkg/EBMAforecast",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "b0dc6f55572610c149de1b48a101e9ed534531c251a42b90aa4151eb9eaf66c6"
+      "document_version": 2,
+      "content_hash": "62a950a69cfcede777570c13133fdd02568235f62a834d5a265662bf26d15963"
     },
     {
       "document_id": "2843",
       "source_url": "https://r-pkg.org/pkg/EMC2",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "824f07e1c184bdc665b6315734d94484585121e7fd84d047abc59fdef0c8c073"
+      "document_version": 2,
+      "content_hash": "e8919163fefda882c5e8fae99be00ff63f516fff23539db2568d6a736f7f0a9d"
     },
     {
       "document_id": "2774",
       "source_url": "https://r-pkg.org/pkg/EasyABC",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "5fb1e9cf93703a265f076bad934a305efbad523f1a98151b5e0d1c33f2929fb1"
+      "document_version": 2,
+      "content_hash": "13164e763f7fe9ffbd1f52c677a35bb0c8c62f09944b019630cded6177e7f554"
     },
     {
       "document_id": "2777",
       "source_url": "https://r-pkg.org/pkg/FCPS",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "f4b8ce54b0255d9d4132c90e1820d5f462b192214dbfcfc6668d2a3362345444"
+      "document_version": 2,
+      "content_hash": "94df50d7ced2834d542dc4750316f1626bf59f5526bfcc07794e471ac0b65336"
     },
     {
       "document_id": "2844",
       "source_url": "https://r-pkg.org/pkg/FINN",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "c1be2a220e7436fe072ae4ac2d83f23e856826db5c1b12f0d4295f01a41533bb"
+      "document_version": 2,
+      "content_hash": "c3f54dd0d09b4f036e7969e3a7cfebff29a75b0efb6f110c5e95e864a584973d"
     },
     {
       "document_id": "2845",
       "source_url": "https://r-pkg.org/pkg/FKmL",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "82bf4275b0bacc9d9a5fab1a9b32135482aa7973b3542accb9b89f7d3ebd5cc4"
+      "document_version": 2,
+      "content_hash": "3780bd2f9c581e21a2d7ef0d2ab261dde4e2ddb6098e6c98565012422a814917"
     },
     {
       "document_id": "2795",
       "source_url": "https://r-pkg.org/pkg/FNN",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "eadd6c7eca998ee8e972fceeb0e6ee86619477cf56e0f5ddd5c90976d8bed5af"
+      "document_version": 2,
+      "content_hash": "7941a2a03216b6252e9c03e3c7f913d338952050e4430b74cd1a9658dde257eb"
     },
     {
       "document_id": "3058",
       "source_url": "https://r-pkg.org/pkg/FactorCopula",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "ec63f718428028c5428f16a1dbd7357603e35fdd60f054a7450ea6759eb95a4d"
+      "document_version": 2,
+      "content_hash": "375cfd80d031b334db64bbcdcec4cdda9f18cfe05268461ea5d5f975a6574abd"
     },
     {
       "document_id": "2846",
       "source_url": "https://r-pkg.org/pkg/GCPBayes",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "b9c0244a86b55d9053e0d2d54c502c589efee90b586c7ddea07974ccb850ebd0"
+      "document_version": 2,
+      "content_hash": "96412b857b88ac773673389fba972b27c6ec7c6248e307d6329f6772efb4ff1b"
     },
     {
       "document_id": "2847",
       "source_url": "https://r-pkg.org/pkg/GGUM",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "457faa34dd3ae2316dbe3efa58baeec7479d2d8ee12721c4f78f135cd8a6b9b4"
+      "document_version": 2,
+      "content_hash": "998d7fde052e0c9ae8babc32ee36e1df24b47ebeb241d363ae9840523fd9a15a"
     },
     {
       "document_id": "2848",
       "source_url": "https://r-pkg.org/pkg/GWEX",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "a2cbae6591cbc0a19bb45d9d9aa35d9eec560dc444516574ad54caf2217cf83f"
+      "document_version": 2,
+      "content_hash": "462c426763483771a8b68aab15f027e7f23b16504d5c87ae134a12cb186ab953"
     },
     {
       "document_id": "2779",
       "source_url": "https://r-pkg.org/pkg/GeneralizedUmatrix",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "4bcb4631742f539004a55a12bab3405872aad5569ec9c92caddaf7331e35ca74"
+      "document_version": 2,
+      "content_hash": "4eb45e8ede1f6c6880a670eefb73b513a7cde5b2c1902faeac832519602885a6"
     },
     {
       "document_id": "2780",
       "source_url": "https://r-pkg.org/pkg/GeneralizedUmatrixGPU",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "de09078343a2f8fe8ec4d396da8fe75b89e6dd842da1b39d831cef3cbbc5422e"
+      "document_version": 2,
+      "content_hash": "f222100f7c1a7e986708003d1669a49b93728dc168b9baad1f91ea8d5b1a935a"
     },
     {
       "document_id": "2849",
       "source_url": "https://r-pkg.org/pkg/GenericML",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "578eb3500a15351c3e08e06dfb78abaed7197ff597651c331435d60f26df5c1f"
+      "document_version": 2,
+      "content_hash": "8141debc319b1f4ed2297b2a311041126424a9a646af3c290b334354993e0e88"
     },
     {
       "document_id": "2851",
       "source_url": "https://r-pkg.org/pkg/GeomArchetypal",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "4faa9570fbb94cdb64521aee1a7ddd97634927ef74536077409ad4bc64d45588"
+      "document_version": 2,
+      "content_hash": "130390f729d728787acb7218e38c205aeb65b510326209bcc09ecec38e2768d9"
     },
     {
       "document_id": "2852",
       "source_url": "https://r-pkg.org/pkg/Gmisc",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "f56dcb77479a1d29164a5a86d431498dfb6d937db3267a39a4d735f6a475ae7d"
+      "document_version": 2,
+      "content_hash": "1b697351043078e9fd07324c8e9e75ca9fe058c2f0c1fba86f1ba0263f89150d"
     },
     {
       "document_id": "2811",
       "source_url": "https://r-pkg.org/pkg/HH",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "0f5262803cd3d96c6f84cb0efa3550df3b9c630a331b5eedf4e62f19d982cf4a"
+      "document_version": 2,
+      "content_hash": "6817eef0ae3af0533897ad6d6db191257c5d69f4b1d30c803b018520b0f06d59"
     },
     {
       "document_id": "2853",
       "source_url": "https://r-pkg.org/pkg/HLSM",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "3914ea19767fc588714ac56fac2ba7e982112fb145cbd450a7771990a600f1dd"
+      "document_version": 2,
+      "content_hash": "aaaac1575cc0efa713f016787dc81eed07a58cec22cd186160beff964eacb817"
     },
     {
       "document_id": "2803",
       "source_url": "https://r-pkg.org/pkg/Hmisc",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "1cc8578d13ed53aead393b1ed515fff217e9e998e94e56fcb511253becc7e84f"
+      "document_version": 2,
+      "content_hash": "7f13e0f7ec1845ad9de7ac447d102bf5e2cff488570a02a6674d18c8bdc2d42d"
     },
     {
       "document_id": "2854",
       "source_url": "https://r-pkg.org/pkg/Hmsc",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "6d436a7e60a6a2112402b9c54200c1c5d5ffc727e5b9c0565b05db878885c8fd"
+      "document_version": 2,
+      "content_hash": "cb4085214ab53cac6f9bd170998ac0414a6c3dd10e4c73f7a5a6a841d314ded3"
     },
     {
       "document_id": "2855",
       "source_url": "https://r-pkg.org/pkg/IAcsSPCR",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "651c914642c1c8e945c6749b206cf58a9c9ec0215538cd1da7f2d7878634e647"
+      "document_version": 2,
+      "content_hash": "fcb1016368309ee1dbfcc44871bc9b456f11a00fb1480b1e900dc6d89da2ed65"
     },
     {
       "document_id": "2810",
       "source_url": "https://r-pkg.org/pkg/ICC",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "ae4bab454f909fbac2f4d7d730878cf0ed9cbe0fd8679007d89af3d00f4a2e9b"
+      "document_version": 2,
+      "content_hash": "2ff707082695f85fe3968c80344ba8678268688f677cf22caaf9a35833a0cec1"
     },
     {
       "document_id": "2856",
       "source_url": "https://r-pkg.org/pkg/IPMbook",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "c904a81261cdf32bbfc5909e266d458e9b2bffeb6fc3bee553ebd6de919e7c96"
+      "document_version": 2,
+      "content_hash": "b76923225c87db9492543db29d37ebc6be5c1d1cdae8357fd0f282906035fa8e"
     },
     {
       "document_id": "2857",
       "source_url": "https://r-pkg.org/pkg/JMbayes2",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "7fc3b15699019220dea9cff3a0b2ae4056fff3741455e333d4d6a83cd70ac54a"
+      "document_version": 2,
+      "content_hash": "220d9163b18bc9259308183e38ee2fe0bffe95a32188560d7f3073702a1376d7"
     },
     {
       "document_id": "2860",
       "source_url": "https://r-pkg.org/pkg/Karen",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "9886a4127a63bbc619ae2b233d8df3e3409ab0e9354aa1fba21a52882772c05d"
+      "document_version": 2,
+      "content_hash": "db47394c12086a7f35e9c029f27c198b554f4305b6da458918f00f474b1d2b9f"
     },
     {
       "document_id": "2858",
       "source_url": "https://r-pkg.org/pkg/LOCOM2",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "965af43a10f22b0d18519fe2990609b5ca3b98632e4aa020d3483b6c722977be"
+      "document_version": 2,
+      "content_hash": "f4a2c9d377969ca99da2f0febe58ec1dcea9b06bba96a84ed0c2f02bea5f77bc"
     },
     {
       "document_id": "2859",
       "source_url": "https://r-pkg.org/pkg/LOMAR",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "b5544eab845b8764d6800f2d26696d52f97ba0b00505dabfdc016bcea44add62"
+      "document_version": 2,
+      "content_hash": "297064054704157315ae8d7d47317e1a85352e23431a10652ac1b1b85ec46fce"
     },
     {
       "document_id": "2862",
       "source_url": "https://r-pkg.org/pkg/LSDinterface",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "077a053dc10f933b2d0c1e6eeb5a93ce67df7901c00312624afe53682d30b7ad"
+      "document_version": 2,
+      "content_hash": "6070f600ce7b896795f0967f59758460c993cc6d9e8143be40d1279bced598e9"
     },
     {
       "document_id": "2861",
       "source_url": "https://r-pkg.org/pkg/LSDirf",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "138caf1604b3912c7a50a3d5bacb8551967482a5ff22db855550d83e6890c584"
+      "document_version": 2,
+      "content_hash": "8a2bbf7ed85a806a17b03ede8146332b6076dec4ded7009375cbe2578dc63535"
     },
     {
       "document_id": "2864",
       "source_url": "https://r-pkg.org/pkg/LSDsensitivity",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "edd6a5a806a3f8cb26d491665269195ff757dbdc0f93c9dd0f48c4a9c573e713"
+      "document_version": 2,
+      "content_hash": "a401e1c76714d88eddc5b9943bc172f8e7089aa2ebe282c2ab8da74d6a9bcb6a"
     },
     {
       "document_id": "2863",
       "source_url": "https://r-pkg.org/pkg/LeMaRns",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "ea7dec22060d9cb51562daa16d20de4dd77a7d4af6dcb8628cb5aaf4868a76f7"
+      "document_version": 2,
+      "content_hash": "1bebf23f55fa6c3ef859fb0d683309c98444082f3f715279c649ab62473ea893"
     },
     {
       "document_id": "2865",
       "source_url": "https://r-pkg.org/pkg/LifeInsureR",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "ce86c74d8f1044d72e28faf20be3c2236839b755b32be09707b7feca35773924"
+      "document_version": 2,
+      "content_hash": "a3bb3ccd69245ef514fae4e009eec6ef573fef8c15de30553d75a9eb68e3c307"
     },
     {
       "document_id": "2751",
       "source_url": "https://r-pkg.org/pkg/MASS",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "dd24c43823ae9bc8e53c6c028bda2b4ad457a235088bba140071cabbac56afe7"
+      "document_version": 2,
+      "content_hash": "23626b60e7fde665984039705233ec36860a809b419f519c8f122dbdc363303f"
     },
     {
       "document_id": "2866",
       "source_url": "https://r-pkg.org/pkg/MFPCA",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "42f09839a39cfa9289dc56f69921034e09332d6241f54eb3b0592ef67cefce66"
+      "document_version": 2,
+      "content_hash": "4d532e7786de04390e4b4766240bbecbf3d9b926848f932e51405107620fe3ff"
     },
     {
       "document_id": "2868",
       "source_url": "https://r-pkg.org/pkg/MM",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "ed8b108a3b0b4f3e96a1a5b3f160a8f764059bea47aff8e8e2bf864a035fc6e6"
+      "document_version": 2,
+      "content_hash": "f1aef489caf6bb44e32e7235726f284ecba9844e2a9de94f73734e21a3029022"
     },
     {
       "document_id": "2867",
       "source_url": "https://r-pkg.org/pkg/MSEtool",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "84b4b9e3ef349cabf776c6b2eecd0ecaded73db3a554f2f8430caddce24dfe33"
+      "document_version": 2,
+      "content_hash": "b5d098aebeab46c1b0c03eb7a4e3a672c4992885b783185f472926512951b1cf"
     },
     {
       "document_id": "2869",
       "source_url": "https://r-pkg.org/pkg/MachineShop",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "6933a91db4fe1c40f389d05017144c0109fd127a5fc9b27e2838995f2a6a2410"
+      "document_version": 2,
+      "content_hash": "b0c95b6c9a21d577fd36ce99dd741b6a9cf86e9c41f09f60e448c8e0e47f8abf"
     },
     {
       "document_id": "2796",
       "source_url": "https://r-pkg.org/pkg/Matrix",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "dc8d9672b763930de4870980f6d4b0354e42fc5e9582876efe3ba7f18a9d79ea"
+      "document_version": 2,
+      "content_hash": "e9218afa62c26c0393a5720ab726f38220645982ef5e7c49188e86a1748aa11a"
     },
     {
       "document_id": "2766",
       "source_url": "https://r-pkg.org/pkg/MaxWiK",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "e1fcc939cecc90564ba51207d9467a894fa96588a91881032fb1ea2367e997b0"
+      "document_version": 2,
+      "content_hash": "fdf458dd96e56735baf91b87cbe2151aa0f4421361a3fc85341fba3b3a8475bf"
     },
     {
       "document_id": "2871",
       "source_url": "https://r-pkg.org/pkg/MicroMoB",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "5ed37542a5e500fea23c70eb7e96e4668a870781f32c9f1662a03df35d4131e3"
+      "document_version": 2,
+      "content_hash": "f3b15e1c07a91daefdba5138fba79cfa9ec43781b08a9e9670f1bd7b1c70c9cf"
     },
     {
       "document_id": "2870",
       "source_url": "https://r-pkg.org/pkg/MultiNMix",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "c630386a808c57b5766551992a48210fc24eb5c9456367d1efc01a52a3bf7313"
+      "document_version": 2,
+      "content_hash": "d74b7581546605805524264143c7c88b6a55472b5cda0d4f1c57d8d7848e24ba"
     },
     {
       "document_id": "2873",
       "source_url": "https://r-pkg.org/pkg/NetRep",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "eebdf4b65164614e8f2f1feab03b83f12bcc3be00f447adf56aca0f9c03769e0"
+      "document_version": 2,
+      "content_hash": "40cfc86f155eae9638cb8693df71ed14d8d41557bd4a1d32bdda362a229e5610"
     },
     {
       "document_id": "2872",
       "source_url": "https://r-pkg.org/pkg/NetworkChange",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "a973aa9f692a3f88883feeb8589d151c95a2debf224aeba63349ac834eb1b589"
+      "document_version": 2,
+      "content_hash": "75eda93a5d2cbbc3b29457b789074562a3e9dacecbbf13464d5482f339e580f9"
     },
     {
       "document_id": "2874",
       "source_url": "https://r-pkg.org/pkg/OPI",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "0f2ed1c50a6a74f116ccb5649d26e91f45d2b82b472644e4219a95b2160c237e"
+      "document_version": 2,
+      "content_hash": "3be32e8c6b1d0af09002e8ee0ce3ea8c8cab007b681398ad36f1ddd029f4b097"
     },
     {
       "document_id": "2875",
       "source_url": "https://r-pkg.org/pkg/OncoBayes2",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "a03946fe5404cd35827853af489ea4a16f2c1a437001d706e4f1e3f01611864a"
+      "document_version": 2,
+      "content_hash": "753e17d1b5e339ca18326b80af87a642370bbc79d662ca34ae2d6c408da9fad8"
     },
     {
       "document_id": "2877",
       "source_url": "https://r-pkg.org/pkg/OpenRepGrid",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "1d28016b0bdde4f44061c965bb1a322e3dcacbf70a883179823ba2df2ea87ad0"
+      "document_version": 2,
+      "content_hash": "2be5012f353a3e44fb3d8b88db9db550c5103cadd355829444f86ecea6ad75a8"
     },
     {
       "document_id": "2876",
       "source_url": "https://r-pkg.org/pkg/PCMBase",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "3f361d7236a9e57d24bcc8c51cc79d0b2300d1615a33ec6c86983dabcf12fb13"
+      "document_version": 2,
+      "content_hash": "508391d7ae6f9f895258873657b233a443bd6dc02ae8c49ca768731e16def841"
     },
     {
       "document_id": "2878",
       "source_url": "https://r-pkg.org/pkg/PCMBaseCpp",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "402988d848ad4e671827c94bb27a28e5e02e62408d1c5e82bc9e417fa136abf0"
+      "document_version": 2,
+      "content_hash": "9871e2794714db75ed5a10680cd358b9445154ad6c83350fc981cd8c25533cd4"
     },
     {
       "document_id": "2782",
       "source_url": "https://r-pkg.org/pkg/PDEnaiveBayes",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "6f8385c3254c96a77825f5302f54f0f02807077e93344f0ec90e606312b186fb"
+      "document_version": 2,
+      "content_hash": "5e03bf1708ed6ef3dfc918d9ce21b2d552392c5d25263a9a7c62a1a5c1126859"
     },
     {
       "document_id": "2880",
       "source_url": "https://r-pkg.org/pkg/PLMIX",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "fce9da8a10aa50b9979ee52e26eb7c1de427f109da67f7c0901b72d61f119558"
+      "document_version": 2,
+      "content_hash": "e4ffbf5595921df51580579a72d724b5d7b9d9fda77791fbaf394311b8a79da6"
     },
     {
       "document_id": "2879",
       "source_url": "https://r-pkg.org/pkg/PartialNetwork",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "37e52beedcc6ed7d08f7027cbc6bf89f7888941d0f16479f8b53e0ef2d8fb611"
+      "document_version": 2,
+      "content_hash": "a4232866c84b25161df3818070d75fcb880a0f95651a70d46194e58bbd2917d3"
     },
     {
       "document_id": "2882",
       "source_url": "https://r-pkg.org/pkg/Patterns",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "9f9140f9b702d6d9272e339274dfcc39a8d8075557523c3225d6efa4ba529f0b"
+      "document_version": 2,
+      "content_hash": "bd347ec611fcc8defd6a86a914af9cb71fa08c983078bae87ae819daecacd02f"
     },
     {
       "document_id": "2881",
       "source_url": "https://r-pkg.org/pkg/ProfileGLMM",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "b56dd452c6fa96e1fef7a51dc816a7cc5b933323f51e024c04509ebe30874a1e"
+      "document_version": 2,
+      "content_hash": "a0548cd6edc244f2ec4b7a847e4d92f5159caabec6637b0319c4a3c1eaa5bdcd"
     },
     {
       "document_id": "2883",
       "source_url": "https://r-pkg.org/pkg/R2jags",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "6dc7c2efc900f03735144cf6f8f4bcaa3b13e1e2c2816e6f658a88c015516824"
+      "document_version": 2,
+      "content_hash": "1d5ac53631a3090311cfe611a41365ef49785cae5651aa69fe30cdb8279ea010"
     },
     {
       "document_id": "2885",
       "source_url": "https://r-pkg.org/pkg/RBesT",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "c19506662903d0ed85f767b755e94562b6f7b906a86a3ed02d3501024468d9e7"
+      "document_version": 2,
+      "content_hash": "db7a463c44ebd04b553c9ec287cebb91353c4914aa0655d5f13cc5ceefde6456"
     },
     {
       "document_id": "2745",
       "source_url": "https://r-pkg.org/pkg/RColorBrewer",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "d0032c4f1edc87b4cc68b9b70f24102bc877fbb53008fed2537f30dbef6f388c"
+      "document_version": 2,
+      "content_hash": "b6716e502ad638b17738dbb19c33b8c5054625147bb6360943bff577219f5877"
     },
     {
       "document_id": "2884",
       "source_url": "https://r-pkg.org/pkg/RItools",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "fe09eec6ed374c96bc8e3b3de36cde242d3b771831f644dadcec4d011340e06d"
+      "document_version": 2,
+      "content_hash": "cb488532d8e2f888ea3b01f7e66d0733c15951a72155284db04e5e2e31177e6b"
     },
     {
       "document_id": "2888",
       "source_url": "https://r-pkg.org/pkg/RLumCarlo",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "896f70286cbd2177d498616f2ef1342d39b5b46f8e25371d40433c9bee740382"
+      "document_version": 2,
+      "content_hash": "906b4f93cbf29d491f9d1b3664f3451c92a6db28a0f2a0ef277a74f9f6d18ea8"
     },
     {
       "document_id": "2886",
       "source_url": "https://r-pkg.org/pkg/RNCEP",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "f1ba3879915d9c09ec89356c4192ad1c7f7d852fe7f35ae411a0ae41785c8e87"
+      "document_version": 2,
+      "content_hash": "ad072ff18de60f532ea427030741ddc6ea92601fc31261eec4ab3ab8d067a4a4"
     },
     {
       "document_id": "2887",
       "source_url": "https://r-pkg.org/pkg/RSTr",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "b3dc3b9cad9eccaa2cbd1215d233ad0ea8d069fb7e0d4ae5c6e2927b59873987"
+      "document_version": 2,
+      "content_hash": "8df21699899826e5b934e24a7d7b4d5bd3406167127c52fa3166a955128be030"
     },
     {
       "document_id": "2890",
       "source_url": "https://r-pkg.org/pkg/Rcmdr",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "eed53a041266b4e73032e7386720a8edee40c32480740f9515188dcaf2fbc2aa"
+      "document_version": 2,
+      "content_hash": "abffb44f3e88b4baa63cd5e916c8d86bf5e08b89f26af40100764b503ef467ff"
     },
     {
       "document_id": "2889",
       "source_url": "https://r-pkg.org/pkg/RcmdrMisc",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "5082194603c5e9970f85bd8e41076fea0b6cdb2322c4aa6f0e02ee44af0e6f10"
+      "document_version": 2,
+      "content_hash": "bf112e5f2cbc0e5401980ca2bc61e64762c51fae845061df1ed262c5987cda3c"
     },
     {
       "document_id": "3059",
       "source_url": "https://r-pkg.org/pkg/RcmdrPlugin.EBM",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "7038bc3e8ce3a10d8d04d88dc0eafe4ad8a86e44ff92bb3cd75cecb7eb529991"
+      "document_version": 2,
+      "content_hash": "6b39be95c8344de9d678126a8d85c90d0e89a1221268e4386d8597ea3ffa1d16"
     },
     {
       "document_id": "3085",
       "source_url": "https://r-pkg.org/pkg/RcmdrPlugin.EZR",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "839b3156925fa780645f7c5e1f145213d3c353b291e3f3606d6dda828b8d2463"
+      "document_version": 2,
+      "content_hash": "faeec754fa25b2cb78cf1e1c887452484af3409ffcfb53ba22f4ce2e1100f6d3"
     },
     {
       "document_id": "3087",
       "source_url": "https://r-pkg.org/pkg/RcmdrPlugin.NMBU",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "0657254901d0d81abf87c83fc71cfe72e53932678276851c589302cac3015864"
+      "document_version": 2,
+      "content_hash": "0aa0ae75acefdc7ee9ff82a40e9355518709d4f60b12669bec023b535197fd30"
     },
     {
       "document_id": "2794",
       "source_url": "https://r-pkg.org/pkg/Rcpp",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "a3e39598b0f34201f67b4b4483c71143c537e5de10cf7c4bfa657870b805aa3d"
+      "document_version": 2,
+      "content_hash": "89ec025720fa03fabce06e4cf472659089e1f3fd1541abd2562fbed3c03b8923"
     },
     {
       "document_id": "2800",
       "source_url": "https://r-pkg.org/pkg/RcppArmadillo",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "156212aef0b0e781d16c8ad738f4c254c9ed1d3af8426697472f7434e85a65ba"
+      "document_version": 2,
+      "content_hash": "8d67bdbe53480ca333a970ed5e5e664808bc88f3febb3312e14c7f14043dad17"
     },
     {
       "document_id": "2821",
       "source_url": "https://r-pkg.org/pkg/RcppEigen",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "9408df1d51acb34dd46b42411f2a71f3034f321a3e8f2d97bcfa2e4b53b1b544"
+      "document_version": 2,
+      "content_hash": "65f83fd58c54e3d63a4530957623f62e6dd9224690ad21eabf6509ed76af7c08"
     },
     {
       "document_id": "2797",
       "source_url": "https://r-pkg.org/pkg/Rglpk",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "c987598f969156ed1cf93a3e137d95e77fb9da0e61dd4c170f097dd0138c0de5"
+      "document_version": 2,
+      "content_hash": "9ab0cf6344a6f55dd942473a4b27b833a047c877171536a334c55febe0009ed3"
     },
     {
       "document_id": "2894",
       "source_url": "https://r-pkg.org/pkg/RootscanR",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "c72707e05c4c230ced93d6ab676272c99afcafb66979b1d828f6dd9bca4ab399"
+      "document_version": 2,
+      "content_hash": "9cafaf509195c12c4932093519b1c91229999e00f4686a3aa33dccd0480d0b80"
     },
     {
       "document_id": "2891",
       "source_url": "https://r-pkg.org/pkg/SAMGEP",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "ad408aabf04a2cdcd64f01714e0cb9162fce90b04c589d9ed4981aaf390c463b"
+      "document_version": 2,
+      "content_hash": "70e2a88b2fa57457504b3a886f9c4594b4e2b6c24f85e1c99db88411d38da87a"
     },
     {
       "document_id": "2892",
       "source_url": "https://r-pkg.org/pkg/SAMtool",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "fa23faf6d2e1f25c0b142ddf00057374b86adbcb43cc648fb0716e566289ce96"
+      "document_version": 2,
+      "content_hash": "b5566780ae1aedfe09ba58756f0b5b77dc6bd299deaa40f929f0efab4087e376"
     },
     {
       "document_id": "2893",
       "source_url": "https://r-pkg.org/pkg/SOMMD",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "fe32fe84457f78ff3e4910159777143a165d7bd489dc285481856d0e9341fb25"
+      "document_version": 2,
+      "content_hash": "1599a6675519be1fb26599c62fd0bc93de2ee78b1193c4a6b3b03f199e2a8ff8"
     },
     {
       "document_id": "2896",
       "source_url": "https://r-pkg.org/pkg/SelectBoost",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "113a5c11e65184d3c799e27cfe86456ce4a55571edd4af7f67d45f7c27f916be"
+      "document_version": 2,
+      "content_hash": "1cb12238319fbcd253fb3afa2072bd9625181c4e420caf71e8264fae64f0d5c6"
     },
     {
       "document_id": "2895",
       "source_url": "https://r-pkg.org/pkg/SoundShape",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "1b54c3b0ec361a5f60bfab70403274cd389c107d3d890d11c27662bc79ea4d82"
+      "document_version": 2,
+      "content_hash": "be7f789ab7c0d2adb063d47febcc7f34d6c10ec0ecd18ca57edaa6d93ff89940"
     },
     {
       "document_id": "2897",
       "source_url": "https://r-pkg.org/pkg/SparseTSCGM",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "6973d3f1f572ff0bcaca08273c6028a220a7922e9e0afcef344a75419beaab5f"
+      "document_version": 2,
+      "content_hash": "7e184fccbb90eb9d9d75f8489b548d51b991d4109f22ff8b8dbf14631b610768"
     },
     {
       "document_id": "2898",
       "source_url": "https://r-pkg.org/pkg/SpatialDownscaling",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "24b57bd54f9630819893d5cd301dcb42301239f1b1f4959c9bc46a33d2993097"
+      "document_version": 2,
+      "content_hash": "4add2117942cec0265849fdc3376852efed1c11a733bbd3d43fc561305cff48e"
     },
     {
       "document_id": "2904",
       "source_url": "https://r-pkg.org/pkg/SpecDetec",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "aae03bf5411110186bc9177d66e1962f7739c61920ca555bed74969beceb20a8"
+      "document_version": 2,
+      "content_hash": "a09fc8b6d2f101861a645f4e0ca7a214f6edce10de43dc85d092d85756f4eb11"
     },
     {
       "document_id": "3062",
       "source_url": "https://r-pkg.org/pkg/SphericalCubature",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "75fa2aadc67086ea26456cc379f2b79030a5ce8f26c695cf03607f4f38511765"
+      "document_version": 2,
+      "content_hash": "7b5471b58041754d65701fcdd14c3e084c2d5d9fcb762317f6a2f2e46c349630"
     },
     {
       "document_id": "2899",
       "source_url": "https://r-pkg.org/pkg/TSLSTMplus",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "b2e9993a78c06d812a00ade4c690c73b15d2965db78513fadeb4f7f0f91573c2"
+      "document_version": 2,
+      "content_hash": "7902da86e22941ee0cc008c5c8697e5bcd3edcd61aceeb04f444ceb719f3dfae"
     },
     {
       "document_id": "2900",
       "source_url": "https://r-pkg.org/pkg/TTR.PGM",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "e06227d9035178002b301633b12585d5902279b3582a8a8a46e34fd49a4933ec"
+      "document_version": 2,
+      "content_hash": "0d0864d82465d489109b1c06509cbba8dfd9dd444fc0d6c45557cf0ad2d318a3"
     },
     {
       "document_id": "3088",
       "source_url": "https://r-pkg.org/pkg/TensorTest2D",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "ee7aea8653cc2fc0c7241c14618eeb6876ba19820601e220b1d7e37f6e2dd9ce"
+      "document_version": 2,
+      "content_hash": "8e20fb2636e8b146d52171eac4a74b09fc29fe85fc8867a9b7fb882809208b6a"
     },
     {
       "document_id": "2901",
       "source_url": "https://r-pkg.org/pkg/Umatrix",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "d6a7dfcfb3ed3e339bbae947411bb4bdda5ee006bd483a8cd178d081a2d52b03"
+      "document_version": 2,
+      "content_hash": "082e6455563aea1cc7f004d4658051f129cf688a0c9ef8c9103fb0b07f35f31b"
     },
     {
       "document_id": "2902",
       "source_url": "https://r-pkg.org/pkg/ZVCV",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "d6de3ecfba1e5d268216202bc8257148e4cdf28abe46b980d529801ed8dd9673"
+      "document_version": 2,
+      "content_hash": "19fb8a2af5249af2f7992a6c58d9db3f5edb87c0e84a1e3166b83ad0e64e6c8a"
     },
     {
       "document_id": "2612",
       "source_url": "https://r-pkg.org/pkg/a11yShiny",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "88fdb2e03989daaef6d1992ed15035c0f7c58701029d5c43bebc7cdc40d6d73e"
+      "document_version": 2,
+      "content_hash": "0dad1ba3a8775d4ef4ab3e350f70395f40eab5130fc66ba6c84a2ef065fb9ebd"
     },
     {
       "document_id": "2608",
       "source_url": "https://r-pkg.org/pkg/a5R",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "d642e6b0e8c82876df6bc7352c51831c91b65cb8ad13b1d6929ce9c8a6f2aba6"
+      "document_version": 2,
+      "content_hash": "40a261d96c3a52adb0d9b6ba9c74c29f180a63b837b22276744d71d6214131f6"
     },
     {
       "document_id": "2609",
       "source_url": "https://r-pkg.org/pkg/aae.pop",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "8b7536b4be66ddf2773b205ef0f3f6f1f04e0ba79752ab2d37e37cf64df20995"
+      "document_version": 2,
+      "content_hash": "bedbf8707f7ad787a531d3dc97a968d4c55b1a22ec3807f8157f4092287eb7a5"
     },
     {
       "document_id": "2611",
       "source_url": "https://r-pkg.org/pkg/aamatch",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "1b33053ee2b7900c0461efd0f37a27a0a07dd94a1b2e164cbc019adc93b2fa36"
+      "document_version": 2,
+      "content_hash": "3318ff5f5887db1c94d82132b7224a1ba0488479e52a3f955e6ba212389688f3"
     },
     {
       "document_id": "2613",
       "source_url": "https://r-pkg.org/pkg/aanova",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "c1179efa9c5f507aea5c9941a5b816a50ed6b93b749d36ee69cfa60392548b70"
+      "document_version": 2,
+      "content_hash": "df4967d716286fa56d254225c0d0b855fcea116f8b490e01e2ab63378923ccca"
     },
     {
       "document_id": "2615",
       "source_url": "https://r-pkg.org/pkg/abasequence",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "b0807c0bc97e62288e421ba3c6aa0d3b64f7d426df0f5049d42ea741884ed398"
+      "document_version": 2,
+      "content_hash": "a4e305b191f26bac12965f2133b4bed3ffc1764d619cd96d2688d415cb0e044f"
     },
     {
       "document_id": "2616",
       "source_url": "https://r-pkg.org/pkg/abba",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "048a0dda32d862c3ac56caecacc5606cf648f0003d68758f7620d67696d83a16"
+      "document_version": 2,
+      "content_hash": "16993ae13d3fbaf67541509fe94ba1be0654ad1e64d8c2f7bf886452667754de"
     },
     {
       "document_id": "2617",
       "source_url": "https://r-pkg.org/pkg/abbreviate",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "620f31b3ed1342bbbcdb0cd153fc863572086958d9b27652a6aba85926ec54be"
+      "document_version": 2,
+      "content_hash": "0790a122e96e23984130f185d0454a8c6e0e3b1b894f6448bd07dc0fab3a60a4"
     },
     {
       "document_id": "2618",
       "source_url": "https://r-pkg.org/pkg/abc",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "52e5ff5dfa9a3017cd02449b5ad49b144affe74845dac6e2be57c45d0343a4e7"
+      "document_version": 2,
+      "content_hash": "9a778d176e5872cffead74d7e4c67232de54e5381a873d3ed82b00b5b413d68c"
     },
     {
       "document_id": "2619",
       "source_url": "https://r-pkg.org/pkg/abc.data",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "c0da544c884de615fd185606c6ea51c372d5dbc409a33c37041703198a267d29"
+      "document_version": 2,
+      "content_hash": "ab5b6a7380076039d7ed83b6ed1cdbaabebf6260c8007be8a0f47cc5b0386ad2"
     },
     {
       "document_id": "2623",
       "source_url": "https://r-pkg.org/pkg/abcel",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "9aef338b6f83601c540badfc6a8b067b95ccb52263f0c2d130f6b11aab94a9ad"
+      "document_version": 2,
+      "content_hash": "ff1d4235dee366201095938cfec371185d7de2521e35ab3161d7e41917ef45ca"
     },
     {
       "document_id": "2624",
       "source_url": "https://r-pkg.org/pkg/abclass",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "d8929cee90d5dbd2c16081f5e6d3966b88c83a716f3cced790f9a2d5619d2646"
+      "document_version": 2,
+      "content_hash": "cced6b8eb3aa20a06f8b14c5090830a49d90840babfc28995fb2d921d6388a20"
     },
     {
       "document_id": "2626",
       "source_url": "https://r-pkg.org/pkg/abcpp",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "02c15055e80490a2a60b626be6d40e0001ac2b324cddb5bfc9b60a8d8facb67e"
+      "document_version": 2,
+      "content_hash": "8608c73091e9bdec10d702ebbfce7d9e8181760695d8f2035f45ad2f9a2e4267"
     },
     {
       "document_id": "2627",
       "source_url": "https://r-pkg.org/pkg/abcrf",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "102174cb3833e02e30e77873cb0fbb65eeb1f4ee9c1f0b8938983ebc36387be6"
+      "document_version": 2,
+      "content_hash": "69c258c02d4fbb143f05ce8532cc28e333447307a98ba1623a80e868376bdbd3"
     },
     {
       "document_id": "2628",
       "source_url": "https://r-pkg.org/pkg/abcrlda",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "087329e5120b8ea5ad18eabaa5eacb3e50addd66cc49e34aa9c62fd72abcb80a"
+      "document_version": 2,
+      "content_hash": "6c46dfee84eba15571da803bb83bd821fc8831ae35fa80b54dc5cf76b73cac7a"
     },
     {
       "document_id": "2629",
       "source_url": "https://r-pkg.org/pkg/abctools",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "de90871d046bdebab5d07e08f4a47ca8d572a89bd0a2f8a8bca10d2003259ebc"
+      "document_version": 2,
+      "content_hash": "e38875a37d44d4ad7c266525d689920774eceb2e72062f638ad2bec37b00d105"
     },
     {
       "document_id": "2630",
       "source_url": "https://r-pkg.org/pkg/abd",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "76f5c31a048ad9987d2433b6af34a3b994cd1b03e222e4a8310be25f4c0ba78c"
+      "document_version": 2,
+      "content_hash": "2d894eabd8e15a5486483010296fb10e17e0b7620f2ae3fda1cae4a19232504f"
     },
     {
       "document_id": "2632",
       "source_url": "https://r-pkg.org/pkg/abdiv",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "c703dd077eccc29aaad80ee85310e1a67ab846b7d9f25e870d5ce07451e5fe9d"
+      "document_version": 2,
+      "content_hash": "a66d4ac5f319d74ad91cb53d18b1a6e20e9c829d5adceab5ebc3675fe13adb03"
     },
     {
       "document_id": "2633",
       "source_url": "https://r-pkg.org/pkg/abe",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "7be1b455ecb9b9a0d964fcecbaa523d7052f78ef8b235ee0534242d17d414676"
+      "document_version": 2,
+      "content_hash": "36ce5032ef3f19b159734c6a1e2ad7dcc65acdd358ded5f27454998342f15f58"
     },
     {
       "document_id": "2634",
       "source_url": "https://r-pkg.org/pkg/aberrance",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "011bcec041bab51fee64afca39f9eeb33d150dc467b8ecfe16721ea1edb4ced3"
+      "document_version": 2,
+      "content_hash": "46c20ca51a3b31882b7be147a50bcd814838a01029c7c6276aff22e7fd0bf097"
     },
     {
       "document_id": "2636",
       "source_url": "https://r-pkg.org/pkg/abess",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "998836905d515a6194bf03f280853bba1d05077d94bfc0022fa1d7814ddea764"
+      "document_version": 2,
+      "content_hash": "37e07c785642425825e5492cbfe9f1adce204b1b9aba6c51880e0e17318920f2"
     },
     {
       "document_id": "2635",
       "source_url": "https://r-pkg.org/pkg/abglasso",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "f17da692594ac841e08c66e522f7e787fe5f867a666b4ed57d2c8149687da98d"
+      "document_version": 2,
+      "content_hash": "615b77a9cfc8bc25b5fc139aceb6638a3433ef3810617c86233871802340c98e"
     },
     {
       "document_id": "2637",
       "source_url": "https://r-pkg.org/pkg/abima",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "f1720a2093a272cdc5ed984ab26c4867c00502c43861051f301e7ab954ad77f3"
+      "document_version": 2,
+      "content_hash": "a60736ad7754c73f92da4b53c7e7cc01a7766ff0c6ed2a664341db46bebc0462"
     },
     {
       "document_id": "2638",
       "source_url": "https://r-pkg.org/pkg/abind",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "3b6d9ad2e6b677431db03eed92b2c7050168c1634e3ebecccdcf0a8e2f7a7602"
+      "document_version": 2,
+      "content_hash": "cc8a80284eea469e89dceb69261cc0f61eb92e0c32a07285f9284b03f4b4373f"
     },
     {
       "document_id": "2639",
       "source_url": "https://r-pkg.org/pkg/abjData",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "6987953cf95a374a64a4127a7d6637035f77cdf19bcdc3ea3756aa1b544833be"
+      "document_version": 2,
+      "content_hash": "05673ac74529a6e6c2bbd105f2693b3141bfcc8a0e93416af708869de9180fed"
     },
     {
       "document_id": "2641",
       "source_url": "https://r-pkg.org/pkg/abjutils",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "9e167a734ba4e079b54b743b5b10b7fa53c6e12fd770b97c1ec9bed15071750b"
+      "document_version": 2,
+      "content_hash": "d363e7f46f1675a7acbb7b2ba264535fb585b6a101640efab1e1062eaf024bfb"
     },
     {
       "document_id": "2642",
       "source_url": "https://r-pkg.org/pkg/ablasso",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "4ea643742445197f744b8974e7e092b52de41034e331529b64e118e0d508f59a"
+      "document_version": 2,
+      "content_hash": "ff061dd7292ca01cbbfc89815c124904b0ddf69a90c356962e19ec0bfecd6aa4"
     },
     {
       "document_id": "2643",
       "source_url": "https://r-pkg.org/pkg/abms",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "fd0c32ce9ac74a7c32f0adac5421a78234fd56a67c4c2e2f98fe43d6cbf9bd3c"
+      "document_version": 2,
+      "content_hash": "de5c93cfcb289466165c5cef317b96750bb6bde2a2e91a9f7166ea5ed6dca3f1"
     },
     {
       "document_id": "2644",
       "source_url": "https://r-pkg.org/pkg/abn",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "fd2ba330784289f08af25ad6d8f7a482cd51b3e7e16e817cf541c457eda99282"
+      "document_version": 2,
+      "content_hash": "efb084d5a7e09bb4756bd1b5c1eaff8b5a809b3042635518de809520a928b668"
     },
     {
       "document_id": "2647",
       "source_url": "https://r-pkg.org/pkg/abodOutlier",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "e48f801fed7d9f40406b3d1746bc972d0f66ed4f05105e9a36d146eaef8a0538"
+      "document_version": 2,
+      "content_hash": "1596f9486a6e632786fe521f2ceab71354e374b88c23a91886ef2463a0c747b2"
     },
     {
       "document_id": "2649",
       "source_url": "https://r-pkg.org/pkg/abseil",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "2f0b5190cf1a93e5ffe920df6866dc697768bff87ac2c38827bf959f492c8b80"
+      "document_version": 2,
+      "content_hash": "20c4bc20b640bf8908083bd36cf328d69eff28e13b72272a2809941af766f2ae"
     },
     {
       "document_id": "2650",
       "source_url": "https://r-pkg.org/pkg/absorber",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "7c2575b846329d7fc06d424431739ed633deb397af2ab0f83b93dde0df7da5c7"
+      "document_version": 2,
+      "content_hash": "9775c155be3439fe79355f361caffb042bdc7b07786410cfbcf573a70d488f06"
     },
     {
       "document_id": "2654",
       "source_url": "https://r-pkg.org/pkg/abstr",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "b00880f0a7179ba4e122247ad8c6879cd71ba9e28fa81e676c685fa4bb74e3a7"
+      "document_version": 2,
+      "content_hash": "94cd7014a3cf7d153ec204c43d9827635debf2347ccd6efe66cb547b737101e2"
     },
     {
       "document_id": "2652",
       "source_url": "https://r-pkg.org/pkg/abstractExtractR",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "b20b7ae81a032f1831bf955962f8e02a1b2298a3faca9842a846744801426aa9"
+      "document_version": 2,
+      "content_hash": "51b5cb436471594178af8967dabb0066582cc42d593cebc717b235afa12fff8b"
     },
     {
       "document_id": "2653",
       "source_url": "https://r-pkg.org/pkg/abstractr",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "d6837ebff662ab9a0525fe25560e21c77f0bb9a36267808a464802c341a6eb31"
+      "document_version": 2,
+      "content_hash": "db08c75fc0d7b4944f08389709359a5721ee2de669b22b8a7b1680a3852f9cea"
     },
     {
       "document_id": "2655",
       "source_url": "https://r-pkg.org/pkg/abtest",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "649a81ba299adc2095af7f86b81aed38bb68a18433ded8f4c18156e36baba05f"
+      "document_version": 2,
+      "content_hash": "3253cb24eb844c31df7326ebcb34b35f30abc3ceadb7450ed1283a99dede1944"
     },
     {
       "document_id": "2656",
       "source_url": "https://r-pkg.org/pkg/abundant",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "7fc1545987ca2adba89e13b988fc1d1a5451a77a44248fed4b842a0ba2e3c480"
+      "document_version": 2,
+      "content_hash": "e509a74ca27b59d36a86acdd2f00d763fb25e2c48eaded6a4daca24c873ba1c1"
     },
     {
       "document_id": "2658",
       "source_url": "https://r-pkg.org/pkg/abwm",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "998235022227ffc36bdf67d61e1c6297da88ca2b49198e84eb4bb45ceedb2b0e"
+      "document_version": 2,
+      "content_hash": "f41c3fb47b15122a35eb4d0db72e2c6183838fb09241e6bb65b08b3a29672922"
     },
     {
       "document_id": "2661",
       "source_url": "https://r-pkg.org/pkg/academictwitteR",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "41a06b5f92f91e1cb77012fdf0d3ba2366eb4afb232258890a15311d8fa21131"
+      "document_version": 2,
+      "content_hash": "9eea1c6926a3f3eb41126cea167bc4c2f1306fa6234a7feb4ebc5fe30ef30c8f"
     },
     {
       "document_id": "2664",
       "source_url": "https://r-pkg.org/pkg/acc",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "83ce6dd9442e6b262e8d9f9bb17d13727f1eccf44590f6bc74b98ff4b4231a6e"
+      "document_version": 2,
+      "content_hash": "1e699e5b8c39249cf3ed2a44f6145471e44fa9bada2124a9da66720d274ff16b"
     },
     {
       "document_id": "2678",
       "source_url": "https://r-pkg.org/pkg/accSDA",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "9165636dd62863521a3f81101fd318a067f665a3ae89bccb35d4fbf6b97a5b46"
+      "document_version": 2,
+      "content_hash": "56b17dd6ebb4d380a4363830bfb8a3f99a56277543b18394e8b098142c853b3e"
     },
     {
       "document_id": "2662",
       "source_url": "https://r-pkg.org/pkg/acca",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "9eea9a277600c2413ddadf54ffd0114a163d71846e44857219dc7b523e37fc05"
+      "document_version": 2,
+      "content_hash": "b3f343d537fba2005a284228b909f76452c357ea5bff4ae64c80b2e8a0134883"
     },
     {
       "document_id": "2663",
       "source_url": "https://r-pkg.org/pkg/accbaseballr",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "adf6d13d4f263ac3e13b7f923ac8ff4c4685399ab413603e367d82d7f20238f4"
+      "document_version": 2,
+      "content_hash": "2ec04cc1b2976b0768d898b5eb3b2af086aa29f6afea1e03418b5053d4643371"
     },
     {
       "document_id": "2666",
       "source_url": "https://r-pkg.org/pkg/accelEE",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "8ad5f3248435ec988d550f5f653dc4b8db0506c5c75586f45cb61261a744ff7c"
+      "document_version": 2,
+      "content_hash": "d366b1a12614683f0efe38230240f94eb44137bfef05960831230f041c438cea"
     },
     {
       "document_id": "2665",
       "source_url": "https://r-pkg.org/pkg/accelmissing",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "71e946483dc97801c3fc688183191e1abfc33128ce0e93214657b0c5b7639055"
+      "document_version": 2,
+      "content_hash": "f8e0d608af66f881d2d70d5114356fe0b7850594171b71ae8153fd0ebbe3853c"
     },
     {
       "document_id": "2668",
       "source_url": "https://r-pkg.org/pkg/accept",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "f7b41e4cc5f47d628da1fe976952f0ba5668f39e00fe25c44ea1c884578ca9ef"
+      "document_version": 2,
+      "content_hash": "19783eaecc72076643f96ac8b60e0bfd1ec844ec91816fd6b60ddb29663e6216"
     },
     {
       "document_id": "2671",
       "source_url": "https://r-pkg.org/pkg/accessibility",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "252cb229d324d022aa6bedba806c876f376dddd12c3c1756143049282a7f3f9b"
+      "document_version": 2,
+      "content_hash": "46c5a46c36e695d4cd5f3e17c418451728291c734dd50eb35422c245d7de69ec"
     },
     {
       "document_id": "2672",
       "source_url": "https://r-pkg.org/pkg/accessr",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "d78209400b7f7fb77a04c96546ca56ffd00fcf1d91706b95ed6d48066a97cfa8"
+      "document_version": 2,
+      "content_hash": "14198772e1e9e17111bcd6c44f14f7b74c2dc826ae71b39aab58bf6bafafcc9e"
     },
     {
       "document_id": "2673",
       "source_url": "https://r-pkg.org/pkg/accessrmd",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "0ec714402f9d9ef48054cf20f3b2c449faf9cb257747b5afbdfcd0f1dde763e4"
+      "document_version": 2,
+      "content_hash": "a002e9383d8b8509717890c34be78bd6a00448bd1f78000820bf522338c4f0ce"
     },
     {
       "document_id": "2674",
       "source_url": "https://r-pkg.org/pkg/accmv",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "2d06ce6d82389b00aa2b3ce0962514cc130b6ec8771ed623fb2bcc5ff9612d3c"
+      "document_version": 2,
+      "content_hash": "b88157ab68223e36a22c332f5ecb1fd7835fac20eb6d51301b64463b9a5051a5"
     },
     {
       "document_id": "2675",
       "source_url": "https://r-pkg.org/pkg/accrual",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "94fbeb707ed8f044afb6e786d402a3decd3cca59944fe75381f26b74d2e8a971"
+      "document_version": 2,
+      "content_hash": "96b0cf1fba753cf04eb797ea07eeb87415fca60c20e3177440ac79dc1ea3558f"
     },
     {
       "document_id": "2677",
       "source_url": "https://r-pkg.org/pkg/accrualPlot",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "78512e69af9c34cae1d63beafb6709c0f2bf5124f8b2db9054c4851c036e84b0"
+      "document_version": 2,
+      "content_hash": "7665d2658e358cc051692059883cd47dd7ef14eb88ae20082231a5d6c431d2d9"
     },
     {
       "document_id": "2679",
       "source_url": "https://r-pkg.org/pkg/accucor",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "95374a07d0031737284f652f1e6273d56c3436b8ebe3f83feeb5c90b5c33f551"
+      "document_version": 2,
+      "content_hash": "4b1147f9ba922ae9b91d77ce9b65a86e2eae5c7434cca9a2ec26e4b13b27d625"
     },
     {
       "document_id": "2681",
       "source_url": "https://r-pkg.org/pkg/accumulate",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "d959c13700c5ca6d5a505ecc39900b2ab1cd3efe52abf547f2e11be96fc4f1c9"
+      "document_version": 2,
+      "content_hash": "eac65cea89a10e329df293d847faeedfc87b6e5092b26d343600bf23b569a76c"
     },
     {
       "document_id": "2683",
       "source_url": "https://r-pkg.org/pkg/accuracylevel",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "75f7439a5200939215f50419b4f5b04e4ad8aff25be423918a1f66b312a15e8a"
+      "document_version": 2,
+      "content_hash": "0902843c4110051c0efaf2e9a4c52eecada6ebd60f34f6a5607a8b17fc141ad1"
     },
     {
       "document_id": "2686",
       "source_url": "https://r-pkg.org/pkg/acdcR",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "655248e5f3df90f9c08f69795f9342c5d15ab2b6b7b8cb92512e50765192e458"
+      "document_version": 2,
+      "content_hash": "5b51751885648fbb0fd37f96a480d20582816254717ece0fa181a425e7c50301"
     },
     {
       "document_id": "2682",
       "source_url": "https://r-pkg.org/pkg/acdcquery",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "d6e006b40dfd726ff460e7118fc78a5f31218bd80d77f8652f1edcf15003faca"
+      "document_version": 2,
+      "content_hash": "a613ab0510a3d91ec522b3cb0e38aec3f9a8f007078a0a389a33d823c3a027b1"
     },
     {
       "document_id": "2687",
       "source_url": "https://r-pkg.org/pkg/ace2fastq",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "0c46723401ba3cc3298cb29f79e8571a69efa42de89b9eb5c25c5dcce08abf42"
+      "document_version": 2,
+      "content_hash": "4e3fa66943d2bd35f8a25162283f4f0706f520e2b1deec60cc6b2923873268a7"
     },
     {
       "document_id": "2690",
       "source_url": "https://r-pkg.org/pkg/aceEditor",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "7a9e6261ee01fcd8da934790282aa5bb2e5bbed7ff04fb82ccca24223cbbf40f"
+      "document_version": 2,
+      "content_hash": "1cc40f9b7164308776836b9b32c48da3c1668403ff77491e678b213755a4fac2"
     },
     {
       "document_id": "2688",
       "source_url": "https://r-pkg.org/pkg/acebayes",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "26df2d515da4df3eacfd7282a65dd604234e9640c6c14af36ca357f9ea369084"
+      "document_version": 2,
+      "content_hash": "eaa2bcfe9a976e6b2058a4068165e3a1bf14b9ec4347603d4d3f27a5120315ab"
     },
     {
       "document_id": "2692",
       "source_url": "https://r-pkg.org/pkg/acepack",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "504dca5b06cc241906570778bf7d64632f6822c56b7246659c39b032e04395d2"
+      "document_version": 2,
+      "content_hash": "551cbd3a5d6aaf518e133bf57a22bfccf517fc7f78719d1c5de503ae66202e7f"
     },
     {
       "document_id": "2694",
       "source_url": "https://r-pkg.org/pkg/acfMPeriod",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "1a275f6f98b8a6fca05e02847a84e6a94b3542af5821f2397cb7db5dbc811221"
+      "document_version": 2,
+      "content_hash": "21dc3473a44a286f3857125e19f721c5f8719ea378a01945d6460505fa376589"
     },
     {
       "document_id": "2695",
       "source_url": "https://r-pkg.org/pkg/achieveGap",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "a91a1005492dd5763f8b9c813d521b40ba31739ff7ecaaf5c83642634f0f3219"
+      "document_version": 2,
+      "content_hash": "0a505b2c423033d4ed92bcab29eda750609ed6b43433e235aae80a5bbc5a895a"
     },
     {
       "document_id": "2698",
       "source_url": "https://r-pkg.org/pkg/acid",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "fb9a7ca4ad893fbe169dccc4db3b912185c3a762cc6d1c48ac63dea6cae198d0"
+      "document_version": 2,
+      "content_hash": "0f8c8a4c3c2aa38c51e742f2cf340411bf0f28741a580b6c96089ebcff18b559"
     },
     {
       "document_id": "2700",
       "source_url": "https://r-pkg.org/pkg/ackwards",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "09f8d651f692a7d8748069630388dbea211a38387454084abe6fe708964520d3"
+      "document_version": 2,
+      "content_hash": "fbd40588d416bdd13916c311f93c600584e7366ce0860a08b792076003ad1855"
     },
     {
       "document_id": "2699",
       "source_url": "https://r-pkg.org/pkg/acled.api",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "5fc36567beacd84d61efde46df73469ccc7f9b943b89e5165f8c925f7651a9d1"
+      "document_version": 2,
+      "content_hash": "76af6e53bd4bd5bf27e0c634a8aa26b54c6910c59d602308e06e30a3525e964e"
     },
     {
       "document_id": "2701",
       "source_url": "https://r-pkg.org/pkg/acledR",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "bbda78dd18e0fa1f7eac2a1e2effc817d2afc7fd538d04abd522fc13243a3031"
+      "document_version": 2,
+      "content_hash": "fc34eefc3bf1e186e8b11d5df49b1b9fd112d7edb51c397d672e67975620fcc0"
     },
     {
       "document_id": "2702",
       "source_url": "https://r-pkg.org/pkg/aclhs",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "54e23820affc77d09ed82e445f9fed5609fbff98f130202b8628f66c6abe2a10"
+      "document_version": 2,
+      "content_hash": "b0a3b46a7b2e351d01efc5c56e6b6a379d550e13ed7cbac983c67b012f8793cb"
     },
     {
       "document_id": "2703",
       "source_url": "https://r-pkg.org/pkg/acmgscaler",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "56748fb98716afcd778836a16ef2ce30adc24890f2db1f081fd663099921f974"
+      "document_version": 2,
+      "content_hash": "6204fab3d7d1fd7efca84b999adf0a298be44dc737c1d5604afa0219598ecac7"
     },
     {
       "document_id": "2705",
       "source_url": "https://r-pkg.org/pkg/acnr",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "064659dfd7c7d3f5d07b4ece5819a0bd78d28da849d7c60dc36ecba5c68f3ffe"
+      "document_version": 2,
+      "content_hash": "6f3860f53e8cc8787cef780d351c78bac4f9c2e4d959cc2a79ee0d144569f1f7"
     },
     {
       "document_id": "2707",
       "source_url": "https://r-pkg.org/pkg/acoRn",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "c41dac0048ce7af67c6843c7a5928d96e41f931774bc338d1ac11de2a2d6edda"
+      "document_version": 2,
+      "content_hash": "5196cbd8cecb9969aa82b24ccc06d8954e3bf3ff48be4d9642636e35438aaca4"
     },
     {
       "document_id": "2706",
       "source_url": "https://r-pkg.org/pkg/acopula",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "4468a8b9996120834f26b4611a0a82e6963e32f70739045f482a67216e0a49f6"
+      "document_version": 2,
+      "content_hash": "0804e60e93ed79dbc2bffee2760f3e9f76f2a1f98cf54457395a3a69af1f8e32"
     },
     {
       "document_id": "3061",
       "source_url": "https://r-pkg.org/pkg/adsasi",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "4bdc540e8c5d3b939bbb278f30c31cd8a321c430395c65d398522f8a3e1b8147"
+      "document_version": 2,
+      "content_hash": "30e0dabab42c437056d50b30a6e7b0fb5472ccfa2f51e3704b2549bcd8dcf3ad"
     },
     {
       "document_id": "2903",
       "source_url": "https://r-pkg.org/pkg/aihuman",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "22838b1d6eeca95aec6bee4ee744bd56e6939c2a8c02c9fc611465b2ae721dd7"
+      "document_version": 2,
+      "content_hash": "dbdf41519d07bdeee54de965d7a24d3dec28f1e94739f2fd66a81e45d0b63486"
     },
     {
       "document_id": "2907",
       "source_url": "https://r-pkg.org/pkg/alleHap",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "2cd2a5935e1c63d0237bfbb502c91e3d7cdeac45a84f181620bdd9efc5d3d19d"
+      "document_version": 2,
+      "content_hash": "621f788351f31e0ffbcf5c7861bc637bce22c118772efdcaa951ec9c794a9c1e"
     },
     {
       "document_id": "2816",
       "source_url": "https://r-pkg.org/pkg/ape",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "aeabe5aa040cb2bbe42b7c4d16e95a58470d4de132bbd6bb79c5f426030890bf"
+      "document_version": 2,
+      "content_hash": "a7d98d089fb9d179706e339aa995776f45478e1a37006fbbd3ef1b676eb0648c"
     },
     {
       "document_id": "2905",
       "source_url": "https://r-pkg.org/pkg/arm",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "2e49a5fc181ecdb489a93a64d5e17cc5cce9a999304b53e64b6e1e01497da550"
+      "document_version": 2,
+      "content_hash": "6e76835e388acc1c268e2c718284d4e10733b80439b31064882e15c4f1f0c1ba"
     },
     {
       "document_id": "2713",
       "source_url": "https://r-pkg.org/pkg/arrow",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "8a6ae5a7f7b7f1da7e2cfcae57f442d64c4edd44e4176fb2476ff287c55842ff"
+      "document_version": 2,
+      "content_hash": "71077a78e0942750cc80b233f3c2a145cc7be1a3b9e91961d48f25109da80be4"
     },
     {
       "document_id": "3091",
       "source_url": "https://r-pkg.org/pkg/autoimage",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "5f12a5ebc0eca23d12df902704962a3c890cd03de46c8b3e2e6beb99d401e65a"
+      "document_version": 2,
+      "content_hash": "737d06ddef478de3796c91e27806c8fef2e6cd76df60c45b7ca544c1701b4028"
     },
     {
       "document_id": "2906",
       "source_url": "https://r-pkg.org/pkg/baker",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "cfe8952193610333de5983bdb9e751790c5dd7d7d84d4e599bcabe5c1c91ba9e"
+      "document_version": 2,
+      "content_hash": "9d606a40c0025acde11972ccb4a0a6ac82e769d29d157bd31bb21a228b0def37"
     },
     {
       "document_id": "2910",
       "source_url": "https://r-pkg.org/pkg/bamp",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "3dc2a5db7a134b7c0b1c017804f97c11124748e41886e9a892232ae87a6374ef"
+      "document_version": 2,
+      "content_hash": "edae09bd6271468692ddf99d9a59eb7b6ce42e0497f1af162179ae239a156065"
     },
     {
       "document_id": "2908",
       "source_url": "https://r-pkg.org/pkg/bartXViz",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "c4c756ce7b7a0e279f7ce0240f4a66708a2495f71100c2a5ce7549d93b8ca02d"
+      "document_version": 2,
+      "content_hash": "366e845427fc404da49146b7f73ac63f094950dbc7a263dc7c7bb6f8c86fc5b7"
     },
     {
       "document_id": "2909",
       "source_url": "https://r-pkg.org/pkg/bayesPop",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "9a8b55d815b08680de75a86f8d9630263061c3b7dd4ac989dc800a3956e7a0ef"
+      "document_version": 2,
+      "content_hash": "aed1004375b8200a1659f6f3971f12a52a78c5123cb2776a312a99455ed8f736"
     },
     {
       "document_id": "2911",
       "source_url": "https://r-pkg.org/pkg/bedrock",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "19df7fbbf31cff3dfda299d232388c752ee98d71305c221968a77d983fcb2e83"
+      "document_version": 2,
+      "content_hash": "9ea1995c6ec83e97df6c80658053cf58b53230927cfd567bd5b6fb7031047682"
     },
     {
       "document_id": "2916",
       "source_url": "https://r-pkg.org/pkg/berryFunctions",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "5f76c01fa6e05b5de158b9bf23700113b8de5baab727766243cc7a1d6103d494"
+      "document_version": 2,
+      "content_hash": "e140f3abd80e6b1f9b06bd904e311114740070a6c6bac9e7ea02535be40c532c"
     },
     {
       "document_id": "3089",
       "source_url": "https://r-pkg.org/pkg/bioimagetools",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "b3b1ee944d6cffbe677fc19a218d7776ef01c4fcd58c1c6e6e07612b064aa828"
+      "document_version": 2,
+      "content_hash": "f8b1971632a0a59a3a531be08b6cfea94326d909071c2bcac05ff8d9a8f56358"
     },
     {
       "document_id": "2912",
       "source_url": "https://r-pkg.org/pkg/biomod2",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "9b371abc5fea39197863afdb3bedcd9a28c265591c7af43eb6bb08d09f137236"
+      "document_version": 2,
+      "content_hash": "8c82a601cf313508402b0e3b40b149847c6a295d1b30cc649ff0820c8c9092eb"
     },
     {
       "document_id": "2913",
       "source_url": "https://r-pkg.org/pkg/bmco",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "b6b91629ba8cc0e9a698885890201200656ad7d96df0c69379feb87fd481681a"
+      "document_version": 2,
+      "content_hash": "80d65131a298e8032250f716ccfe762908d44dae78969f23ba97c237f40189fc"
     },
     {
       "document_id": "2808",
       "source_url": "https://r-pkg.org/pkg/boot",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "6b4d718e38f584c91745197a5769a864c4c62f7930c33b57fccebed557c08fba"
+      "document_version": 2,
+      "content_hash": "bef0bd25367c1dd787054de1c179ae1c4f2f08ccc69048e61be159a41d5ae9d7"
     },
     {
       "document_id": "3064",
       "source_url": "https://r-pkg.org/pkg/bootkmeans",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "3930f1dde3dd564a64e7701f82d5fc5aad265679617b37be9d0524d695fa5fc6"
+      "document_version": 2,
+      "content_hash": "4fe376cce976ac14b82be72c7609c1c1faae111c3542041942a430e54ce693e7"
     },
     {
       "document_id": "2914",
       "source_url": "https://r-pkg.org/pkg/bootnet",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "dab3644dc5374709e3b591a8b5aa83a5dcb2b9ae63594d5d125fe750de4f8eb9"
+      "document_version": 2,
+      "content_hash": "5a69ef49e2b32ab0aef17c0103de7154713efefe9d93015d7a2e63ee286f11ba"
     },
     {
       "document_id": "2915",
       "source_url": "https://r-pkg.org/pkg/boral",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "7ad07e5253073ec7943f0db3ca97c8de91fdd6741d0efb64457d064771d146d1"
+      "document_version": 2,
+      "content_hash": "ed8f83411f9b35ca13278899440333ab50483eddd4b17f85351c0b03dd700fd0"
     },
     {
       "document_id": "3090",
       "source_url": "https://r-pkg.org/pkg/bpcp",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "0c5bc8509ae153c7db9364ff06a4a4c39ac7169dc99459e8c3a777ade009e1d7"
+      "document_version": 2,
+      "content_hash": "ac4752cf49026203b9885ac3a87de05bc01d4dbf79b7f4cc32b481c94cacb2c4"
     },
     {
       "document_id": "2918",
       "source_url": "https://r-pkg.org/pkg/brainGraph",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "b18d5be20be721ee30f81090c249a667d38cedd1807113c72d3ad074286a6c25"
+      "document_version": 2,
+      "content_hash": "8624648b2166df8b963515ec36b1ba7eb5d6318961ec52eb935ceb41f09ec62b"
     },
     {
       "document_id": "2917",
       "source_url": "https://r-pkg.org/pkg/brms",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "e7d20e67fe7a9661ccaf438e643b8abacf46c29ed2f87bffb3dd08bcd9ddcdde"
+      "document_version": 2,
+      "content_hash": "f5ae3daedd0a879eb6e03105ce9558edf64549bbb2923827d35eea4960ca7100"
     },
     {
       "document_id": "3092",
       "source_url": "https://r-pkg.org/pkg/broadcast",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "f87304e90b4bf481e3144908b7ad9c62ad1302151ff52303a3d86417c2225fd4"
+      "document_version": 2,
+      "content_hash": "5915d612169b77ed5bbfd6e4ee785a6dd3ccbcfe6fe8f4fc234487d01ff3d9ed"
     },
     {
       "document_id": "3094",
       "source_url": "https://r-pkg.org/pkg/bsitar",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "b6b9158f044b3dc0d56787385920d0474c68bf4f056d43028040efea34548fa1"
+      "document_version": 2,
+      "content_hash": "c8ee4ddc593aefb54f3d798eb64752ee25cd7d843da363eed2788247b60109ad"
     },
     {
       "document_id": "2743",
       "source_url": "https://r-pkg.org/pkg/bslib",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "ac16dead6232f57828662338f5964bbe18cc9c886d1ed5ea8345c4f2650d3821"
+      "document_version": 2,
+      "content_hash": "47fcb052732900b1473033ba54c543c3c36ec98e9abba0b44824d43820296e74"
     },
     {
       "document_id": "3093",
       "source_url": "https://r-pkg.org/pkg/camtrapR",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "32815e6ab4258ee7f49bfdd6f72e590e3aa62ab464e50afb4cae82b96ca13122"
+      "document_version": 2,
+      "content_hash": "14330d1fe54de5e75a6f8bd0daaf610d83813d1221311919e100868c4e7e94d1"
     },
     {
       "document_id": "2809",
       "source_url": "https://r-pkg.org/pkg/car",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "cb8f96852bf1e933f94120db11d57100b535607bdf796c993e27f55becd7423a"
+      "document_version": 2,
+      "content_hash": "87fe8567cec656fb5f72cf28cd639fcaa6a00edff014c4a5f40b2ee1ddf275ab"
     },
     {
       "document_id": "3097",
       "source_url": "https://r-pkg.org/pkg/changepoints",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "c59e60e9d71c85dc7b730db32cafa40b0f1b3b6429477fa44a36e9893f5b1352"
+      "document_version": 2,
+      "content_hash": "233bb67ab1451a590f639241ca390b2b551ecf72d1922ec68727624e1e015607"
     },
     {
       "document_id": "2920",
       "source_url": "https://r-pkg.org/pkg/charisma",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "7c4c5bbe50e236a3896e58be1e4072ebe54558adaf6d8eeabda182ca42b4d2d2"
+      "document_version": 2,
+      "content_hash": "395801087650909721cf7b045dfa8a0f858b0d1bca6b2e6e4c3d815ace8d471a"
     },
     {
       "document_id": "2781",
       "source_url": "https://r-pkg.org/pkg/chk",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "125ffe8c07e96cb9f1cc60374cb1436102aabd71878a38b8231ef3fc33f5abbd"
+      "document_version": 2,
+      "content_hash": "54dca61ac435fbb36c7ce6bdfe8469cfeb5be09b7e9cc8c1bd96d37a8b8c7e94"
     },
     {
       "document_id": "2919",
       "source_url": "https://r-pkg.org/pkg/cito",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "f9a2189863980b6e7dbb846219df26750eff773e6f98a41903d36a5e4105cae3"
+      "document_version": 2,
+      "content_hash": "a03301772ca14101c683804c92d028e0b2732661fbc15ed3eb8c1a0942015eda"
     },
     {
       "document_id": "2708",
       "source_url": "https://r-pkg.org/pkg/cli",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "47e2947a360fe1f8c44704e2ce03a6855bd4c4748b4b0772929ba45315d9739c"
+      "document_version": 2,
+      "content_hash": "bd14f04c25dfcfc9191da3f40bcd73889149fb7da47235afd169acadc9f39ba4"
     },
     {
       "document_id": "2771",
       "source_url": "https://r-pkg.org/pkg/coala",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "085a9b5b7be205f91520be2fd70c7c3cd1129f9bd890cecbb1ddc21c05fc4cdf"
+      "document_version": 2,
+      "content_hash": "4f5539c558c42708b9d891dc71de49014ac4724c11526ba169c8f470c68e6b80"
     },
     {
       "document_id": "2922",
       "source_url": "https://r-pkg.org/pkg/cogirt",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "11041459252a7397c1d8677f12052aa9ef3f843362ea92c21914c80080c08889"
+      "document_version": 2,
+      "content_hash": "912b84b8e318d6ca470cc2d4bf5744c4cfd1759616d20a8b0176692aef4754aa"
     },
     {
       "document_id": "2921",
       "source_url": "https://r-pkg.org/pkg/colordistance",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "f3f0303ee5cb120fcf0eb1ea21ab8e6276a3408ade8a57623bd16e96ee3f1b31"
+      "document_version": 2,
+      "content_hash": "64462a5aac268c54baf028f9648965a2f948dcb560ecc2363dbec7e3ced43064"
     },
     {
       "document_id": "2923",
       "source_url": "https://r-pkg.org/pkg/cols4all",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "cd99dbe14eaa9316b7ad694c140a49b6b1b3a25aad1806d2f11c3297ee08ed4d"
+      "document_version": 2,
+      "content_hash": "358a4d627553f6dc4ba31e524f8150eedfa44d684f4e586946326b67fa52c9e8"
     },
     {
       "document_id": "2924",
       "source_url": "https://r-pkg.org/pkg/conos",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "c978fe3020d2ef2d16dab23a2f3cb69200e43035e625c568e97188ca4e927b8e"
+      "document_version": 2,
+      "content_hash": "a65ad11b0e72523f73b7c9e4d0c2059406a8c8adc288e9297d275043156a8026"
     },
     {
       "document_id": "2925",
       "source_url": "https://r-pkg.org/pkg/copre",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "8090b9f034b915d64ac8cde998d0a57d1541e908217209e4296bb6f97001ad66"
+      "document_version": 2,
+      "content_hash": "55b30f132776ad5283d4fe58d34c2904f1fb8738ef7f95993a12b44e59268a7b"
     },
     {
       "document_id": "3095",
       "source_url": "https://r-pkg.org/pkg/copula",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "a23cabbb7329e6a048303adf22a2d0fc6b933d59e06a36c14994dd723218c216"
+      "document_version": 2,
+      "content_hash": "545f2e6d306f2355a00ad534e821771b5e825c7512cbe436114e716963cdccbc"
     },
     {
       "document_id": "2793",
       "source_url": "https://r-pkg.org/pkg/corpcor",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "18eedaa698a78cd999d8c7f84932ddba0a6d22584115decb1254a41a945506de"
+      "document_version": 2,
+      "content_hash": "1c9b697ca1c1f2041a0f23d20a0c85153e3ac1b0c28f6d2881a606a9bbaba009"
     },
     {
       "document_id": "2730",
       "source_url": "https://r-pkg.org/pkg/covr",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "cf90216a76ff7dedec4733ab1e53bc994a8fb8f92e73b4f361ea9111cf93f564"
+      "document_version": 2,
+      "content_hash": "c5f4651ce554c76442a72b24f156b9a0308dcd80c87fe07336d7f95eabae6a44"
     },
     {
       "document_id": "3063",
       "source_url": "https://r-pkg.org/pkg/crrcbcv",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "b013b7d7d263f329652c10c9895b09148f4c41c3624b5654c671a73649fb5feb"
+      "document_version": 2,
+      "content_hash": "d7ae10f8703c2fff12b5c59fb0567f1d8f5ed3a42d9c1ea6cd5b47f7268798e7"
     },
     {
       "document_id": "2926",
       "source_url": "https://r-pkg.org/pkg/crunch",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "ad35dccff6713837f3bf2671cb883714cef37b64cd5606a45e87dd136bb0ed0f"
+      "document_version": 2,
+      "content_hash": "8cdd4e3d55b3e074c74b3f620ef651b48b79fbaeeea16351f50fa3e4634e544d"
     },
     {
       "document_id": "2725",
       "source_url": "https://r-pkg.org/pkg/cubature",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "0c66a6294d35f45cb687bde02d91c2c09980356fddfbd0266eb7c67fb3d5ccec"
+      "document_version": 2,
+      "content_hash": "fb29885badf34b2917145ab0a82cce2cdfe45d4bd8e5483a46df42528b11b70d"
     },
     {
       "document_id": "2927",
       "source_url": "https://r-pkg.org/pkg/curvir",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "6c8124c17ced9fd47aa09d9cce277d35063883ff0fa89cacb612a4df8d5f3710"
+      "document_version": 2,
+      "content_hash": "d72be21688fc81394dc9d325a35c3c21764a574470032f2a53d66c364da7647c"
     },
     {
       "document_id": "2787",
       "source_url": "https://r-pkg.org/pkg/data.table",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "3a65ecb38336e082d4076a8b852ce1597c1e594dd2ac3562d81936a14a72907d"
+      "document_version": 2,
+      "content_hash": "05baf7eb3995f5be31dcf5852173d7b9ceb3dbf3fd46d85908caaad495f8df32"
     },
     {
       "document_id": "2929",
       "source_url": "https://r-pkg.org/pkg/deepgp",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "e03d1eac3ad3d7f06941ef1833d3f7badcf55f1e8fe4b436cdcf22736b58edef"
+      "document_version": 2,
+      "content_hash": "56930e8406c0352b52900ed3dbe70596d146650ce6d21398c6b7501e78e083c8"
     },
     {
       "document_id": "3096",
       "source_url": "https://r-pkg.org/pkg/detrendr",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "151b17e2b83f0bd039b2121b1e658c80d98e64e3805cd8f97ed7db9caf6cc73a"
+      "document_version": 2,
+      "content_hash": "79a94618fdf5bd9abf2a94897010bf70fd5c4ffa326c99586faa7ba3d10642cf"
     },
     {
       "document_id": "2744",
       "source_url": "https://r-pkg.org/pkg/devtools",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "3f14b39e423ec6202e482f69891520c6fe598aa0d6bd0dc54015fd5aff2ddb4c"
+      "document_version": 2,
+      "content_hash": "f821cf2cab1cdf46c09c15dc179d2bb35a008fcdc78789b1dd411bf7e689bcc6"
     },
     {
       "document_id": "2928",
       "source_url": "https://r-pkg.org/pkg/diceR",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "64bb3e9f15a9c05c84564e217f28ce6073270226140e2b00689dc6f640c04669"
+      "document_version": 2,
+      "content_hash": "d17ddcfe9baee6e36864e08e0715d9527ba76848af8893826c10b624a7a165a2"
     },
     {
       "document_id": "2760",
       "source_url": "https://r-pkg.org/pkg/digest",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "08aafb591e6b231090d79deed96ae6a8f8feec3da730951be373aa6bf888326a"
+      "document_version": 2,
+      "content_hash": "e4f61edabe847426260650fab1f97c9e9eaea099f40bb9a243d6da89e278392d"
     },
     {
       "document_id": "2930",
       "source_url": "https://r-pkg.org/pkg/dmbc",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "0fd293fb94e00a54c52ee84301ab589774ab794da863377c795a9dd9b4405ad4"
+      "document_version": 2,
+      "content_hash": "1804fe52f8f2e1338e356fa65a9b35500b33aa299cf2a7c19940d6447e314390"
     },
     {
       "document_id": "2754",
       "source_url": "https://r-pkg.org/pkg/doParallel",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "561d4239d501d0ed593dc335286cc3c883c0fd5b2e4eac13f703dd6abdb4a9f5"
+      "document_version": 2,
+      "content_hash": "1b9fd3c590dd1ab829df7aa25a849a84d8f5a210e26671df7f58a3ee82110ee9"
     },
     {
       "document_id": "2746",
       "source_url": "https://r-pkg.org/pkg/dplyr",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "b40ccb4486aab9ed2481bb3bd19d218b5de019dc41ce4ddebc3c24f1b7434a16"
+      "document_version": 2,
+      "content_hash": "98e871a4c34b21cbe51823eda97e773484b759fb90caafafdeb0c464d08a52a0"
     },
     {
       "document_id": "3099",
       "source_url": "https://r-pkg.org/pkg/drake",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "5333d69ca14c823270736f87f249dee2cf2882cb969cbde74afc6e1e51416086"
+      "document_version": 2,
+      "content_hash": "587ba64150fff882539d5cff9b50a036dfa037127f331ded42ad56a631edad28"
     },
     {
       "document_id": "2770",
       "source_url": "https://r-pkg.org/pkg/eam",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "493476ea1057d11ff15cb593b69c310bf7bd5aef3efbfa5e08b2fcefac545128"
+      "document_version": 2,
+      "content_hash": "c496a6b90e9e676ee7bef60e15787ff1548e4895e6a66bff9fed9b9a2b9db342"
     },
     {
       "document_id": "2931",
       "source_url": "https://r-pkg.org/pkg/easyNCDF",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "afab3c6efeccf76cb3928ce69385e88bc8599b28d842d593f227276e0bb0b656"
+      "document_version": 2,
+      "content_hash": "11baa00acf9eaec44327af39d3b014d8a1d223de35eae5109c64a3bbc8c7307a"
     },
     {
       "document_id": "2768",
       "source_url": "https://r-pkg.org/pkg/ecolottery",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "94c992827b183bb5ca3451022791335362eb56df640bfd5366d248034ec9de0f"
+      "document_version": 2,
+      "content_hash": "33115a3de48be8f477d75871d0ec3b967755235222be7ef8e006742ac2f40d71"
     },
     {
       "document_id": "3098",
       "source_url": "https://r-pkg.org/pkg/einops",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "8bffa8717a02cfaf61ab45f9e66d497af6a4533366052bcbabc11ebab117a2f2"
+      "document_version": 2,
+      "content_hash": "d2a3ad61a9dda1ea966db83d09b707bb4ac06adcb77b583a64977cb43b7141d9"
     },
     {
       "document_id": "2748",
       "source_url": "https://r-pkg.org/pkg/emmeans",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "72157a72ba9d60c97a37eccbf30243433fd4c848e376e5974cf6a4365e44c609"
+      "document_version": 2,
+      "content_hash": "ebc385911d15cfbab3bc3ea267b12b0d30702f3bcea2213288e5b311e2015f07"
     },
     {
       "document_id": "2792",
       "source_url": "https://r-pkg.org/pkg/emplik",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "40492932d9b46dd0d8e83a1d124f72a82f12a8d5983bad652eec14e2c69583c9"
+      "document_version": 2,
+      "content_hash": "cd6d8f79ca8a4b18aa0ef432efa7f22e3246d7bc6d0bd9be7659f6b16907fa2a"
     },
     {
       "document_id": "2933",
       "source_url": "https://r-pkg.org/pkg/eventstream",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "2def2cf5aaebfb31c3f3b57b4b2c48e31af55e8c9bd971ac3c5c96377b36650c"
+      "document_version": 2,
+      "content_hash": "3afa5e6a423ebf138e203e4b07a44ef936263a17a9afec45ca9dab4060b75886"
     },
     {
       "document_id": "2932",
       "source_url": "https://r-pkg.org/pkg/expertsurv",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "b4f2a1edc9c17799839fe188f15832b37c0c06a1c9307ea1a4bb0ac67cf2b1ce"
+      "document_version": 2,
+      "content_hash": "316dfcafc320bbd88eef6b638c356ea1082f65a2d717486927c215389d3a673c"
     },
     {
       "document_id": "2934",
       "source_url": "https://r-pkg.org/pkg/eyetools",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "8ec5eac6dcf16e23033d5df1538ae4cc22dd90897706b5875231c64b14e3d2ac"
+      "document_version": 2,
+      "content_hash": "b603556f93893698fd90f441a9c8be44cd95a21c1e87fbc8d57fcc81515df038"
     },
     {
       "document_id": "2935",
       "source_url": "https://r-pkg.org/pkg/fect",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "162344992ef5bbdc1a64c0c057ee911d85f4a4678631dfbfdc2a9d3865589092"
+      "document_version": 2,
+      "content_hash": "3965d6c5b7bef42291305f224a5bd6bab93f040841d17f12da88ab77a398d6fe"
     },
     {
       "document_id": "2936",
       "source_url": "https://r-pkg.org/pkg/fic",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "4de06c81ac0d94159c258893ef16f1b5dab5ee70537ce99897aed6db56332c45"
+      "document_version": 2,
+      "content_hash": "508ac451fb1fc504d440e2957e2f09bd43b105770f228c0deb3c6b64ec649179"
     },
     {
       "document_id": "2939",
       "source_url": "https://r-pkg.org/pkg/fitnmr",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "d0fba4093a3b618359294ced285d4fd27c7dd17f5acc89dd5ed0fafc5f70a5cd"
+      "document_version": 2,
+      "content_hash": "86cadcd4635d5393326c4d893c7349a976888258e39c0d8f3a49ae1b250989a2"
     },
     {
       "document_id": "2937",
       "source_url": "https://r-pkg.org/pkg/flocker",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "a991c338f96dffd3b2b9662406d0def3f98ec5e3a6a0dbf332c0227ae8a2e8bd"
+      "document_version": 2,
+      "content_hash": "e6c459fb073c3f6524d643419697a992312f26dc9a57f660863f9c6f298c392d"
     },
     {
       "document_id": "3100",
       "source_url": "https://r-pkg.org/pkg/fmriAR",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "6968f9be2e328874a196e3bf5645a9526f322660fe2b5ec116676c02e2d5d00d"
+      "document_version": 2,
+      "content_hash": "fa210fbc4bc40afe8f565384fbde63a768b8b43e06e61f5b0f4726f2e8970e86"
     },
     {
       "document_id": "2757",
       "source_url": "https://r-pkg.org/pkg/foreach",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "cf788c41b30d59d29dc342f4b4ca1c2300a995bc4cf8501d81cc1bab535066a9"
+      "document_version": 2,
+      "content_hash": "2eda33e4980e8585e56d6e86811cc77f0ac8ffb1012aa3f4337ae7ea6d031a19"
     },
     {
       "document_id": "3065",
       "source_url": "https://r-pkg.org/pkg/forestplot",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "95cfe256d9e611b906927f468fe7e399a98fff7a7d50e6d373553aa7d202f386"
+      "document_version": 2,
+      "content_hash": "c73bac81fc1e8c2df85df6b9108f4dda9141716bf79c17d4d3db4465bc4f540d"
     },
     {
       "document_id": "3066",
       "source_url": "https://r-pkg.org/pkg/fractaldim",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "dc48f77233584a28fc0b4e34ceb40c59edad8d85bef8bfb5e246fc678eed2c34"
+      "document_version": 2,
+      "content_hash": "e5c5dc92f5c31718067d989fa77b462b8679661b94c737a272bb8a9a6d46cab7"
     },
     {
       "document_id": "2938",
       "source_url": "https://r-pkg.org/pkg/funData",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "7acd74f0422cfafd9f1a85762cc670f045c6132ce5fb1384ef6200989a3348bb"
+      "document_version": 2,
+      "content_hash": "61358c1c23981d8e1fca0dcc141c85eaa581516c31d8a2e30f176377c932ff2a"
     },
     {
       "document_id": "3068",
       "source_url": "https://r-pkg.org/pkg/funLBM",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "2e5b2c0d4828aecdfce8f09aa138f6a7fc91a67415fb5af16783c9d94d692412"
+      "document_version": 2,
+      "content_hash": "c15e71f932dd7c5595d8389270ef63919c0ffc83866367ee9700b3934fa4150e"
     },
     {
       "document_id": "2726",
       "source_url": "https://r-pkg.org/pkg/future.apply",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "8f92f1564f30150dc99398553c2afa0ebb6aa601022c590d49f8a319cf1c43b6"
+      "document_version": 2,
+      "content_hash": "42f979425d2f8cfbcb65f6e58c83e8849f1e12ae6a8bd40131881de66814fcda"
     },
     {
       "document_id": "2940",
       "source_url": "https://r-pkg.org/pkg/gasmodel",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "8338b29b2702ede040a1d16bf8a27d4dce1a2de7e8e9c61f7aa20f5c88ce645a"
+      "document_version": 2,
+      "content_hash": "90f7cddbcc93acecf5169a3ae5911d7e33548b767861bc27aff78c1fa8650935"
     },
     {
       "document_id": "2945",
       "source_url": "https://r-pkg.org/pkg/georob",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "3c45450d7dd4d5d23a105fff760a5dbb18ad6c087067173037dc0042de8dbd07"
+      "document_version": 2,
+      "content_hash": "ea83fb9bd81bcfbcd6a751009db213d7851f978dba2f7232007e7f1ba8f7cc04"
     },
     {
       "document_id": "2941",
       "source_url": "https://r-pkg.org/pkg/geostatsp",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "6b3e7808643cc559300d87cbed2e25cc891fcbc0b0a8815e7a301edbb558d6e7"
+      "document_version": 2,
+      "content_hash": "4f1b77e6608857ec2f9e87d72b3309067e8d5dbb18015c096135cc0646855ac4"
     },
     {
       "document_id": "2942",
       "source_url": "https://r-pkg.org/pkg/ggimg",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "d57aa42a40af8dea1d3f42862dc3eec22575137336d5ce920d2ca9f559deda53"
+      "document_version": 2,
+      "content_hash": "adf6f2807df55220faef964d1a55ad963f37024704253beeace110f418ebb8b7"
     },
     {
       "document_id": "2741",
       "source_url": "https://r-pkg.org/pkg/ggplot2",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "bbbddeb297f17ad9885c820e2e2eef19177c7cc3b3978a5d63b9299616cc7483"
+      "document_version": 2,
+      "content_hash": "3fc98cada1391b138391d74250c2ba07402b4536b64b7dad982911ab65bdd730"
     },
     {
       "document_id": "2747",
       "source_url": "https://r-pkg.org/pkg/ggpubr",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "7c7ec01c99a46d430fedccb734f2d7d92c49c0a7b3466f3105947f92020cf56d"
+      "document_version": 2,
+      "content_hash": "57d7c839b0429110d11e75a7c2f18ac8ee0044ad09faf650093af26a2f1104da"
     },
     {
       "document_id": "2943",
       "source_url": "https://r-pkg.org/pkg/ggspatial",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "8fe71080ff9e64d1066bda36c66a1d8c217ddb19e09ff08f1e57f6265ef86006"
+      "document_version": 2,
+      "content_hash": "0b3a201f59a9b515c4b32a4f3074c158615416233b46caf981888d40cee74d27"
     },
     {
       "document_id": "2944",
       "source_url": "https://r-pkg.org/pkg/glmfitmiss",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "5cf4d33308515ee3c81a3f44044ade98d5e61ba81d510c9fdfc589175fb82433"
+      "document_version": 2,
+      "content_hash": "55e8c7a13d8b2571a082630ba3be313f6b5527d27a6c7e8f7247b3c144b95f54"
     },
     {
       "document_id": "2783",
       "source_url": "https://r-pkg.org/pkg/glue",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "cacffb905d5021f0f48bdbd0d74f2fa3476ac9da293ac21fc2fe558efa4b60ce"
+      "document_version": 2,
+      "content_hash": "73d9ce0c7d3707b55ed599202e8a9043bd16479bd1754a28fc1339f45b268da1"
     },
     {
       "document_id": "2946",
       "source_url": "https://r-pkg.org/pkg/grec",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "585acb7ece0bbd1b3ed2cc8b11b1f4f0e3912ac202f4581bc6c0c52d049c8b1d"
+      "document_version": 2,
+      "content_hash": "cac78a6e362b57d646c6da9f8e4bddb15259d4ca5e8f7f6a0d635084540a217f"
     },
     {
       "document_id": "2951",
       "source_url": "https://r-pkg.org/pkg/greta",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "31634e4db5dcf009e5a32507da8571123ecf5195c3d79c22363257dd60a6a09a"
+      "document_version": 2,
+      "content_hash": "4bc998a698ca319c58089bc5983d50f606c7100766d7376bf307f2f6781bb8f5"
     },
     {
       "document_id": "3101",
       "source_url": "https://r-pkg.org/pkg/greta.dynamics",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "672960d6f9adbb19f74c615a8f2123038588aab8e5f9a2a345e6cc62ea088d09"
+      "document_version": 2,
+      "content_hash": "18c7eefea8dec9f8ffbae9be64fbdf9dff05e58a8c69f425ba318e276a98b1f0"
     },
     {
       "document_id": "2714",
       "source_url": "https://r-pkg.org/pkg/grid",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "d0aaa6e3a3f81c2d38464d85c83e046240853263794b07be0c595cc97bb051d0"
+      "document_version": 2,
+      "content_hash": "42b618684e6b467c8712dd926a962fa6ac386f6952e541afa632325d513de238"
     },
     {
       "document_id": "2947",
       "source_url": "https://r-pkg.org/pkg/hdiVAR",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "daeec3779fe9156fda92a733e803b3d0634c6dc00d612821fc392d800781cd58"
+      "document_version": 2,
+      "content_hash": "0c770a6a368e00ce4da407fb2b1076386f29d74d71a57751ca555c1caef11930"
     },
     {
       "document_id": "2813",
       "source_url": "https://r-pkg.org/pkg/henna",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "ec6427ce9da09e53ab9f3b0bc0f4729fc1839f7175e212a3f4fc4b83ebeea817"
+      "document_version": 2,
+      "content_hash": "2b8b1f9057918f09cba54acfa216079aac1a5cd53626ad9473586e71e177635e"
     },
     {
       "document_id": "3104",
       "source_url": "https://r-pkg.org/pkg/hilbertSimilarity",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "c12ca1a6ebddf6b1a1964df097abe9994eac4d041455fcca7d6b89cefa4b0973"
+      "document_version": 2,
+      "content_hash": "79589025e718962f84cf483da250877c336edd9f3c447fdaed415c7156afe3de"
     },
     {
       "document_id": "2948",
       "source_url": "https://r-pkg.org/pkg/hmetad",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "90f511b1697e4b743b7f455abacc1737a26015e36f17c23cb81ef8aa250d1e23"
+      "document_version": 2,
+      "content_hash": "df900c8d5acc30a91ee3314807a5171453f48f7b4bac485078480f45b620e5b6"
     },
     {
       "document_id": "2785",
       "source_url": "https://r-pkg.org/pkg/hms",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "1b64357f85a3e73fd31dea0f476d72252b6c575fca386c381803a2de9b9d1c50"
+      "document_version": 2,
+      "content_hash": "a3329ec9ca51ae1b13fd145f1680088a821c4817e8f4eb1a261baa9f311605db"
     },
     {
       "document_id": "2740",
       "source_url": "https://r-pkg.org/pkg/htmltools",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "ad8a5f90aa4113c9880264b5902f3d120d33c50ee82faa6bc8eeb2d65ddaeb0b"
+      "document_version": 2,
+      "content_hash": "2e1184b45193127be8508af60cc93486508fb99f809df7c61a6f9e9f5db1bc1c"
     },
     {
       "document_id": "2765",
       "source_url": "https://r-pkg.org/pkg/httr2",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "c6757a427142c3b4964e135e99847a0f383231993cde936bea082bb2a26af5ad"
+      "document_version": 2,
+      "content_hash": "8b7a630489549f223ea3c922e33d085c3f7a44c747ccd9ce5e0b559ba13dc314"
     },
     {
       "document_id": "3102",
       "source_url": "https://r-pkg.org/pkg/hyper2",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "c44d5e5f6a94a71c024b467fe45ac735ce750d07c2d42e3b2a16f1a4b9722301"
+      "document_version": 2,
+      "content_hash": "da3f194a4f7d2d137906ef72f1640e5c0ea80c2d5380a110c96e648630946730"
     },
     {
       "document_id": "2949",
       "source_url": "https://r-pkg.org/pkg/iNEXT.beta3D",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "9b518a7b66a21c4d3f9a2e019d661e52e9ebf3942a0411ce62f72763bac16866"
+      "document_version": 2,
+      "content_hash": "fc1803ada4bbfc84389d4b901b6500d59daf0a819c65bf0038a0b24998ebebcf"
     },
     {
       "document_id": "2733",
       "source_url": "https://r-pkg.org/pkg/iTOS",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "92406d26f678c1aba01f8e7b3ce97e383e98cf7511dcd9ec2ae0bad601442dc9"
+      "document_version": 2,
+      "content_hash": "5c8f2aaa42ee42245080941e80960c66339e0546ea5d9213146338a563ddce22"
     },
     {
       "document_id": "2822",
       "source_url": "https://r-pkg.org/pkg/igraph",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "ad115f69f6f38a56a64a6124b3a9a3307aa3558b1a68881fcc0a98a1e0f8bff3"
+      "document_version": 2,
+      "content_hash": "130ac1d274b1fbf68758229c4fcc4fb2eb61e8ffe1cd766a939799c23a137c13"
     },
     {
       "document_id": "3103",
       "source_url": "https://r-pkg.org/pkg/ijtiff",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "93c35b40b72672a9fa88e320d98af0a7d1fbc89e2b5a58bf39e21e853e0cc908"
+      "document_version": 2,
+      "content_hash": "36e5a8b183343367ee273ee9dc97043f08033ddeb56def2c4b90660a7633249c"
     },
     {
       "document_id": "2950",
       "source_url": "https://r-pkg.org/pkg/integIRTy",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "ca5be0aaf5094ab18009862d44bbbc147ea9748bc5fb7218e17fb3d3c1103b93"
+      "document_version": 2,
+      "content_hash": "bad80fb4470329741aa58543814310e22a752544fcb4813effc5d5325e3fd095"
     },
     {
       "document_id": "2952",
       "source_url": "https://r-pkg.org/pkg/interplot",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "3f58a0b16e12790d6f3d2cefdf747a7b46f527f6dfd575914e07e01763fa5523"
+      "document_version": 2,
+      "content_hash": "6de35243c9e4c3e043253060e20f5848b36be86e73152ad5187ad9f3b4fec95a"
     },
     {
       "document_id": "3116",
       "source_url": "https://r-pkg.org/pkg/ipeaplot",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "10c7aa2fc9e718971781f09f96edfa5653b88e301f5d4b022a3ac9d1f5181394"
+      "document_version": 2,
+      "content_hash": "88e073585f5526cc08ae6a8730555eeffe37060db33cf94cce59c1e7e7c01500"
     },
     {
       "document_id": "2953",
       "source_url": "https://r-pkg.org/pkg/isoWater",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "02f6e5915702630369cb027c3cb9848b22261e42298b5cabc8c953e52df26ba3"
+      "document_version": 2,
+      "content_hash": "73cdddda284386f87962628d4c193867931488b4ee5c6c56b27543efe5e9a89e"
     },
     {
       "document_id": "2954",
       "source_url": "https://r-pkg.org/pkg/kerasnip",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "def5ef723909728d9b8fd406f729e35cf9d695f71bdb6da4dce20d5d767c330c"
+      "document_version": 2,
+      "content_hash": "84ff55ed1ee80021095cb6142a16e13b5db728aef37b92ca0904e87f8480c1de"
     },
     {
       "document_id": "2956",
       "source_url": "https://r-pkg.org/pkg/kgschart",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "224631452189fc8a2e56c7cbd7c35931ca512dd5a473df3b4335483e36361a6a"
+      "document_version": 2,
+      "content_hash": "76954302711927fc26ae76273c72b43ec88b880e379b68d3f4415c119ca744be"
     },
     {
       "document_id": "2715",
       "source_url": "https://r-pkg.org/pkg/knitr",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "31585172a942887d1d95892700d9415796edb3b5c7db274a607e8630ee88e9e1"
+      "document_version": 2,
+      "content_hash": "283810cd39da3f88e863c8e9cfbac2d484fd25b9e55d331d664d3fe4b16725e8"
     },
     {
       "document_id": "3105",
       "source_url": "https://r-pkg.org/pkg/kyotil",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "4e72de24f68ff733d0dd116630583e5e0e50ef49f918c8617831aab471851126"
+      "document_version": 2,
+      "content_hash": "15c57456516880d6d9423ccd22704e009a820924d34604cf989c3a4ae0db1b55"
     },
     {
       "document_id": "2955",
       "source_url": "https://r-pkg.org/pkg/lacunr",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "73a901d8605c6c0561018084d73496a5b8a7d1ec9ff6c806206894b9db1969e2"
+      "document_version": 2,
+      "content_hash": "e6111a677d7ee48cc22de76c346a1a892f8081f378ca2cb32d65b76b1445a0b6"
     },
     {
       "document_id": "2959",
       "source_url": "https://r-pkg.org/pkg/lame",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "2a7722ed268c752decfff40288c8c4d37fd4700683cb6a135291da8ba2054e82"
+      "document_version": 2,
+      "content_hash": "bcbbb3f4b3e2f3f201a7a23a3ab9199b35eda18134e1cdeda2816cea9506c1c9"
     },
     {
       "document_id": "2957",
       "source_url": "https://r-pkg.org/pkg/latentnet",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "0c9475b08b767acf29f00c2a305df6186102d2684fdf031bffde9b968a2936c0"
+      "document_version": 2,
+      "content_hash": "3bfa714121755d9930f4adea82cc12c038abc3f579fd092f309232e2565ffd21"
     },
     {
       "document_id": "2805",
       "source_url": "https://r-pkg.org/pkg/lattice",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "71fa4cfb7f1ce0c9361cd1dab4c87a32c823f5193ea83a9985a0ab07bd50841c"
+      "document_version": 2,
+      "content_hash": "856d2cab6c801f627cf1bdbe8d76c1a82de22fdec5538e7df7475cc45d7343a5"
     },
     {
       "document_id": "2958",
       "source_url": "https://r-pkg.org/pkg/lavaSearch2",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "bf2dc7ded3b79817a8adb87d840391e32c9e7a9619366bb11da2c7e13e9c9315"
+      "document_version": 2,
+      "content_hash": "1fa2cec0914fb019a4c89e63d03b0058174ee35020334a1243952462d2c386d4"
     },
     {
       "document_id": "2961",
       "source_url": "https://r-pkg.org/pkg/ldsep",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "8315f1b8c2f909f3c617ce6e8429b0df986dba67622d0d267ad5efbf215b5417"
+      "document_version": 2,
+      "content_hash": "9b851202382df0d49339d30479469ba3885fac19523beb676b5ed9d04f78325b"
     },
     {
       "document_id": "2817",
       "source_url": "https://r-pkg.org/pkg/lifecycle",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "65eaca246ed2260a64ff9db16378194e932cbf3a022b28851fa313732860a9dd"
+      "document_version": 2,
+      "content_hash": "8c56484360035d6386ebb530627b72105c91b3e32f2bc610ec3be87dea73d91c"
     },
     {
       "document_id": "2960",
       "source_url": "https://r-pkg.org/pkg/limorhyde2",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "9add05a9fdd4573331bdb0e82dee39b1c1d315d4ae51d5ac6c869c7fbc78c576"
+      "document_version": 2,
+      "content_hash": "0036d805211bc9d08569eb9e8ac3e1fb56d55b48a2aa7d7b909818b9d55ff075"
     },
     {
       "document_id": "2767",
       "source_url": "https://r-pkg.org/pkg/locfit",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "34c47eee1081df8ca7aa13c5b5703ee42d74cdf368a55d2e7c59be493e0f5247"
+      "document_version": 2,
+      "content_hash": "6dc93f8d5ab8dfbb65fa0d336aa8a6183153b1b373dde63e0ec2d2c1434a7eb7"
     },
     {
       "document_id": "2762",
       "source_url": "https://r-pkg.org/pkg/logrx",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "dfec33d0a1c990b1c53262caf9808a65f211ed315ff14431837013258d813e5b"
+      "document_version": 2,
+      "content_hash": "6b64da5664c8ef75ba888b72bc4588e378930a03c00f93a1c247f79070c46b70"
     },
     {
       "document_id": "2962",
       "source_url": "https://r-pkg.org/pkg/long2lstmarray",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "6d25a88bc15c934391b0f436b016607ac7c25a9a3f65414d61c01892ad1ba22a"
+      "document_version": 2,
+      "content_hash": "528b346ca2feca1e86043723c24ee58514dfc95fa6c4baae940b30b0a0fd99ee"
     },
     {
       "document_id": "2786",
       "source_url": "https://r-pkg.org/pkg/lubridate",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "486af57a23a69789a894c954c501895161b1dd74f23b71643f7953fadc3b0d84"
+      "document_version": 2,
+      "content_hash": "9e41f07de4f77477d7631add7b9d981fd2d3bc31ecf9b99d47a7ea739e26ee5e"
     },
     {
       "document_id": "2965",
       "source_url": "https://r-pkg.org/pkg/mMARCH.AC",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "6d2da1e1eb95ff365f01e84faca21fd7f9a8bc9a392847dddb899a3a8443c52e"
+      "document_version": 2,
+      "content_hash": "97d103b9c8a1a975d8022384fa6a8912ada9441f5451f4212f1726b8b8aa0282"
     },
     {
       "document_id": "2963",
       "source_url": "https://r-pkg.org/pkg/magclass",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "47713777f5015b286a51da464c892df0c87345764dec2cf14ab31d3be6acb9c3"
+      "document_version": 2,
+      "content_hash": "4ed64cc996e6f0b61e5a770410662aeea4753c682a9fcbcdc10833b57d380e94"
     },
     {
       "document_id": "3067",
       "source_url": "https://r-pkg.org/pkg/magic",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "0d646923a3a745ab1ae6095be1582bd4eba45cd3d2190e34aaad98255451ec50"
+      "document_version": 2,
+      "content_hash": "d0fee38d682531fc5bb70cb2b312695cca85e5f906de44166c608ba7f471f0eb"
     },
     {
       "document_id": "2755",
       "source_url": "https://r-pkg.org/pkg/magrittr",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "72fc8bd04572f1207a1adf80b8780260c2f9af0d7ed1423e524cc72cdb5331a3"
+      "document_version": 2,
+      "content_hash": "32b75443b8a5db53b41b8e9893327afb94888b4bdceaf2048e351b9ef90687ff"
     },
     {
       "document_id": "2964",
       "source_url": "https://r-pkg.org/pkg/mashr",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "af69340e674267a9ddd037e76da1e905fbc050f78def463f2425f655b9606c5d"
+      "document_version": 2,
+      "content_hash": "8624859d37e77198fa83cfcc99385300f8a82cb414d183fdf646f91b97d588f0"
     },
     {
       "document_id": "2804",
       "source_url": "https://r-pkg.org/pkg/matrixStats",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "daf484d8db69bd72fb7a9ad7a298e6f48eed20a3692f40cec0c4407495c8c5f0"
+      "document_version": 2,
+      "content_hash": "68a09a55b9a3714335c9ddb575282b41086fbf943471c781df91f1ba0f129fd6"
     },
     {
       "document_id": "2969",
       "source_url": "https://r-pkg.org/pkg/mbest",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "a4616c8ca9a16c416decdc657450cbd213af729eb8ebe8865a9885dfcee030f6"
+      "document_version": 2,
+      "content_hash": "4131668e3dc10ce4dc6e55f6471eaa4caf285da97bfdaa98435724eefc0e3188"
     },
     {
       "document_id": "2727",
       "source_url": "https://r-pkg.org/pkg/mc2d",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "3852e84cec8463f4d9c91074a9ccc763e372595ec9464d11209bd73900e4765c"
+      "document_version": 2,
+      "content_hash": "d84d34ed92e0282129587b4d7f76e6af643b15254fc38e829ea60558224be52c"
     },
     {
       "document_id": "2966",
       "source_url": "https://r-pkg.org/pkg/mcmcr",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "474c38d8486b726ffcacce45af91f750fd50340a35c7e8820c2e90463597172b"
+      "document_version": 2,
+      "content_hash": "cb27cee491ee69fe3505577bdd292e1cf1a802d79bd4f89820900954bd80cdf1"
     },
     {
       "document_id": "2967",
       "source_url": "https://r-pkg.org/pkg/mcmsupply",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "b56dde3a1387ccd91ff0810bcf1c65115bf14a8c5b0de3fe509924e893028c46"
+      "document_version": 2,
+      "content_hash": "fd8101497d799239fcc8bcec34922820b16a32cd3039a9fedcf890e1494a7726"
     },
     {
       "document_id": "2968",
       "source_url": "https://r-pkg.org/pkg/merTools",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "b5d4ccc4f5b6dad0299dc98327ee7bf26f38fff4610ff8ea86c3704d74f99f47"
+      "document_version": 2,
+      "content_hash": "90d7183ce7746c2a3e6db30558265b78b7e9d11b8170da268d1d87ef9bd9b3ba"
     },
     {
       "document_id": "2971",
       "source_url": "https://r-pkg.org/pkg/mgc",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "48850711a9e0b56739091fa31005b3ff98518d498b9da2a843658ebe49022266"
+      "document_version": 2,
+      "content_hash": "3fec0f52d5c7ca3b69f511e1f51d20fe1bf065e379b7de840375a13365c6c9d4"
     },
     {
       "document_id": "2970",
       "source_url": "https://r-pkg.org/pkg/micemd",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "289244ad82643ac8e18ad19ce94c03c63d9a161f4b6d3736ae2b74dabb194077"
+      "document_version": 2,
+      "content_hash": "46b28a2ce92989a2e8edf72fd94dda8be038aa016939340188511c3ea2d5e3b6"
     },
     {
       "document_id": "2972",
       "source_url": "https://r-pkg.org/pkg/misaem",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "1a4365318117521703936896b7e1f73dff2e4531004604b12fcfcf6ffad4aa53"
+      "document_version": 2,
+      "content_hash": "3559d5696d82f848e85c9b1c4ad2c1a242d009db4d51c1a430b403c82dc35c83"
     },
     {
       "document_id": "2974",
       "source_url": "https://r-pkg.org/pkg/mlVAR",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "90e0373ad27fff157e13e05663ac4b4656151dc810012f53841db8204f367721"
+      "document_version": 2,
+      "content_hash": "007962e852642ec0808cdb3a58b0790b73997436f219f43423afaf81627812f2"
     },
     {
       "document_id": "2973",
       "source_url": "https://r-pkg.org/pkg/mlma",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "562cc8cd2b4f75dee136e93d8f155493f110bf3dedcbcb884e74d8fa848a0016"
+      "document_version": 2,
+      "content_hash": "c4f011a7c945c50c79248b18cbf3db7431c3dfa207b9e1534763c38bf8305957"
     },
     {
       "document_id": "3069",
       "source_url": "https://r-pkg.org/pkg/mlogitBMA",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "2c721097d481f02bfca1bb9a3615a5086e6059be2d67e7284d90c8497d76565c"
+      "document_version": 2,
+      "content_hash": "ca1643db85dfb43fdb487bf4f8b4a90f130dae7dc5f85052eea5f8c6030186da"
     },
     {
       "document_id": "2761",
       "source_url": "https://r-pkg.org/pkg/mockery",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "ad3074a833a07491d5bbcd2ace51f2e933e728dbf71e9a13c2311af495613e57"
+      "document_version": 2,
+      "content_hash": "380c9a6348ad6bef789b0fded954ed24daaaf640e4f57a8f3e545926ba98beba"
     },
     {
       "document_id": "2975",
       "source_url": "https://r-pkg.org/pkg/modnets",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "baf93133b93c14165692906edfdb37e0af523732f9eabae4cb1e45e0b88025e1"
+      "document_version": 2,
+      "content_hash": "30f12e8369ea1313d4809314818220da8d47c284618eb9f8d030593a467155b8"
     },
     {
       "document_id": "2807",
       "source_url": "https://r-pkg.org/pkg/mosaic",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "785635f94c3dc3967f53f2a7c219787d8b1958f2a5dd4ce7f76c2b7f7e017847"
+      "document_version": 2,
+      "content_hash": "53a8d5a08b36f9f8f518f2bcc02b18628d34c6021bef1b9e7a018f40249d5573"
     },
     {
       "document_id": "2976",
       "source_url": "https://r-pkg.org/pkg/mpower",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "c7d1b1f0867a229c73cd88ad62b5677b7a2d6cd3273ad1349aaa17674bce545c"
+      "document_version": 2,
+      "content_hash": "f4826008d28d9ad94aac9da89a8fbd704dc8c209f47bd48cbb9762b4298412a1"
     },
     {
       "document_id": "2977",
       "source_url": "https://r-pkg.org/pkg/mrfDepth",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "ee8e369ef6fe810e441a23597d278953d0e3269b67ad5ca399e67bafb9bbc154"
+      "document_version": 2,
+      "content_hash": "ebaf53cb8e8b110498da992faa6cf55198525afa9153eb48253cb2f811cf710f"
     },
     {
       "document_id": "2749",
       "source_url": "https://r-pkg.org/pkg/multcomp",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "16c088e31854a0d2f0c009c09aba0e4beee15a5eeaf055d509f7a7b46821d733"
+      "document_version": 2,
+      "content_hash": "b792538ec54c8dcc83ee4132c38125fc6e06f3f3e1a2753cb5dbfb5887fd2888"
     },
     {
       "document_id": "2752",
       "source_url": "https://r-pkg.org/pkg/multcompView",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "b9b41644c388dc0e7b6f95b0f7173b98c9c93c891094c92a9be2c993a37f4c29"
+      "document_version": 2,
+      "content_hash": "4da3c6cfcca97189b890ef871a6226f2efe3ab10bf2ae0b947a5ddab5ef4e273"
     },
     {
       "document_id": "2772",
       "source_url": "https://r-pkg.org/pkg/multiRL",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "44ff71e3c22d5b6314474c1722bf728a00212542c1a79ae6c0b6a1ff4b1fbc52"
+      "document_version": 2,
+      "content_hash": "8cdd864232663d4ff58733a30138835ec508b0f8e5817e57f874e00f64d2ea79"
     },
     {
       "document_id": "2980",
       "source_url": "https://r-pkg.org/pkg/multilevelcoda",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "e742bba5f00b72533ee9f57ea2913eaab821758f52c79e12dadcec635e4ffbbd"
+      "document_version": 2,
+      "content_hash": "f721bd7e7e1a87dc217856a18e4d53062c5768a5686e7ce7e9eb8306843172ff"
     },
     {
       "document_id": "3070",
       "source_url": "https://r-pkg.org/pkg/multipol",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "309262997aa636d95830cbcda2ec9793cab27be5736a8cf6685246726621de9c"
+      "document_version": 2,
+      "content_hash": "d8239408f6d1576c133af63151fec45c4694ecad420716fd248ca0d2af4cbda3"
     },
     {
       "document_id": "3107",
       "source_url": "https://r-pkg.org/pkg/multivator",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "4305206e8da0e18aa84a396c7b6ba1dfc1d586c5fd1d0da3c0e165b6abe7e7c7"
+      "document_version": 2,
+      "content_hash": "056353253e733e15ba687764fbe5fc85e0de6d369f00cf3a410a02ddc9f32d2f"
     },
     {
       "document_id": "3071",
       "source_url": "https://r-pkg.org/pkg/mvProbit",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "b5d7d23607ded15cc1b1336801c5fcb3ca7fa6678f41817a3f55dd33495382e8"
+      "document_version": 2,
+      "content_hash": "ce57fabc8c05bcc9a071a2a1808d12d67aea15d585f36be330278415641fa6e3"
     },
     {
       "document_id": "3072",
       "source_url": "https://r-pkg.org/pkg/mvSLOUCH",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "1f8b1c548db414ab2391da999c91d1506e2d7c6842d9dbe334da982c55130cf7"
+      "document_version": 2,
+      "content_hash": "6e11f81d68658815dc0e0db36ed471dd711bfc660f9dea902a3cb70dbbcc3206"
     },
     {
       "document_id": "3074",
       "source_url": "https://r-pkg.org/pkg/mvmesh",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "0a7913be8810170165efef211140d3189b6ebad1e9ec557574a93025a9a5cdab"
+      "document_version": 2,
+      "content_hash": "bc5ff3446e539c1cf0796beb0a3a9f152f29b741d7b1fba20d9d17268faebf04"
     },
     {
       "document_id": "3106",
       "source_url": "https://r-pkg.org/pkg/mvtweedie",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "2cebe4cdb210727887c865cfc78b28b438654a1cf2838e7d25838a6bcc5d532c"
+      "document_version": 2,
+      "content_hash": "ae0f888350ff8adbb117c3a2a877a0e218296b169e2927a02b25b682f4d47f0f"
     },
     {
       "document_id": "3109",
       "source_url": "https://r-pkg.org/pkg/nandb",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "0ea30e977574be5bf37220dfa28562cbfbb3ab09d593cbaf6a891a8a8e1a8a89"
+      "document_version": 2,
+      "content_hash": "2b9cd0540b7c9da56fadca05ce979291ad042d4226bab6fe7c6a7f0357f8cafb"
     },
     {
       "document_id": "2978",
       "source_url": "https://r-pkg.org/pkg/ncdfCF",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "c29db751ca8cd0d6b12974ac59aebce3a60453ce904cf1ff9cbd08a958928dcf"
+      "document_version": 2,
+      "content_hash": "8f4460c034ce4f9eb7a84bd36b0f81819b80ed233c277fcd2cbbdb5fa7ec6188"
     },
     {
       "document_id": "2979",
       "source_url": "https://r-pkg.org/pkg/nerfplus",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "b25f984a3ab978bacfd03670c329565fb8fe48a230d4aaababacca54c69f821d"
+      "document_version": 2,
+      "content_hash": "871522f767243d617fe1763ea0faf1298a1a68900881d152286de1c2eeb5efd5"
     },
     {
       "document_id": "3108",
       "source_url": "https://r-pkg.org/pkg/netify",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "20ce86a5b3eb279b7bba858ee11eba57f1d47ce46bf68a8ef142b9bf74c444b8"
+      "document_version": 2,
+      "content_hash": "c95aaac64ee1068137ca83bfd342a9211662e5c7e0b4efc71ad07c0b8894118a"
     },
     {
       "document_id": "2981",
       "source_url": "https://r-pkg.org/pkg/neurobase",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "fd67be452181304201b5fbad579cf91d4d1e20b1b39bb3c2fa2e7ef5977a0b20"
+      "document_version": 2,
+      "content_hash": "2462b9b393e15a46ca6d8e9c64a0c694d6cab775b8d527ee212d1258555697ae"
     },
     {
       "document_id": "2982",
       "source_url": "https://r-pkg.org/pkg/neuroim",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "513490af52a9962009a700738a69aa53d9c02e32c39caf255e5dff3be8c2310b"
+      "document_version": 2,
+      "content_hash": "956b1a013cf2152387546ffcd3964a6a599f0785dbfa23f8e5620dd686845869"
     },
     {
       "document_id": "2729",
       "source_url": "https://r-pkg.org/pkg/nleqslv",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "177acf92ac4ae977a08951644abd9a137918eb1429901784a6042cfc609bfe19"
+      "document_version": 2,
+      "content_hash": "fcbee3d11a8e219ec78df664606205e026cadede402cb2f4e2a1d6d4ed09e102"
     },
     {
       "document_id": "2983",
       "source_url": "https://r-pkg.org/pkg/nlist",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "0387af3898dd67513655f9f8366abf78ee99e4760f814de6b0aa4fc930b5936e"
+      "document_version": 2,
+      "content_hash": "531732aa1fa20c303ff7c71140c583a1227968318bc4bc2f6f21f6cef8976d56"
     },
     {
       "document_id": "2806",
       "source_url": "https://r-pkg.org/pkg/nlme",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "88fa36b364693fdfde1f57d2704cf8e9758c93e768ea058d7cca2e59baefd420"
+      "document_version": 2,
+      "content_hash": "7218f7894d229340708b15483f6720905a26152fdfa8e1a09482fa8210858932"
     },
     {
       "document_id": "2763",
       "source_url": "https://r-pkg.org/pkg/nnet",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "e3cfb10e1d62d5f97d212139654ae410af914bc0ebd0b63fde116c0db76f9ac4"
+      "document_version": 2,
+      "content_hash": "88f753722f04a0992838392e36c1f1f9ddd1a5134def0a5d0a8e7b6b65823f12"
     },
     {
       "document_id": "2988",
       "source_url": "https://r-pkg.org/pkg/oceanmap",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "dc58842eb1f8f73a63b1bffd4d835ac112cda42002051c5cb588225528222aa1"
+      "document_version": 2,
+      "content_hash": "287f195dbf2a5fb1cf21c0ec3e7de53dfc6b1c98623bdf5786af55047c02fe22"
     },
     {
       "document_id": "2778",
       "source_url": "https://r-pkg.org/pkg/opImputation",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "29dd91398fc1862b6a3b3e3fc281559374039154bea892845c4e9d9ca68bc000"
+      "document_version": 2,
+      "content_hash": "dafdcb795241b77f58ce6ba2cba25c625fcb2dc5eb9687e6814fb1a49f69f342"
     },
     {
       "document_id": "2984",
       "source_url": "https://r-pkg.org/pkg/openCR",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "b99662af9cb9c81d86ed36cb632f6b6744f6af3bb0ac2448c2600038938d276f"
+      "document_version": 2,
+      "content_hash": "9975a1dab51605639fb7907080e6e460cd6fa64dddbef5d3938f3f40e808c398"
     },
     {
       "document_id": "2985",
       "source_url": "https://r-pkg.org/pkg/ordbetareg",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "dae547e95bbb30654bd3ab525f2769737d84c35d4041379d3d7b2acbc9815151"
+      "document_version": 2,
+      "content_hash": "7ea32f566eaa019c8b67c78147468250ab79d666a6e3b64330d74a565171aa5d"
     },
     {
       "document_id": "2986",
       "source_url": "https://r-pkg.org/pkg/origami",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "4d93c1fc6aa1d707d3f20a9b039a5f18adb6a8ce150be655c52053b066aeeabe"
+      "document_version": 2,
+      "content_hash": "28421a9cd13cc984a7bf919fded448cf9a9d80ae6ae865ad24ac2f8bedd0d745"
     },
     {
       "document_id": "2987",
       "source_url": "https://r-pkg.org/pkg/oro.nifti",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "e086249e15d9b49f3d7436083a7077d99126f6e90fa202e7a148ea5931899667"
+      "document_version": 2,
+      "content_hash": "7ada27d1e44cc5997142b445b40e49c80183b445ae4d6927c7e05bfbbc627456"
     },
     {
       "document_id": "3110",
       "source_url": "https://r-pkg.org/pkg/paleomorph",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "2a753eb2607609dd3fed3b2c80219b8610d2b33e0416b9a01a1c6f891666b8dc"
+      "document_version": 2,
+      "content_hash": "0a0f3ee15619ac3fd0a16cf748379559ca04b5ce7f9af0fa89ac68a55e24fa86"
     },
     {
       "document_id": "2989",
       "source_url": "https://r-pkg.org/pkg/patternize",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "ededc1625f3efc7ff14d699627e683d04459a8b414404a7cb108ce7dae958c79"
+      "document_version": 2,
+      "content_hash": "053af3ec79022136894f16098edf0787910f4f5dbd35be1535948d2a5728ad02"
     },
     {
       "document_id": "2990",
       "source_url": "https://r-pkg.org/pkg/pcalg",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "b6516b80491514bf480c3b4d0ae09adc98576020b8a8069f1b6c33cba2381bea"
+      "document_version": 2,
+      "content_hash": "5d9785b878fa78d981c5c6d9167c287c6d082d55ba6d009f5cfacbfbdce608e3"
     },
     {
       "document_id": "2716",
       "source_url": "https://r-pkg.org/pkg/pillar",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "1031f1bcc10f4391a995701197d3f317cc7c16a22af9570118dd0bb567a4be2f"
+      "document_version": 2,
+      "content_hash": "c4684907a2181cdf40664973a52c267f9bca8ec7eda0b389b66cd5452586d0a3"
     },
     {
       "document_id": "3073",
       "source_url": "https://r-pkg.org/pkg/plfm",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "3decd9b3e1ecef45c6718444638cbd8a5827108b38439bf40be09cc14531d358"
+      "document_version": 2,
+      "content_hash": "14677c9615537055bb38be11d2d4300edac8623f2ff107c85ddb18092333f0ac"
     },
     {
       "document_id": "2773",
       "source_url": "https://r-pkg.org/pkg/plotrix",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "1c9a8221e6478ee6be969a4bf3bceacb22c60af973dd8ddaaf42cd47c42f9da5"
+      "document_version": 2,
+      "content_hash": "065904010f6d47d9695ea7fa05838815e9b5b6632ba2f45b0b69e430535a4aaf"
     },
     {
       "document_id": "2802",
       "source_url": "https://r-pkg.org/pkg/plyr",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "9c46ad28c03dd3fef91066f0b6f59f6aa19d6bbe239994f69cbb36ecb6666f71"
+      "document_version": 2,
+      "content_hash": "517fe0f7cbe600567b019a0cdb65c75105d78a2b41386008de1746ce2e37c338"
     },
     {
       "document_id": "2991",
       "source_url": "https://r-pkg.org/pkg/pmlsp",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "615108368304e8bbf8ef4d8f71659a1b1f781c1d64e9eee9c75e474615bb2d80"
+      "document_version": 2,
+      "content_hash": "78b6f76a5e59aeeab0215eb4f22be149177295538b692afbba468ab2e797664a"
     },
     {
       "document_id": "2769",
       "source_url": "https://r-pkg.org/pkg/poems",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "f6c04defb1df62c3750926da7aba6d6b428269eae823f4ab71ed3b42a8ddb2ec"
+      "document_version": 2,
+      "content_hash": "e314ebeb0047fdbcb15658832538bf9b8e29d81d1bae283e7df44286df87b61e"
     },
     {
       "document_id": "2993",
       "source_url": "https://r-pkg.org/pkg/poliscidata",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "02118f6e936f272084365406433fda558c372b2d3ed8b8772013bd532695ea55"
+      "document_version": 2,
+      "content_hash": "fab68241dd33dfbff109e5a52e8336d44d3f6d405198fb8fea404fdbb3bd885f"
     },
     {
       "document_id": "2992",
       "source_url": "https://r-pkg.org/pkg/polykde",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "1b00f41625561829bec272dc6d5260f747c694d67268620d31488fb0a7d47adf"
+      "document_version": 2,
+      "content_hash": "9fbeea122a26c5c5f6398364214de400af311a48ad59165aa587a223c44d49f9"
     },
     {
       "document_id": "2994",
       "source_url": "https://r-pkg.org/pkg/polyqtlR",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "7443971f82724b7d6e2175306e4fa6be22af66d5d95ca3212d91448b21fb8aef"
+      "document_version": 2,
+      "content_hash": "961d6ebf01cfb4bebedc1a95b551285d41061aaff9656c7677e62acb98863108"
     },
     {
       "document_id": "3075",
       "source_url": "https://r-pkg.org/pkg/pop.lion",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "aa3529215f6240c458376c61e526c9eb16df7cac70f1c97f430b2e158317e0ad"
+      "document_version": 2,
+      "content_hash": "399b44591a3f1f7ef69fc00c2102d248c33114a43479e1924e81c954989a4160"
     },
     {
       "document_id": "3076",
       "source_url": "https://r-pkg.org/pkg/pop.wolf",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "e7e184fba84e4a6e3650a74c58f54d9f2e58ca74f0dbe7b1537864cc85ab8324"
+      "document_version": 2,
+      "content_hash": "796ccca2d15da88327bffc0ab37587bcffaee45124eb7d028499a702452105fd"
     },
     {
       "document_id": "3082",
       "source_url": "https://r-pkg.org/pkg/population",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "8ef36db2af319bd4e6c35f953e633b836f2e14bad0f02865bdeb5ce6d45e465a"
+      "document_version": 2,
+      "content_hash": "6c9e4fae98fb4d36aa582cba0c557992ca74b97a76fd644b6bb4b793038216f4"
     },
     {
       "document_id": "2995",
       "source_url": "https://r-pkg.org/pkg/posterior",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "8391a32ec2ae4106f924e98b607896fad3fe9f6b0c1bf80f4111a3a9aad8c8dc"
+      "document_version": 2,
+      "content_hash": "3854677e9d3eafa16443fd376b944a096020ed3c9d802a706bb3b532e1e49a54"
     },
     {
       "document_id": "2996",
       "source_url": "https://r-pkg.org/pkg/postpack",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "411e5aad8d29d1b58e775dc3aa61a0f621dd8946cf8d9f47e8eea90b4d128f2d"
+      "document_version": 2,
+      "content_hash": "73dd01c9be20d55283756792c06ec7fd96f8bfa38cd3ce1fd16ec82b1c3c01bb"
     },
     {
       "document_id": "2819",
       "source_url": "https://r-pkg.org/pkg/pracma",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "54efc2d4db183a0b309371fbf5208bc744847832cb0f5f3da80f0607aba6bded"
+      "document_version": 2,
+      "content_hash": "4401f759a0ae972deb65d3c779a2246a2853969514ab95b96c57b45aeb7333b8"
     },
     {
       "document_id": "2998",
       "source_url": "https://r-pkg.org/pkg/pressuRe",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "c5633b700d4266c2763c232b7a9ffaea1e2d5ff3b614928ad773947ca4bb4abf"
+      "document_version": 2,
+      "content_hash": "31dbc7939951e94ff3bb0c6d92bfabc6f583d869f98a64ee397b5f2e89253cc0"
     },
     {
       "document_id": "2997",
       "source_url": "https://r-pkg.org/pkg/profoc",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "7bbaddcda5ca3e3860eae2fafa7daf17f9f5ddc1e3bfda721e95820b8cad24cd"
+      "document_version": 2,
+      "content_hash": "2fffc855a0a7145acef263bc7ad6596eefc29168ff6269df951298548451811b"
     },
     {
       "document_id": "2999",
       "source_url": "https://r-pkg.org/pkg/projpred",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "21d77965f34b2445abb7c04746de97450bd4a64bc07e6dfa45ba536ad3dbae9e"
+      "document_version": 2,
+      "content_hash": "2fbed4c8342f3e2712a64ecd2aa5f8e7fc789cc6ce2dd988c6386d7bb1c6b0b9"
     },
     {
       "document_id": "3002",
       "source_url": "https://r-pkg.org/pkg/proteus",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "c879094ef13708edbc46d608b5874b241dabe24088b821838216a49b624581ca"
+      "document_version": 2,
+      "content_hash": "a1b97a838b12c26875105f164301f8b32fe86263c44948c65d8391979a9e10c7"
     },
     {
       "document_id": "2784",
       "source_url": "https://r-pkg.org/pkg/purrr",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "201e8b86ede7915ba85e198cadbab6b4f9ab192d5451279f6835974ce1103c36"
+      "document_version": 2,
+      "content_hash": "39a0ebf7051b0ce00f5efcc6019d850b9985cc1cf6aae9446dc056ec73368f93"
     },
     {
       "document_id": "2724",
       "source_url": "https://r-pkg.org/pkg/pycnogrid",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "e45d23117a47737252bbb65f5a2874e6e89121bc52cceda48d671d7453c12f49"
+      "document_version": 2,
+      "content_hash": "54f216276dcdc308354033c195b3beec627bf9d2dbf3b8a66dd03f4afab9fee4"
     },
     {
       "document_id": "3000",
       "source_url": "https://r-pkg.org/pkg/qgraph",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "dcb1c760d2a0d857cc7c41d0a5b46b3fc68c21a39591f396952e25da6d06d637"
+      "document_version": 2,
+      "content_hash": "1e2b15de3585e964d0d5ba2badb1548f4b8bd620c5a7fe307501d8b552d5e6cc"
     },
     {
       "document_id": "2799",
       "source_url": "https://r-pkg.org/pkg/quadprog",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "0775d4e9ed84e905c279277dddeb46bee3034f68de894004f47ed991e84a0a35"
+      "document_version": 2,
+      "content_hash": "42ade2642e9d020ed38a4ab80028bcb16911ff33de97b9804d71d4ea9952252f"
     },
     {
       "document_id": "2764",
       "source_url": "https://r-pkg.org/pkg/quantreg",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "63bae2d16877c7b1a447df87415cc68da517a20ec46e43060bd753861d66ea21"
+      "document_version": 2,
+      "content_hash": "b241f7c579c9b16f368095da9b58b527911e69c7166b7b7626e38a8ba0ada3a0"
     },
     {
       "document_id": "3001",
       "source_url": "https://r-pkg.org/pkg/quantspec",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "7d4b02f319bac14d8c055d536b452067ed7d0e4ce0ee65f35a0f9d9e1f208cca"
+      "document_version": 2,
+      "content_hash": "feadf17311254d09a6b3cc0b4e617c26d25b49c77d8e3c7db282f65169f9c8c2"
     },
     {
       "document_id": "3004",
       "source_url": "https://r-pkg.org/pkg/quest",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "3c91692344eb52ba3bfbf3ab9e4ffbe3a3cfcb85c926363f4526704fae02739d"
+      "document_version": 2,
+      "content_hash": "002d6b38206394b5e0600427bfa0707f03b70e1a48f54608420b219f50f16aa7"
     },
     {
       "document_id": "3003",
       "source_url": "https://r-pkg.org/pkg/r.jive",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "9c843c92754d682c214bbcb7c600e28d4055716777252002b00c4133f51e93d1"
+      "document_version": 2,
+      "content_hash": "1dde262be615bad9905be0c31eaffa2be91bf6506142941cdc05503d9aa9d799"
     },
     {
       "document_id": "2801",
       "source_url": "https://r-pkg.org/pkg/ranger",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "da1821e5ff057c82aba6fb5a5e0f040ea6489fbdace9868dc2a4fc1f46d210eb"
+      "document_version": 2,
+      "content_hash": "40e61ee55dfe2334f461fc1dc72c2a30d58f2d1ea44c2c5b8bd7de739511c911"
     },
     {
       "document_id": "2789",
       "source_url": "https://r-pkg.org/pkg/reactable",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "0042d85d212da2bc4b45d941264fc71a17ef738ac468d50d34dd4be080d7656d"
+      "document_version": 2,
+      "content_hash": "33f16d610ab19defe18e616116a5957ac5b94efd83211d4c2c29a7e58feccc80"
     },
     {
       "document_id": "2791",
       "source_url": "https://r-pkg.org/pkg/readr",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "095107989d0a6cbfaf0f0594af604ace2b1701d5e1df5b1ad27f40a684c440ac"
+      "document_version": 2,
+      "content_hash": "6032641a2af5e9f8d3fd11223d9205c0026ff9b8e490886a95f5d2562547628e"
     },
     {
       "document_id": "3005",
       "source_url": "https://r-pkg.org/pkg/recolorize",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "d1466a6fa7fe703a7cc5239e0c7f3eacc7b9045b2110cde08896c76da0779a5b"
+      "document_version": 2,
+      "content_hash": "6936ddb9a283c399ad38e18d45515fd19b0cce9c9051155c366db46e585999d3"
     },
     {
       "document_id": "2732",
       "source_url": "https://r-pkg.org/pkg/remotes",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "e03286e7ef2e1e09fe2550de9bd60b1c7a6562e33fc3bff53e8e5bc1ab9c5c77"
+      "document_version": 2,
+      "content_hash": "95428be42279f7d524e9a2415230c99555fbbf2e012131e3415fd7f6a76137cd"
     },
     {
       "document_id": "3006",
       "source_url": "https://r-pkg.org/pkg/rerddapXtracto",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "94a7c40fa5d58ad7caf996731183c5b7f1a8fa64cef673ec56e50ea6dcd8e44f"
+      "document_version": 2,
+      "content_hash": "45ed57cb232ccad5849c2fd354930aaabd378f442e3b4300cd1847091fae115a"
     },
     {
       "document_id": "2814",
       "source_url": "https://r-pkg.org/pkg/reshape2",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "56e8f80b8104ee1b67f2bea28b74c86d0529f9a7ffd574331f14a8c1520420cc"
+      "document_version": 2,
+      "content_hash": "8f5731cae592ccd1d766fb5962afe853131e05cc4c47cbdcc583abb6bdb0465d"
     },
     {
       "document_id": "3009",
       "source_url": "https://r-pkg.org/pkg/resourcecode",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "36e50a688274dc1a2281c801ed08e643d9e8b3dc07effc03b10206635d0b92b0"
+      "document_version": 2,
+      "content_hash": "54d2a48623d68bd34596378e386fcccb68fe1c8403328b88dc206a3b0f8597a4"
     },
     {
       "document_id": "3007",
       "source_url": "https://r-pkg.org/pkg/rfPermute",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "36bbd77dd23713d47a0aab466f01da7094253bc8e4da2df886b8a07bac987617"
+      "document_version": 2,
+      "content_hash": "8a4e6e713fa1faf0d4cffcd5a1fd391a03d3260b986a4381c4615b74c2aa0876"
     },
     {
       "document_id": "2709",
       "source_url": "https://r-pkg.org/pkg/rlang",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "19f2359a0ac269159c5d445f2295d2f96ee02b3d7d5d6737126bfe78e002c4ee"
+      "document_version": 2,
+      "content_hash": "515116a04b2f4bcd37f7ade4d1fd100297acf4f62744d25ef3efaf08be7ce06e"
     },
     {
       "document_id": "2717",
       "source_url": "https://r-pkg.org/pkg/rmarkdown",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "969facf61a4e137dba2d1556c7e5deb315d63ea962259d697a7b6bf311e4d404"
+      "document_version": 2,
+      "content_hash": "7da1746872af0aa0151b3a042e57ce690b9de30c6bfe1ada418a2f03e7c2ad77"
     },
     {
       "document_id": "3008",
       "source_url": "https://r-pkg.org/pkg/rofanova",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "7d7c7003aff094b9e23a22b31e9140dbce9b93fb6518b7e451df1bc621929575"
+      "document_version": 2,
+      "content_hash": "96bcb42e3903ed05c7d0c4222ab0e4ea7fa0559b07cadd9d451ae04ae06d595f"
     },
     {
       "document_id": "3111",
       "source_url": "https://r-pkg.org/pkg/rosm",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "8545e63ada330a525b7143f5b9c0a0fad8a1a46ac7ca3b9592d180539fd03ebc"
+      "document_version": 2,
+      "content_hash": "9f6a3f89e5da1761dda3bf1d52167aaf0812a6efb469e9f7f3ff96962919475c"
     },
     {
       "document_id": "2788",
       "source_url": "https://r-pkg.org/pkg/roxyglobals",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "e186558b568200ca85fadbbe5fbbee17108ae62df937ef34c10de5fd7f06dbf6"
+      "document_version": 2,
+      "content_hash": "3aff8875fe277df29090896e3e20856e32c77bf23c06cb6b6e5c5419059ff33d"
     },
     {
       "document_id": "3077",
       "source_url": "https://r-pkg.org/pkg/rpm",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "a96eb459c424097ea86de9cab55a24b84a1f7c5ee0a10679acc0eb8cc8b434a8"
+      "document_version": 2,
+      "content_hash": "3a33889e922e3fec0cdff51058b995f19b99f9ba260fa6f4277f57ee4dd386cb"
     },
     {
       "document_id": "3012",
       "source_url": "https://r-pkg.org/pkg/rrscale",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "c4bead3140a4f8d404910f93cc78916bfdbb55d34e5d0f7cca9ab9587606d6f4"
+      "document_version": 2,
+      "content_hash": "789b93e2fe3729dd062202fd93af26a7a6174fc918cc978194ee6858916697af"
     },
     {
       "document_id": "2759",
       "source_url": "https://r-pkg.org/pkg/rstudioapi",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "72cc984ed92e3daafcb17db712a1a18bfab82a2ad52c3e198c5cb2ab363972ba"
+      "document_version": 2,
+      "content_hash": "7452dfdb92fbe0b9df50f1b040b13233f99ce6e2a18f4ab6df71d0b6fa77b5b9"
     },
     {
       "document_id": "3010",
       "source_url": "https://r-pkg.org/pkg/rtide",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "9b8e9a41c56a1cdc7abcf0f0e3210d1fe4376c42930dd08a3c753b1ff9830d79"
+      "document_version": 2,
+      "content_hash": "009d9573e430f48898522e3bccef822f508b2e42587867785e981f9f12302755"
     },
     {
       "document_id": "3011",
       "source_url": "https://r-pkg.org/pkg/s2dv",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "2dd7a7c91b1d83e3cc0a798634c7abf9c941eb1905adb9f079c2d2b66a70354a"
+      "document_version": 2,
+      "content_hash": "34cc8a5d070c74a8bf6a5f843fe61bd45ba3bcf8fe0dfe2930d1a55c6018a800"
     },
     {
       "document_id": "3015",
       "source_url": "https://r-pkg.org/pkg/salmonMSE",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "96a839d73b647ca8706386979ec1acb95f030450f5f58fe1b8aba7f4cae88f9c"
+      "document_version": 2,
+      "content_hash": "97fec1189ca799a7b8d5eb9b2bd01b42d9a566d5d0d0707c88a68b78e9c39f3a"
     },
     {
       "document_id": "2731",
       "source_url": "https://r-pkg.org/pkg/scales",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "d0b6434de5e8e951b4bf13946784b0359628b31ae595edd50121a6ccbd6b3866"
+      "document_version": 2,
+      "content_hash": "be2beb5f0bd44eace44a304166c2d165c4d95e894f105181ce64ef976ced14ff"
     },
     {
       "document_id": "3013",
       "source_url": "https://r-pkg.org/pkg/scpi",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "b3a9c0823172ea8daa05b24426c782067ac004956d5f3bed952b676bf68b65bb"
+      "document_version": 2,
+      "content_hash": "605a7a6cc4884e0778cf8a8a7e6f59037a46fd2df90f3e2200ee89e6f06377f8"
     },
     {
       "document_id": "3014",
       "source_url": "https://r-pkg.org/pkg/sdmTMB",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "624589f8942eb9e33ca928046f682ad88a742c11d3b58fccebf12eeaf9d0b9e9"
+      "document_version": 2,
+      "content_hash": "b7eba38a94a1480c7e27ed2efd92c0c7ada4b12b12a4056a50efc062e267bd05"
     },
     {
       "document_id": "3016",
       "source_url": "https://r-pkg.org/pkg/secr",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "fc08ae11a075cf9de8001fd36a97fe21aaa83b1769373fdaee76d56badbb294c"
+      "document_version": 2,
+      "content_hash": "914f748d5df85e40895811a4827f2779e42818be8251fada69cd7a1e98586390"
     },
     {
       "document_id": "3018",
       "source_url": "https://r-pkg.org/pkg/secrdesign",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "748e8b23421c2386438879edaf2142d1d86dd382c2efbd43fa4881aa60357f66"
+      "document_version": 2,
+      "content_hash": "9ece3d674988821fa3b807e9f45614c4895602e072af1a23fb9304594952fe18"
     },
     {
       "document_id": "2735",
       "source_url": "https://r-pkg.org/pkg/sensitivity2x2xk",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "d15232f83b4eca169396644fda3b066c9fd653adbb53ba38784a869dbd0f8e14"
+      "document_version": 2,
+      "content_hash": "df782ff39eea5ad47258634af60a686ebe669128f5cd68ae7d8627717dd8642c"
     },
     {
       "document_id": "2736",
       "source_url": "https://r-pkg.org/pkg/sensitivitymv",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "092738aebc45396dff883f631d12b816ec58a0d4c0638e4c75467933312ad812"
+      "document_version": 2,
+      "content_hash": "428325609c0d53db34cd2e2b2644a46acda0575b8e0d33b4b10ed7fc62d95e69"
     },
     {
       "document_id": "2718",
       "source_url": "https://r-pkg.org/pkg/sf",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "a4cd9622990e20ceafe19e631f7b4dcdcf34fb9c3fc53167c57b57ff73952b9f"
+      "document_version": 2,
+      "content_hash": "0b52974323052cd34be87104b8c336d0f2fb060bebe222b51a6a553a37e9d719"
     },
     {
       "document_id": "3017",
       "source_url": "https://r-pkg.org/pkg/sharp",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "1b66ef1f5b2a1bd9f3118384a0a7a8da0dc63673ad5258b8286559ac8e5d80bf"
+      "document_version": 2,
+      "content_hash": "ecc52b2eedc70a760cbdcd53de6ab4df6f8f6a862fa9e7dd2d89df0a8687d216"
     },
     {
       "document_id": "2739",
       "source_url": "https://r-pkg.org/pkg/shiny",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "19490561f4c5bc5ac83de6861648e62123889df55cce9a774a2a55b997f4956d"
+      "document_version": 2,
+      "content_hash": "57710aab3d3075e2d33a4fab5122039b1a98fdb56e87bd7ffb266fbb7754e2b0"
     },
     {
       "document_id": "3019",
       "source_url": "https://r-pkg.org/pkg/sjSDM",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "dc3125c8691ac8c15f6493fd626df27230d3f7aaa69a3e408c413e35c2eef2eb"
+      "document_version": 2,
+      "content_hash": "e9fdcb4a750bfa14ad30e4fe2345537a3f4eb77e23247d61cc6bfec65df50ace"
     },
     {
       "document_id": "3021",
       "source_url": "https://r-pkg.org/pkg/skiftiTools",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "4483db45e1bed90a9cbf6525ae96926ca9c230a509e920220eb5bc91b7894016"
+      "document_version": 2,
+      "content_hash": "4134f48598d9a7fc04d25c3290ef92bfe64381e399c55cd0bbbd82dd8adff78d"
     },
     {
       "document_id": "3020",
       "source_url": "https://r-pkg.org/pkg/smacpod",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "04dfdbca6aa99b971f375ded4954dc3cdb87ca11148d33328606d4f56a8f3358"
+      "document_version": 2,
+      "content_hash": "409ca21499e12322e01a2ab0d34a409ef485fe45a0fd005ef9a39955ca0bde76"
     },
     {
       "document_id": "3024",
       "source_url": "https://r-pkg.org/pkg/smcfcs",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "86c6c1f975c8bc673de2cdd8ab16f5be9d8f2ba097194bf2bfd5ae682f7f82bd"
+      "document_version": 2,
+      "content_hash": "fd586956e14d237e66f98e6ff6ccce913a0ca9d80edde3a7fcfcbc5b75d4b48c"
     },
     {
       "document_id": "3078",
       "source_url": "https://r-pkg.org/pkg/smfsb",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "296954237eb3c68e2a6637675f869629783cc0c1da1f11813e8f4bef25dbbd9a"
+      "document_version": 2,
+      "content_hash": "579f4bb31dc597a0a751313bdb0fc548519edb0fb4f5b9797adaf0d079943d7f"
     },
     {
       "document_id": "3022",
       "source_url": "https://r-pkg.org/pkg/snfa",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "26ceb55b46a5655ab6b80a1f42e7fd238116e2934ceeea5ea803489c46299a24"
+      "document_version": 2,
+      "content_hash": "2387cde233a355e599d24fa940842f5698bf9c4d03c6db8c3096580645bf90d4"
     },
     {
       "document_id": "3023",
       "source_url": "https://r-pkg.org/pkg/spAbundance",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "35af3a70d87cb394b994820bcdb416843bddc82c210b5479a3fa57808a77a503"
+      "document_version": 2,
+      "content_hash": "13e4ff52f5dad34a27fd1846ff5357f5eab33644df2be1dd5982e0205a6bca8b"
     },
     {
       "document_id": "3112",
       "source_url": "https://r-pkg.org/pkg/spBPS",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "53ed2df88e5fc8932c4571c76d21db716afaa1ece68e971675c119267422d6e5"
+      "document_version": 2,
+      "content_hash": "658927099250c50c4cd9a1723ed0e0b7481e4d074854635dc4cf893a1a67de8d"
     },
     {
       "document_id": "3027",
       "source_url": "https://r-pkg.org/pkg/spFFBS",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "9914723892a17133b7905cd79d95c9f6bd82e872efe9e929685e54ed074389f1"
+      "document_version": 2,
+      "content_hash": "a5d38ed21889e4ccdcf5a09a108364f176499f9185fccbacbbc0f071bb52e70e"
     },
     {
       "document_id": "3025",
       "source_url": "https://r-pkg.org/pkg/spNetwork",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "966a804c88440ba723fd4cbfb38651f3b1ce80653f5a8578a094c49273feaef0"
+      "document_version": 2,
+      "content_hash": "77f91f421eb5649b20fe351c29336c0423a73aff7df863eb54706ebce587c208"
     },
     {
       "document_id": "3026",
       "source_url": "https://r-pkg.org/pkg/spOccupancy",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "7c601c3731bd416ffa7ba2d3116fe1cd99705c45b64a679bc23a684148d7cd85"
+      "document_version": 2,
+      "content_hash": "312b5a0b208da33ae4b9a74b4e2c2de357d994e14732d114387aa80aa8bb0d2c"
     },
     {
       "document_id": "3028",
       "source_url": "https://r-pkg.org/pkg/spagmix",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "578184b61d40ba60519bc38ccc9fff596a6e29e311f5a0766c2bfbbef6651dcd"
+      "document_version": 2,
+      "content_hash": "09338a54ea9f14ad5e39c2ecc0417a6f89c7ffb3274a649072858cd24fc23a6e"
     },
     {
       "document_id": "3029",
       "source_url": "https://r-pkg.org/pkg/spant",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "0649b0235075ab6084df27658f2aefd640676e30eee8fa8657f2f26897bef0f0"
+      "document_version": 2,
+      "content_hash": "0fa442a2b66e1fbabec589b813236aab1aa212196e60efe2ae3e8d7924de84bb"
     },
     {
       "document_id": "3030",
       "source_url": "https://r-pkg.org/pkg/spatPomp",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "15e2c0c51b3a18ce56040f13efc0691237e85229c2b0f50edd34fca31064e419"
+      "document_version": 2,
+      "content_hash": "0ce7259e95e7c6dce0c5f1ec77b4f4e17cf164ac037a16788dead3f13f423655"
     },
     {
       "document_id": "3032",
       "source_url": "https://r-pkg.org/pkg/spatstat.explore",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "8ece79aa35d1838a90700e2c3233f28b5a4fd3d5ac42b8ce170d16c41a5e02b6"
+      "document_version": 2,
+      "content_hash": "599c7877936161b0c8533f423ba8e47cd49e949ad6c994f29cb73118801b27e9"
     },
     {
       "document_id": "3031",
       "source_url": "https://r-pkg.org/pkg/spatstat.model",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "066b21fdb1609144b93225eb55cf5fb16156ff1a6f00272ea0e9f7e9920b302d"
+      "document_version": 2,
+      "content_hash": "c8cf131906a9df2c68c1bdff232fae0b3377b2ad7ae024c1f61bd3c1f8d20685"
     },
     {
       "document_id": "3079",
       "source_url": "https://r-pkg.org/pkg/spatstat.sparse",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "7fb712880e51e03a101b9dec4faa64ad9fbbda6e5da6ad5e7934b5622895cbb0"
+      "document_version": 2,
+      "content_hash": "62d3e8a03fd59be81fc2faa88b2b2df7a6fc77601be7fa56634555b5ea9cead3"
     },
     {
       "document_id": "3114",
       "source_url": "https://r-pkg.org/pkg/specieschrom",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "504f5ef2ece214ad30985057aba1548f969cd92c97ff371f6798c652d7d3889b"
+      "document_version": 2,
+      "content_hash": "1ffa1e63b3f6020c1715226ee75b9a8b4457f4f5e2bcbc7ae0d329eae8fdc0cb"
     },
     {
       "document_id": "3117",
       "source_url": "https://r-pkg.org/pkg/speechbr",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "2c15ca23916192d67a8a5e968d4fddde430d55763e9bd9e020a5540cffc5047f"
+      "document_version": 2,
+      "content_hash": "672623f6cabb2c2ddcdec16d5681ebbd1b2db6cab934ac4c21ab787c412d47ec"
     },
     {
       "document_id": "3037",
       "source_url": "https://r-pkg.org/pkg/spinner",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "2cf03f26265cdc06c347b5051cf3735dd929859d5f0c2281fa5bb980c8da4f24"
+      "document_version": 2,
+      "content_hash": "2a355a72e8b8223b4b05a5036b8760dc7a10fac5e6a7f845f4f5c06f13fae8b2"
     },
     {
       "document_id": "3080",
       "source_url": "https://r-pkg.org/pkg/stars",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "30543fa48c62ef09db0a3e1d0ca52ab38c5a79e746186a7b700de374d0630862"
+      "document_version": 2,
+      "content_hash": "7284d8f44091496bb42c63e18e40968ea38010f7f90b089fb3c8cf9eefe6cd68"
     },
     {
       "document_id": "3113",
       "source_url": "https://r-pkg.org/pkg/starsTileServer",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "f9caae46da664b2e8929972c71563ad0a87f8a13bd0e7d794720cd29f1b5e0a8"
+      "document_version": 2,
+      "content_hash": "e4aef86f5f0896e5e099529b04c4656555822e4483d9d9493c8af85a7cb3f6d3"
     },
     {
       "document_id": "3033",
       "source_url": "https://r-pkg.org/pkg/startR",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "1404f3122da2ab894b1286f02457b76c2a51eb4e9fff99d6699f6940f1eef40f"
+      "document_version": 2,
+      "content_hash": "e1e713e92b0533298d9ab5bd55ae678960ebd75ead4c81d4def574e499d70f32"
     },
     {
       "document_id": "2820",
       "source_url": "https://r-pkg.org/pkg/statmod",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "5892874a4304900279d0766e94854c1618fa08e3f6a9ffe750bd9dae014a6e08"
+      "document_version": 2,
+      "content_hash": "7d4d8cec5b02b94e7b1c048c035183b78b8369f7a86ca12c17da9d32ee387f99"
     },
     {
       "document_id": "3034",
       "source_url": "https://r-pkg.org/pkg/stfit",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "f9853cd24a0aa14020723963f2a5db5f45c49856d8b845b9e19ece5f403cc04c"
+      "document_version": 2,
+      "content_hash": "4c258809192d849203fa7f57c07077b484c5b10269b59cb6b3f8d6e64da71130"
     },
     {
       "document_id": "3035",
       "source_url": "https://r-pkg.org/pkg/str2str",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "5d25f41b4ad34e2eb88360fa883f16251c92d3624388152ed90ee23d455b1479"
+      "document_version": 2,
+      "content_hash": "7cc4f27c8487694c30fef233e4e2a94c8e009201d5473b68a7dedad5f20aeb90"
     },
     {
       "document_id": "3036",
       "source_url": "https://r-pkg.org/pkg/stratastats",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "e0f2eec0a331247982f29a704a2bfd1f9eb87d22174fe99f471e215c3fa8d163"
+      "document_version": 2,
+      "content_hash": "aa20409f5b4c4777f8fdd4fa68a3b99fc14d2490ba5d69614ca2b2cd0a1fc09e"
     },
     {
       "document_id": "3118",
       "source_url": "https://r-pkg.org/pkg/stringi",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "169d07f5f3aec465cba5c5c2a5192b485c7381049c9fc9e2f7ad6db2ca93ce8b"
+      "document_version": 2,
+      "content_hash": "bd7c0336cff4d049ec5793a5772c69363b274f74e93e541565cbd2703fdc1730"
     },
     {
       "document_id": "2750",
       "source_url": "https://r-pkg.org/pkg/stringr",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "53dbad53b88c525486ead44ffcec3854ef31487b5e6b4eb158e2baeab7538ac1"
+      "document_version": 2,
+      "content_hash": "9a68617439239a353ef26cfbd7fb5ee9296d3fc6f80f113eba6e87da5ebf59a4"
     },
     {
       "document_id": "2818",
       "source_url": "https://r-pkg.org/pkg/survival",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "988d886af030a732aac04abb6f1944d3d2422e21cc27db177b103017dead25db"
+      "document_version": 2,
+      "content_hash": "db112033b9d22984082a2b9160fa8d8b43d17c5e66e40e86b23f3d7445f065ed"
     },
     {
       "document_id": "3042",
       "source_url": "https://r-pkg.org/pkg/swfscMisc",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "74046bd37d94b7d0ca21043fe683edd30272b6cc03d181e597343fc444838a77"
+      "document_version": 2,
+      "content_hash": "ad3bfec3375b53fc09fe8441ba6e8716af93fce6c65e9b467ce581c2a19df8fb"
     },
     {
       "document_id": "3038",
       "source_url": "https://r-pkg.org/pkg/targeted",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "10594bbdbf0196e7d2104679fae1ebf35f9028a370aad637f65f17e071b7f3d6"
+      "document_version": 2,
+      "content_hash": "ff59cf967a0ba4a3520bcc684263d8ee2e93a0fbc20a2c5dc90ec27e5d3d1fb6"
     },
     {
       "document_id": "3039",
       "source_url": "https://r-pkg.org/pkg/telescope",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "07d42612b12097b8ba7605519e214b94fa1923525aa1907f39ad4373fb30c89c"
+      "document_version": 2,
+      "content_hash": "664b501cba87f71a8c7f9ab8c938c63038773c2e3df5254cf65ba7f9a5906504"
     },
     {
       "document_id": "3040",
       "source_url": "https://r-pkg.org/pkg/templateICAr",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "104bd14e79ab4a40283274fe4d799937d4164ad8876a9816757967df2f6a7a03"
+      "document_version": 2,
+      "content_hash": "43537080afbe858460cb5ac0c766932d581c9e85f6f08d2bf9f57429b1a6639b"
     },
     {
       "document_id": "3041",
       "source_url": "https://r-pkg.org/pkg/tensorBSS",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "ee396bdf8ab15345f2a498da9557a8eb51edb91d37670e840023b9990a7567b8"
+      "document_version": 2,
+      "content_hash": "27d824c643700215631449990eddf783215a3ac32663e278cf5064a679f7db6f"
     },
     {
       "document_id": "3049",
       "source_url": "https://r-pkg.org/pkg/tensorTS",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "f7f5106438501791a07575cf2f4cb84055755a96b4dfd53aa55dd2369d80aa4a"
+      "document_version": 2,
+      "content_hash": "182f0f6968c65a562b374304dcaa38a7f6794b3f8c521af5e13555573c9e9cd7"
     },
     {
       "document_id": "2719",
       "source_url": "https://r-pkg.org/pkg/terra",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "d8a878b16d78723fc74f3ff6db9be3c5baf553b90a3505acacf758bcac28f470"
+      "document_version": 2,
+      "content_hash": "8b5d63ed1a9ee2348f4205316ba524c2c4550904f9518585c9702115d9e0316a"
     },
     {
       "document_id": "2721",
       "source_url": "https://r-pkg.org/pkg/testthat",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "080c14fefdd1860ea819e419128ab5a8b21eebf35c792b03232560f0829bc70b"
+      "document_version": 2,
+      "content_hash": "f564c28edac26dd5439d38c63536e970a5a153f48ffb0cb0216136421eb90a54"
     },
     {
       "document_id": "3043",
       "source_url": "https://r-pkg.org/pkg/tetragon",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "6007f70a3a79eed876e486c0181e3236ac2e5c001d2fe49f7784eed35506b609"
+      "document_version": 2,
+      "content_hash": "3604bf6dc682a8b7643af52e9aec3d68c3e756127ab2547bfe0acab04aec6941"
     },
     {
       "document_id": "3115",
       "source_url": "https://r-pkg.org/pkg/tfhub",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "b79bfb0eb0f96d6f7346c017e4a822344bcb6d9b172082bd672c2d20589065ad"
+      "document_version": 2,
+      "content_hash": "40cefcc58b244e6da660ef9dcef5224050514e48e74c1cf97f0fe87351a63634"
     },
     {
       "document_id": "2720",
       "source_url": "https://r-pkg.org/pkg/tibble",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "2dd2c59927bf3464eb17f491cbbf71277d16e03314f83cda12b95a9a8511560d"
+      "document_version": 2,
+      "content_hash": "a0f97059b72b31eb8997e01328e0723c021ba1f0a31a6d0b310d92d432921b86"
     },
     {
       "document_id": "2723",
       "source_url": "https://r-pkg.org/pkg/tidyr",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "e314a4ea27ced77ea19ebe022373600d3d3e8be04eb826a6a10a525f0ea3bc09"
+      "document_version": 2,
+      "content_hash": "305e40a60007a53f3ef58c374ccd61e9c23c616e263787d0340cb64d03863a91"
     },
     {
       "document_id": "2815",
       "source_url": "https://r-pkg.org/pkg/tidytext",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "4c3148a5d27236724edbebb26f8c9d09998385297ca42843d10bcbfc9e4f5009"
+      "document_version": 2,
+      "content_hash": "3826b2d439b67d1fc77f241500a640b395d6b7805df5d9c3a16dcabb1f5768ee"
     },
     {
       "document_id": "3044",
       "source_url": "https://r-pkg.org/pkg/tinyVAST",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "8e8a238138e17b072f3030d18e9d7ee176ec702a01841513f485ccafeb8e5d37"
+      "document_version": 2,
+      "content_hash": "7ee0bb6efa77aab23a5890ba3eff1deec1bfda57333f48cde9ed5f71865b3592"
     },
     {
       "document_id": "2798",
       "source_url": "https://r-pkg.org/pkg/tinytest",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "ffc6489b52902ab735f5160e0c44bde9105a4a9a6c99e8b6c41d6276cd0d7245"
+      "document_version": 2,
+      "content_hash": "99da1627e34fb873b7e9fc479fb3e249e9d5c87a4aaae184c065de681905f214"
     },
     {
       "document_id": "3045",
       "source_url": "https://r-pkg.org/pkg/torchvision",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "f8740da397ba1bab93fc206f7de79f9716b3500c17342b045fef095f471aa25f"
+      "document_version": 2,
+      "content_hash": "3aa896d1f2c52f79c370568e90a815ac09e24615d504568976db2c4606f6c550"
     },
     {
       "document_id": "2823",
       "source_url": "https://r-pkg.org/pkg/tramvs",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "ca7dd6a4a1a6e4e7ee64b05718b29ec8e039d9d6b5e6d7eefb043238b4280bee"
+      "document_version": 2,
+      "content_hash": "a20df1efa6ac8c022539730bd8a06f1be521731d0daebacc23de05381ecc4e10"
     },
     {
       "document_id": "3046",
       "source_url": "https://r-pkg.org/pkg/treeclim",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "a62ad077cfd04c1f40c4a8341ccb8b9cf86dde409460aedbcd99fa0b38b9b928"
+      "document_version": 2,
+      "content_hash": "640cbedda01e7f9bf8b26484a27854cbc4716ef2ab28b9cdfe18121151ceb4af"
     },
     {
       "document_id": "3047",
       "source_url": "https://r-pkg.org/pkg/tsgc",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "04b126735a4c5de428fcdc5eda274578017a26b2dd7168cead3a93c2163e7d1a"
+      "document_version": 2,
+      "content_hash": "62f08f9d7415c58c183174f705edfc2033a418323e462d8f61302697eeab008f"
     },
     {
       "document_id": "3048",
       "source_url": "https://r-pkg.org/pkg/tsmarch",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "0bcc87414b19c9c5b9bea5a38c4a0639b94af89a77a8197edecaa8e1680ec936"
+      "document_version": 2,
+      "content_hash": "cf5ace2e263f0179ec2fb4d7a1b71820c092b3d39b78c30e25e6afa02f57fb69"
     },
     {
       "document_id": "3051",
       "source_url": "https://r-pkg.org/pkg/twig",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "d6f37ffbff4c0890f818f302c7a3a3ce684a6ffa10a430d776b6ad6857407d9b"
+      "document_version": 2,
+      "content_hash": "ee764fa1d794e61b5c890fa0378edffefd0ee4e08ce4f0aa62d55a9d61b1ead8"
     },
     {
       "document_id": "3050",
       "source_url": "https://r-pkg.org/pkg/unfold",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "25fe83c6d0d571f6885b2c0540c92c9d3762944b9a0399b7ae2f6c58fad922e7"
+      "document_version": 2,
+      "content_hash": "40d9dfcc83450a26fafdf17eae196d206122d932980e502e0fb31e12f901ef5d"
     },
     {
       "document_id": "3055",
       "source_url": "https://r-pkg.org/pkg/uniformly",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "2df912117bd7ba0848f023faf9c52772d68b38238b940ae979c64da0fbb69ffc"
+      "document_version": 2,
+      "content_hash": "942c59f946f464e53e9a5db031272c6a89a44726e40d72b1d95f7989cf8b556c"
     },
     {
       "document_id": "2711",
       "source_url": "https://r-pkg.org/pkg/units",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "3386c4b2fbe9b7d180accfebd116b47f5b4246bdea68d7920b1d09b0dcd51a27"
+      "document_version": 2,
+      "content_hash": "83c2c80e3e4da86b6ed620ef80272629f9eb7c3ef25ddea79ee065bc6af1a280"
     },
     {
       "document_id": "2790",
       "source_url": "https://r-pkg.org/pkg/usethis",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "93645c71d528a00c0e25d8a0c9d7b3d42cbbbdb916f6eb6d08ec7a85fda2eeb3"
+      "document_version": 2,
+      "content_hash": "617eb0a2a22eabbf85b580162136fc6817335bda37d49dd7c82e375491396b81"
     },
     {
       "document_id": "2758",
       "source_url": "https://r-pkg.org/pkg/uuid",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "2b39d611653f566dcf971cb7703cfe5a322a04ad4ff211b547abd22c910841f5"
+      "document_version": 2,
+      "content_hash": "b5ffff69bfdb0234bb5128ca0aa64d5d5ba384b2bfd61a0dbc454bbb63943fff"
     },
     {
       "document_id": "2812",
       "source_url": "https://r-pkg.org/pkg/vcd",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "c0050d95352c59da8b9dd1d114b9645a28c58f7d43f997940d36caf34c3533cb"
+      "document_version": 2,
+      "content_hash": "154fda74359131bc3a822b80900808dea7a724e452ce05c0ab015696ef9f86ca"
     },
     {
       "document_id": "2710",
       "source_url": "https://r-pkg.org/pkg/vctrs",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "d91d2000d8516e4376d82ecc87fb03395ab484c754969acc3ff6ab2e1773d959"
+      "document_version": 2,
+      "content_hash": "a9f6e71987c63c54ddd4a094bc82e8927c4ecf9574cec4f611efcba72d93bdb6"
     },
     {
       "document_id": "2753",
       "source_url": "https://r-pkg.org/pkg/vegan",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "ebff2435f78e823c50f59437e9723a71d25034fce5c5ceea248d8274673c26da"
+      "document_version": 2,
+      "content_hash": "382e6cb592961c227f44bf499f664a7da5a5848412162cfe8a1c1266196de618"
     },
     {
       "document_id": "3052",
       "source_url": "https://r-pkg.org/pkg/viewpoly",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "7964a997ad3798520189271b350e4b845505eb8c3522996d8f2d196e22f2b396"
+      "document_version": 2,
+      "content_hash": "fd7b7bfadaa742434acfe15a105ef2c6add231af52f0dc449b45b65d4537b5ac"
     },
     {
       "document_id": "3053",
       "source_url": "https://r-pkg.org/pkg/wavScalogram",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "64d7b35c716ffe1577ca41d4e0925ea6b5c636123f45068554e2e9706a1b1e5d"
+      "document_version": 2,
+      "content_hash": "7b41af1344de98b6ba4eae1ea38a050cbe0687893312ca64509c9ed730b24297"
     },
     {
       "document_id": "3054",
       "source_url": "https://r-pkg.org/pkg/webSDM",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "95ed4fbe1bf9d56b8a118fa89712619ca9c5adc186554ba95db7f966a49f6e2a"
+      "document_version": 2,
+      "content_hash": "b43c966a649b67701e1b254a81f9939f63540981fd43183b01f4da08a517172c"
     },
     {
       "document_id": "2737",
       "source_url": "https://r-pkg.org/pkg/weightedRank",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "44ddf759f643a1b51786187e1a485837d1f9ae04ae1cd4f9c1daa1d0b88f357e"
+      "document_version": 2,
+      "content_hash": "3894a3d904fb4ff8d587ec1c513ba54b710c3a3f5e90f7b16c17b289b613c6b4"
     },
     {
       "document_id": "2722",
       "source_url": "https://r-pkg.org/pkg/withr",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "3bc9602962685e7889a982e181056f4ca771ebdfc9c41e00f9a5b1f920e68630"
+      "document_version": 2,
+      "content_hash": "9b9777f5aad228cda9bf6044b32643a859d9c1638eab3dd8aeb63b1b2aedc63d"
     },
     {
       "document_id": "2712",
       "source_url": "https://r-pkg.org/pkg/wk",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "01d20fc2a56e457f1ab35cabadb035ccfb31f5ad10b184e31568be9c5fd83f0a"
+      "document_version": 2,
+      "content_hash": "e0a1b7b02244a709d4291ff965c76e985128c62104bea88f0f40245f05a97f0b"
     },
     {
       "document_id": "3057",
       "source_url": "https://r-pkg.org/pkg/xLLiM",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "7d762b0fcbb3908fa129ca8def150e0439bee614a45d7437f4fb154ca401d202"
+      "document_version": 2,
+      "content_hash": "77ad2d9da5bdf50d0522800e6aed79c72f95d119ddf82486fe359f579cf200e2"
     },
     {
       "document_id": "2738",
       "source_url": "https://r-pkg.org/pkg/xtable",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "c64cf7a26db383b720e6eeeb866785bf2e0ee4eade9e81f5ba66a6f671a4cd0c"
+      "document_version": 2,
+      "content_hash": "9cec18191e77e7e454d3bb7140967dce2fc3af1cc8bd21eb8af9c19c8676f7e0"
     },
     {
       "document_id": "2756",
       "source_url": "https://r-pkg.org/pkg/yaml",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "8d7d1075824769d234cee7e276b7bea036d84d65d427ea5e7e608021209b08ab"
+      "document_version": 2,
+      "content_hash": "4bcad5ea882b0ec148f35e648a3f08b9c79743183b888563a76990e80f464fb7"
     },
     {
       "document_id": "3081",
       "source_url": "https://r-pkg.org/pkg/zoib",
       "site": "metacran",
-      "document_version": 1,
-      "content_hash": "5d988e161cc27fa6d0ff5d6ba8c90dff4dde8093a9d21b85bd571c3129773578"
+      "document_version": 2,
+      "content_hash": "2b23fe0f417b43f2d6bc755b6f6029108b5b92fc11a1134649e9f2afc2d03b61"
     },
     {
       "document_id": "2430",
@@ -6043,5 +6043,6 @@
       "document_version": 1,
       "content_hash": "bc60a995d837ca2de06e4d8f893d4a8d66a8e8a763b3081143480cdc8bf33581"
     }
-  ]
+  ],
+  "previous_revision": "phase2-2026-12-11-v1"
 }

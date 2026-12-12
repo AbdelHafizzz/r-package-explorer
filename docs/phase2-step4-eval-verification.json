@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "corpus_revision": "phase2-2026-12-12-v2",
+  "category_counts": {
+    "single_fact": 10,
+    "multi_source": 6,
+    "multi_hop": 8,
+    "listing": 2,
+    "unanswerable": 4
+  },
+  "eligible_documents": 860,
+  "support_documents": 24,
+  "verified_quotes": 49,
+  "full_corpus_checks": true,
+  "note": "Checks provenance/structure/census/search reproducibility, not answer quality metrics or a human review."
+}

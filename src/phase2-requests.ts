@@ -1,4 +1,5 @@
 import { randomUUID } from "node:crypto";
+import type { PoolClient } from "pg";
 import { boss, pool, transaction } from "./store.ts";
 import { hashModelInput } from "./model-provider.ts";
 import { modelConfiguration, validateModelRequest, type Phase2RequestKind } from "./phase2-jobs.ts";
@@ -19,24 +20,37 @@ export async function enqueueModelRequest(input: {
       if (!document || !document.hash) throw new Error("No current document available for indexing");
       Object.assign(payload, { _documentVersion: document.version, _documentHash: document.hash });
     }
-    const idempotencyKey = hashModelInput({ kind: input.kind, identity: input.cacheIdentity, payload });
-    // Serialize matching submissions, including the first insert where no row exists yet.
-    await client.query("SELECT pg_advisory_xact_lock(hashtextextended($1,0))", [idempotencyKey]);
-    const existing = await client.query<{ id: string; status: string }>(
-      "SELECT id,status FROM phase2_requests WHERE idempotency_key=$1 FOR UPDATE", [idempotencyKey]);
-    if (existing.rowCount) {
-      await client.query("UPDATE phase2_requests SET cache_hits=cache_hits+1 WHERE id=$1", [existing.rows[0].id]);
-      return { id: existing.rows[0].id, status: existing.rows[0].status, deduplicated: true };
-    }
-    const id = randomUUID();
-    await client.query(`INSERT INTO phase2_requests(id,kind,payload,idempotency_key)
-      VALUES($1,$2,$3,$4)`, [id, input.kind, JSON.stringify(payload), idempotencyKey]);
-    await boss.send(queueName, { requestId: id }, {
-      id,
-      db: { executeSql: (query, values) => client.query(query, values) }
-    });
-    return { id, status: "queued", deduplicated: false };
+    return enqueueInTransaction(client, input.kind, payload, input.cacheIdentity);
   });
+}
+
+export async function enqueueInTransaction(client: PoolClient, kind: Phase2RequestKind,
+  payload: Record<string, unknown>, identity: Record<string, unknown>, retryFailed = false) {
+  validateModelRequest(kind, payload);
+  const idempotencyKey = hashModelInput({ kind, identity, payload });
+  // Serialize matching submissions, including the first insert where no row exists yet.
+  await client.query("SELECT pg_advisory_xact_lock(hashtextextended($1,0))", [idempotencyKey]);
+  const existing = await client.query<{ id: string; status: string; result: {stage?: string} | null }>(
+    "SELECT id,status,result FROM phase2_requests WHERE idempotency_key=$1 FOR UPDATE", [idempotencyKey]);
+  if (existing.rowCount) {
+    if (retryFailed && (existing.rows[0].status === "failed" || existing.rows[0].result?.stage === "superseded")) {
+      await client.query("UPDATE phase2_requests SET status='queued',result=NULL,error=NULL,finished_at=NULL WHERE id=$1", [existing.rows[0].id]);
+      await boss.send(queueName, { requestId: existing.rows[0].id }, {
+        db: { executeSql: (query, values) => client.query(query, values) }
+      });
+      return { id: existing.rows[0].id, status: "queued", deduplicated: false };
+    }
+    await client.query("UPDATE phase2_requests SET cache_hits=cache_hits+1 WHERE id=$1", [existing.rows[0].id]);
+    return { id: existing.rows[0].id, status: existing.rows[0].status, deduplicated: true };
+  }
+  const id = randomUUID();
+  await client.query(`INSERT INTO phase2_requests(id,kind,payload,idempotency_key)
+    VALUES($1,$2,$3,$4)`, [id, kind, JSON.stringify(payload), idempotencyKey]);
+  await boss.send(queueName, { requestId: id }, {
+    id,
+    db: { executeSql: (query, values) => client.query(query, values) }
+  });
+  return { id, status: "queued", deduplicated: false };
 }
 
 export async function getModelRequest(id: string) {

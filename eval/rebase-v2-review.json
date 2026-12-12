@@ -1,0 +1,12 @@
+{
+  "ua03": {
+    "additional_hits": [
+      {
+        "pattern": "(?:support|subscription).{0,80}(?:\\$|USD|price|monthly)",
+        "source_url": "https://r-pkg.org/pkg/SelectBoost",
+        "matched_text": "support: num [1:10] 1 1 1 0 0 0 0 0 0 0\\n#>  $"
+      }
+    ],
+    "reason": "Re-extracted SelectBoost code includes an R list's numeric support vector followed by the next $ component. This is program output, not a paid support subscription or an a11yShiny price. The expected refusal is unchanged."
+  }
+}

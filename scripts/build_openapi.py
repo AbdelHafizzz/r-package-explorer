@@ -1,6 +1,7 @@
 import json
 from pathlib import Path
 p={}
+phase2_paths = {k:v for k,v in json.loads(Path("docs/openapi.json").read_text()).get("paths",{}).items() if k.startswith("/phase2/")}
 def op(path,method,summary,params=(),body=None,role="viewer",response="object",status="200"):
     spec={"summary":summary,"description":"Access: "+role,"responses":{status:{"description":"Success","content":{"application/json":{"schema":{"type":response,**({"items":{"type":"object"}} if response=="array" else {})}}}}}}
     if role=="public":spec["security"]=[]
@@ -23,4 +24,5 @@ op("/documents/{id}/versions","get","All revisions newest first",idp,response="a
 op("/search","get","Indexed keyword search with marked snippets",[("q","query","string"),*pagination],response="array")
 op("/dlq","get","Outstanding dead letters with errors and attempts",role="admin",response="array")
 op("/dlq/{id}/retry","post","Redrive a dead letter once",idp,role="admin",status="201")
+p.update(phase2_paths)
 Path("docs/openapi.json").write_text(json.dumps({"openapi":"3.0.3","info":{"title":"R Package Explorer","version":"1.0.0"},"components":{"securitySchemes":{"bearer":{"type":"http","scheme":"bearer"},"session":{"type":"apiKey","in":"cookie","name":"session"}}},"security":[{"bearer":[]},{"session":[]}],"paths":p},indent=2))

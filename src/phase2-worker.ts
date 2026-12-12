@@ -10,11 +10,12 @@ export async function runPhase2Job(requestId: string, attempt: number) {
     // race a running request, including deliveries from different queue job IDs.
     await c.query("SELECT pg_advisory_lock(hashtextextended($1,1))", [requestId]);
     locked = true;
-    const claim = await c.query(`UPDATE phase2_requests SET status='running',attempts=greatest(attempts,$2),
+    const claim = await c.query(`UPDATE phase2_requests SET status='running',attempts=attempts+1,
       started_at=coalesce(started_at,now()),updated_at=now(),error=NULL
-      WHERE id=$1 AND status IN ('queued','running') RETURNING kind,payload`, [requestId, attempt]);
+      WHERE id=$1 AND status IN ('queued','running') RETURNING kind,payload,attempts`, [requestId]);
     if (!claim.rowCount) return;
     claimed = true;
+    attempt = claim.rows[0].attempts;
     await c.query(`INSERT INTO phase2_model_attempts(request_id,attempt,status) VALUES($1,$2,'running')
       ON CONFLICT(request_id,attempt) DO UPDATE SET status='running',started_at=now(),finished_at=NULL,error=NULL`, [requestId, attempt]);
     const started = Date.now();

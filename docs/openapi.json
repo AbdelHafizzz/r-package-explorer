@@ -603,7 +603,7 @@
     "/phase2/requests": {
       "post": {
         "summary": "Enqueue a Phase 2 infrastructure job (admin)",
-        "description": "Returns immediately with a durable request ID. index_page prepares versioned indexing state; chunking follows in Step 4. embed_query prepares retrieval vectors; embed_chunk optionally links a current chunk. extract_chunk produces unvalidated candidates. answer produces unvalidated generation from supplied messages; citation validation and user-facing question APIs follow in Step 5. No model inference runs inside this handler. Identical kind, payload, model configuration, and cache identity reuse the prior request, including a terminal failure; change the identity to explicitly retry a terminal failure.",
+        "description": "Returns immediately with a durable request ID. index_page chunks the pinned current version using a registered configHash and queues child embedding jobs. Its succeeded state means chunking completed; poll /phase2/index-status?pageId= for full index readiness. Stale jobs return stage superseded. Changed pages are automatically submitted through a transactional outbox. embed_query prepares retrieval vectors; embed_chunk optionally links a current chunk. extract_chunk produces unvalidated candidates. answer produces unvalidated generation from supplied messages; citation validation and user-facing question APIs follow in Step 5. No model inference runs inside this handler. Identical kind, payload, model configuration, and cache identity reuse the prior request, including a terminal failure; change the identity to explicitly retry a terminal failure.",
         "requestBody": {
           "required": true,
           "content": {
@@ -679,6 +679,72 @@
           },
           "403": {
             "description": "Admin role required"
+          }
+        }
+      }
+    },
+    "/phase2/index-configs": {
+      "get": {
+        "summary": "Registered chunking/model configurations and their hashes",
+        "description": "Access: viewer. No model calls.",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "Current state",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid or missing pageId"
+          },
+          "401": {
+            "description": "Login required"
+          }
+        }
+      }
+    },
+    "/phase2/index-status": {
+      "get": {
+        "summary": "Current per-configuration indexing status; removed pages are excluded",
+        "description": "Access: viewer. No model calls.",
+        "parameters": [
+          {
+            "name": "pageId",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[1-9][0-9]*$"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Current state",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid or missing pageId"
+          },
+          "401": {
+            "description": "Login required"
           }
         }
       }
