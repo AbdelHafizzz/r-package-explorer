@@ -1,6 +1,6 @@
 # Step 4: version-aware chunking and indexing
 
-Implemented on `phase2/step-04-chunking-indexing`; accepted by the user on December 12, 2026, with commit, push, PR, and merge authorized. This step supplies indexed evidence for Step 5. It does not implement hybrid retrieval or answer generation.
+Accepted and merged into `main` on December 12, 2026 through [PR #2](https://github.com/AbdelHafizzz/r-package-explorer/pull/2), merge commit `7d3b821`. Both GitHub CI runs passed. This step supplies indexed evidence for Step 5. It does not implement hybrid retrieval or answer generation.
 
 ## Corpus preparation and provenance
 

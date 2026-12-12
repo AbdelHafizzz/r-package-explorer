@@ -1,6 +1,6 @@
 # Phase 2 implementation plan: RAG and GraphRAG
 
-Status: Track 1 confirmed. Steps 1-3 accepted and merged into `main`. Step 4 on `phase2/step-04-chunking-indexing` was accepted on December 12, 2026, with commit, push, PR, and merge into `main` authorized. Steps 5-10 have not started.
+Status: Track 1 confirmed. Steps 1-4 accepted and merged into `main`. Step 4 merged through [PR #2](https://github.com/AbdelHafizzz/r-package-explorer/pull/2) on December 12, 2026 (`7d3b821`), with both GitHub CI runs passing. Step 5 starts on `phase2/step-05-hybrid-rag`; implementation has not started. Steps 6-10 have not started.
 
 Assignment: *Distributed Web Scraper - Phase 2: RAG and GraphRAG*, dated November 22, 2026.
 
@@ -108,7 +108,7 @@ Result: [Step 3 infrastructure and verification](phase2-model-infrastructure.md)
 
 ## Step 4 - Implement version-aware chunking and indexing
 
-Result: [Step 4 implementation and reproduction](phase2-step4-indexing.md). Version-preserving metadata repair, two deterministic chunking configurations, queued embeddings, transactional indexing outbox, failure/recovery state, and immediate stale/removed-chunk exclusion are implemented. All 511 METACRAN pages were repaired; the repeat produced zero new versions. The evaluation snapshot is explicitly rebased to `phase2-2026-12-12-v2`. Accepted by the user on December 12, 2026; commit, push, PR, and merge into `main` authorized.
+Result: [Step 4 implementation and reproduction](phase2-step4-indexing.md). Version-preserving metadata repair, two deterministic chunking configurations, queued embeddings, transactional indexing outbox, failure/recovery state, and immediate stale/removed-chunk exclusion are implemented. All 511 METACRAN pages were repaired; the repeat produced zero new versions. The evaluation snapshot is explicitly rebased to `phase2-2026-12-12-v2`. Accepted by the user and merged into `main` on December 12, 2026 through [PR #2](https://github.com/AbdelHafizzz/r-package-explorer/pull/2), merge commit `7d3b821`. Both GitHub CI runs passed; [verification evidence](phase2-step4-verification.json) records the live corpus and lifecycle checks.
 
 ### Work
 
