@@ -1,0 +1,16 @@
+# Use with: docker compose -f docker-compose.yml -f docker-compose.gpu.yml --profile local-model up -d
+services:
+  ollama:
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+  api:
+    environment:
+      OLLAMA_BASE_URL: http://ollama:11434
+  worker:
+    environment:
+      OLLAMA_BASE_URL: http://ollama:11434

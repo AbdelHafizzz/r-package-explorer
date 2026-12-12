@@ -1,6 +1,6 @@
 # Phase 2 implementation plan: RAG and GraphRAG
 
-Status: Track 1 confirmed. Step 1 accepted and merged into `main`. Step 2 completed on `phase2/step-02-ontology-eval`, awaiting user acceptance and merge. Steps 3-10 have not started.
+Status: Track 1 confirmed. Steps 1-2 accepted and merged into `main`. Step 3 infrastructure on `phase2/step-03-model-infrastructure` was accepted by the user on December 12, 2026, with PR merge authorized. Steps 4-10 have not started.
 
 Assignment: *Distributed Web Scraper - Phase 2: RAG and GraphRAG*, dated November 22, 2026.
 
@@ -85,6 +85,8 @@ Result: [Step 2 review](phase2-step2-review.md), [ontology](../graph/ontology.md
 - Multi-hop questions require following facts across pages, rather than merely reading a longer passage.
 
 ## Step 3 - Add model infrastructure and storage
+
+Result: [Step 3 infrastructure and verification](phase2-model-infrastructure.md), with [measured model comparison](phase2-model-trial.json). Local model selection, queued indexing preparation/embedding/extraction/generation primitives, persistent embedding cache, versioned chunk/index/graph schema, attempt/usage tracking, and authenticated asynchronous submission/polling are implemented. PostgreSQL 17 plus pgvector passed restore/migration verification; all Phase 1 data fingerprints match. Real queued GPU inference, retry/deduplication, and API checks passed. Indexing preparation deliberately leaves state pending until Step 4 chunking; extraction/generation outputs remain unvalidated until their later application steps. Step 3 was accepted by the user on December 12, 2026, with commit, push, PR, and merge into `main` authorized.
 
 ### Work
 

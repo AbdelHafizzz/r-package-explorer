@@ -2,6 +2,7 @@ import { hostname } from "node:os";
 import { boss, configure, pool, queue, transaction, settle, type Task } from "./store.ts";
 import { processTask } from "./crawl.ts";
 import { fetchPage } from "./fetch-and-save.ts";
+import { runPhase2Job } from "./phase2-worker.ts";
 async function main() {
   await configure();
   const id = hostname();
@@ -47,6 +48,17 @@ async function main() {
       await c.query("INSERT INTO dead_jobs VALUES($1,$2,$3,$4,$5,NULL) ON CONFLICT DO NOTHING", [t.key, t.run, t.url, f.attempts, reason]);
       await settle(c, t, "failed", reason);
     });
+  });
+  await boss.work<{ requestId: string }>("phase2-model", {
+    includeMetadata: true,
+    localConcurrency: Number(process.env.MODEL_WORKER_CONCURRENCY || 1)
+  }, async ([job]) => {
+    await runPhase2Job(job.data.requestId, job.retryCount + 1);
+  });
+  await boss.work<{ requestId: string }>("phase2-model-dead", async ([job]) => {
+    await pool.query(`UPDATE phase2_requests SET status='failed',
+      error=coalesce(error,'Model worker exceeded its lease'),finished_at=now(),updated_at=now()
+      WHERE id=$1 AND status IN ('queued','running')`, [job.data.requestId]);
   });
   console.log("Worker ready", id);
   process.once("SIGTERM", async () => {

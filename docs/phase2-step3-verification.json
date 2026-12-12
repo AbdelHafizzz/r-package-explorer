@@ -1,0 +1,73 @@
+{
+  "verified_at": "2026-12-12T07:54:25.668389+00:00",
+  "branch": "phase2/step-03-model-infrastructure",
+  "status": "implemented_verified_accepted",
+  "checks": {
+    "typecheck": "passed",
+    "lint": "passed",
+    "javascript_tests": 15,
+    "python_tests": 13,
+    "storage_invalid_rows_rejected": 4,
+    "current_views_hide_superseded_and_removed": true,
+    "concurrent_submissions": 8,
+    "transient_success_attempt": 2,
+    "terminal_failure_attempts": 3,
+    "concurrent_duplicate_delivery_model_calls": 1,
+    "shared_cache_model_calls": 1,
+    "real_queue": {
+      "indexing": "prepared_for_chunking",
+      "embedding_dimensions": 768,
+      "cache_hits": 1,
+      "query_and_document_cache_separated": true,
+      "extraction": "unvalidated_extraction",
+      "generation": "1.1.8",
+      "committed_embedding_calls": 2,
+      "committed_generation_calls": 2,
+      "api_cost_usd": 0
+    },
+    "api": {
+      "no_auth": 401,
+      "viewer_submission": 403,
+      "invalid_payload": 400,
+      "submission": 202,
+      "viewer_polling": 200,
+      "duplicate_reused": true,
+      "committed_usage_rows": 1
+    },
+    "live_corpus": {
+      "eligible_documents": 860,
+      "support_documents": 24,
+      "verified_quotes": 49
+    },
+    "database": {
+      "postgres": "17.12",
+      "pgvector": "1.0.0",
+      "migration": "005_phase2_storage.sql",
+      "backup_restored_successfully": true,
+      "phase1_fingerprints_unchanged": true,
+      "fingerprints": [
+        "pages|1396|cbfd449fa7e7a619cf13641078ce8403",
+        "versions|1413|73decd2b2de34cb255c52bc8728d5827",
+        "page_fetches|3255|c0207cc3aa341a59fa8f69f07d4275e7"
+      ]
+    },
+    "health": {
+      "status": "ok",
+      "workers": 2,
+      "queued": 0
+    },
+    "gpu": {
+      "nomic-embed-text:latest": "100% GPU",
+      "qwen2.5:7b": "100% GPU"
+    }
+  },
+  "model_trial": "phase2-model-trial.json",
+  "limitations": [
+    "Model trial uses gold excerpts and oracle contexts, not final RAG evaluation.",
+    "Indexing preparation is complete; chunk production and corpus repair are Step 4.",
+    "Generation and extraction are queued primitives; citation validation and ontology ingestion are Steps 5-6.",
+    "API cost excludes electricity/hardware; total corpus indexing cost is not yet measured.",
+    "A crash after model inference and before commit can repeat inference; persistence is idempotent."
+  ],
+  "accepted_on": "2026-12-12"
+}

@@ -8,6 +8,16 @@ x-app: &app
     POSTGRES_DB: ${POSTGRES_DB:-apparel_sourcing}
     CRAWLER_CONTACT: ${CRAWLER_CONTACT:-}
     SITES_FILE: ${SITES_FILE:-config/sites.json}
+    MODEL_PROVIDER: ${MODEL_PROVIDER:-ollama}
+    MODEL_CONFIG_VERSION: ${MODEL_CONFIG_VERSION:-step3-trial-v1}
+    OLLAMA_BASE_URL: ${OLLAMA_BASE_URL:-http://host.docker.internal:11434}
+    EMBEDDING_MODEL: ${EMBEDDING_MODEL:-nomic-embed-text}
+    GENERATION_MODEL: ${GENERATION_MODEL:-qwen2.5:7b}
+    MODEL_TIMEOUT_MS: ${MODEL_TIMEOUT_MS:-120000}
+    MODEL_RETRY_LIMIT: ${MODEL_RETRY_LIMIT:-2}
+    MODEL_RETRY_DELAY_SECONDS: ${MODEL_RETRY_DELAY_SECONDS:-5}
+    MODEL_JOB_LEASE_SECONDS: ${MODEL_JOB_LEASE_SECONDS:-900}
+    MODEL_WORKER_CONCURRENCY: ${MODEL_WORKER_CONCURRENCY:-1}
   volumes:
     - app_secrets:/run/app-secrets:ro
     - ./config:/app/config:ro
@@ -26,7 +36,7 @@ services:
       - ./scripts/secrets.mjs:/init.mjs:ro
     command: ["node","/init.mjs"]
   db:
-    image: postgres:17
+    image: pgvector/pgvector:1.0.0-pg17
     environment:
       POSTGRES_DB: ${POSTGRES_DB:-apparel_sourcing}
       POSTGRES_USER: ${POSTGRES_USER:-apparel}
@@ -43,6 +53,13 @@ services:
       interval: 3s
       timeout: 3s
       retries: 30
+  ollama:
+    profiles: ["local-model"]
+    image: ollama/ollama:latest
+    volumes:
+      - ollama_models:/root/.ollama
+    ports:
+      - "127.0.0.1:11434:11434"
   migrate:
     <<: *app
     depends_on:
@@ -69,3 +86,4 @@ services:
 volumes:
   postgres_data:
   app_secrets:
+  ollama_models:

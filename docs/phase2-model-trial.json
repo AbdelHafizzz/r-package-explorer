@@ -1,0 +1,565 @@
+{
+  "started_at": "2026-12-12T06:22:02Z",
+  "scope": "Small diagnostic over reviewed gold excerpts; oracle-context generation. Not full-corpus Recall@5, end-to-end RAG, independent held-out evaluation, or an indexing-cost estimate.",
+  "settings": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 350
+  },
+  "passages": 38,
+  "installed_models": [
+    {
+      "name": "qwen2.5:7b",
+      "model": "qwen2.5:7b",
+      "modified_at": "2026-12-12T05:42:03.020912604Z",
+      "size": 4683087332,
+      "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen2",
+        "families": [
+          "qwen2"
+        ],
+        "parameter_size": "7.6B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 32768,
+        "embedding_length": 3584,
+        "runner": "ggml"
+      },
+      "capabilities": [
+        "completion",
+        "tools"
+      ]
+    },
+    {
+      "name": "gemma3:4b",
+      "model": "gemma3:4b",
+      "modified_at": "2026-12-12T05:37:26.311364054Z",
+      "size": 3350272403,
+      "digest": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7",
+      "details": {
+        "parent_model": "dhiltgen/gemma3:4b-it-q4_K_M-llamacpp",
+        "format": "gguf",
+        "family": "gemma3",
+        "families": [
+          "gemma3",
+          "clip"
+        ],
+        "parameter_size": "3.9B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 131072,
+        "embedding_length": 2560,
+        "runner": "llamacpp"
+      },
+      "capabilities": [
+        "completion",
+        "vision"
+      ]
+    },
+    {
+      "name": "mxbai-embed-large:latest",
+      "model": "mxbai-embed-large:latest",
+      "modified_at": "2026-12-12T05:07:26.034976647Z",
+      "size": 669615493,
+      "digest": "468836162de7f81e041c43663fedbbba921dcea9b9fefea135685a39b2d83dd8",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "bert",
+        "families": [
+          "bert"
+        ],
+        "parameter_size": "334M",
+        "quantization_level": "F16",
+        "context_length": 512,
+        "embedding_length": 1024,
+        "runner": "ggml"
+      },
+      "capabilities": [
+        "embedding"
+      ]
+    },
+    {
+      "name": "nomic-embed-text:latest",
+      "model": "nomic-embed-text:latest",
+      "modified_at": "2026-12-12T04:50:43.531747059Z",
+      "size": 274302450,
+      "digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "nomic-bert",
+        "families": [
+          "nomic-bert"
+        ],
+        "parameter_size": "137M",
+        "quantization_level": "F16",
+        "context_length": 2048,
+        "embedding_length": 768,
+        "runner": "ggml"
+      },
+      "capabilities": [
+        "embedding"
+      ]
+    }
+  ],
+  "embeddings": [
+    {
+      "model": "nomic-embed-text",
+      "dimensions": 768,
+      "elapsed_ms": 15552,
+      "results": [
+        {
+          "id": "sf01",
+          "top5_urls": [
+            "https://cran.r-project.org/web/packages/abctools/index.html",
+            "https://rdrr.io/cran/abctools/",
+            "https://cran.r-project.org/web/packages/abc.data/index.html",
+            "https://cran.r-project.org/web/packages/abc/index.html",
+            "https://cran.r-project.org/web/packages/actibase/index.html"
+          ],
+          "any_source_at5": true,
+          "all_sources_at5": true
+        },
+        {
+          "id": "sf02",
+          "top5_urls": [
+            "https://cran.r-project.org/web/packages/a11yShiny/index.html",
+            "https://cran.r-project.org/web/packages/AATtools/index.html",
+            "https://cran.r-project.org/web/packages/abctools/index.html",
+            "https://cran.r-project.org/web/packages/abc/index.html",
+            "https://cran.r-project.org/web/packages/actibase/index.html"
+          ],
+          "any_source_at5": true,
+          "all_sources_at5": true
+        },
+        {
+          "id": "sf03",
+          "top5_urls": [
+            "https://cran.r-project.org/web/packages/ABACUS/index.html",
+            "https://cran.r-project.org/web/packages/abctools/index.html",
+            "https://cran.r-project.org/web/packages/acepack/index.html",
+            "https://cran.r-project.org/web/packages/actibase/index.html",
+            "https://cran.r-project.org/web/packages/actiread/index.html"
+          ],
+          "any_source_at5": true,
+          "all_sources_at5": true
+        },
+        {
+          "id": "sf04",
+          "top5_urls": [
+            "https://cran.r-project.org/web/packages/abind/index.html",
+            "https://cran.r-project.org/web/packages/abc/index.html",
+            "https://cran.r-project.org/web/packages/abc.data/index.html",
+            "https://cran.r-project.org/web/packages/abctools/index.html",
+            "https://rdrr.io/cran/abind/"
+          ],
+          "any_source_at5": true,
+          "all_sources_at5": true
+        },
+        {
+          "id": "sf05",
+          "top5_urls": [
+            "https://cran.r-project.org/web/packages/AATtools/index.html",
+            "https://cran.r-project.org/web/packages/abctools/index.html",
+            "https://rdrr.io/cran/abctools/",
+            "https://cran.r-project.org/web/packages/abc/index.html",
+            "https://r-pkg.org/pkg/AATtools"
+          ],
+          "any_source_at5": true,
+          "all_sources_at5": true
+        },
+        {
+          "id": "sf07",
+          "top5_urls": [
+            "https://cran.r-project.org/web/packages/abc.data/index.html",
+            "https://cran.r-project.org/web/packages/abctools/index.html",
+            "https://cran.r-project.org/web/packages/abc/index.html",
+            "https://rdrr.io/cran/abctools/",
+            "https://cran.r-project.org/web/packages/actibase/index.html"
+          ],
+          "any_source_at5": true,
+          "all_sources_at5": true
+        },
+        {
+          "id": "ms01",
+          "top5_urls": [
+            "https://rdrr.io/cran/abctools/",
+            "https://cran.r-project.org/web/packages/abctools/index.html",
+            "https://cran.r-project.org/web/packages/abc/index.html",
+            "https://rdrr.io/cran/acepack/",
+            "https://rdrr.io/cran/actibase/"
+          ],
+          "any_source_at5": true,
+          "all_sources_at5": true
+        },
+        {
+          "id": "ms04",
+          "top5_urls": [
+            "https://cran.r-project.org/web/packages/AATtools/index.html",
+            "https://cran.r-project.org/web/packages/abctools/index.html",
+            "https://cran.r-project.org/web/packages/actibase/index.html",
+            "https://cran.r-project.org/web/packages/abc/index.html",
+            "https://rdrr.io/cran/abctools/"
+          ],
+          "any_source_at5": true,
+          "all_sources_at5": false
+        },
+        {
+          "id": "mh01",
+          "top5_urls": [
+            "https://cran.r-project.org/web/packages/abctools/index.html",
+            "https://cran.r-project.org/web/packages/abc.data/index.html",
+            "https://cran.r-project.org/web/packages/abc/index.html",
+            "https://cran.r-project.org/web/packages/AATtools/index.html",
+            "https://rdrr.io/cran/abctools/"
+          ],
+          "any_source_at5": true,
+          "all_sources_at5": true
+        },
+        {
+          "id": "mh04",
+          "top5_urls": [
+            "https://cran.r-project.org/web/packages/actibase/index.html",
+            "https://cran.r-project.org/web/packages/actisensorlog/index.html",
+            "https://cran.r-project.org/web/packages/actiread/index.html",
+            "https://cran.r-project.org/web/packages/actisomni/index.html",
+            "https://cran.r-project.org/web/packages/actiplot/index.html"
+          ],
+          "any_source_at5": true,
+          "all_sources_at5": true
+        }
+      ],
+      "any_source_at5": 1.0,
+      "all_sources_at5": 0.9
+    },
+    {
+      "model": "mxbai-embed-large",
+      "dimensions": 1024,
+      "elapsed_ms": 2062,
+      "results": [
+        {
+          "id": "sf01",
+          "top5_urls": [
+            "https://rdrr.io/cran/abctools/",
+            "https://cran.r-project.org/web/packages/abctools/index.html",
+            "https://cran.r-project.org/web/packages/abc/index.html",
+            "https://cran.r-project.org/web/packages/abc.data/index.html",
+            "https://cran.r-project.org/web/packages/AATtools/index.html"
+          ],
+          "any_source_at5": true,
+          "all_sources_at5": true
+        },
+        {
+          "id": "sf02",
+          "top5_urls": [
+            "https://cran.r-project.org/web/packages/a11yShiny/index.html",
+            "https://cran.r-project.org/web/packages/AATtools/index.html",
+            "https://cran.r-project.org/web/packages/abc/index.html",
+            "https://rdrr.io/cran/abctools/",
+            "https://r-pkg.org/pkg/AATtools"
+          ],
+          "any_source_at5": true,
+          "all_sources_at5": true
+        },
+        {
+          "id": "sf03",
+          "top5_urls": [
+            "https://cran.r-project.org/web/packages/ABACUS/index.html",
+            "https://r-pkg.org/pkg/ABACUS",
+            "https://rdrr.io/cran/abctools/",
+            "https://cran.r-project.org/web/packages/abctools/index.html",
+            "https://cran.r-project.org/web/packages/abc.data/index.html"
+          ],
+          "any_source_at5": true,
+          "all_sources_at5": true
+        },
+        {
+          "id": "sf04",
+          "top5_urls": [
+            "https://cran.r-project.org/web/packages/abind/index.html",
+            "https://cran.r-project.org/web/packages/abc.data/index.html",
+            "https://cran.r-project.org/web/packages/abc/index.html",
+            "https://cran.r-project.org/web/packages/ABACUS/index.html",
+            "https://cran.r-project.org/web/packages/AATtools/index.html"
+          ],
+          "any_source_at5": true,
+          "all_sources_at5": true
+        },
+        {
+          "id": "sf05",
+          "top5_urls": [
+            "https://cran.r-project.org/web/packages/AATtools/index.html",
+            "https://cran.r-project.org/web/packages/abctools/index.html",
+            "https://cran.r-project.org/web/packages/acepack/index.html",
+            "https://cran.r-project.org/web/packages/abc/index.html",
+            "https://rdrr.io/cran/abctools/"
+          ],
+          "any_source_at5": true,
+          "all_sources_at5": true
+        },
+        {
+          "id": "sf07",
+          "top5_urls": [
+            "https://cran.r-project.org/web/packages/abc.data/index.html",
+            "https://cran.r-project.org/web/packages/abc/index.html",
+            "https://cran.r-project.org/web/packages/abctools/index.html",
+            "https://rdrr.io/cran/abctools/",
+            "https://cran.r-project.org/web/packages/actiread/index.html"
+          ],
+          "any_source_at5": true,
+          "all_sources_at5": true
+        },
+        {
+          "id": "ms01",
+          "top5_urls": [
+            "https://rdrr.io/cran/abctools/",
+            "https://cran.r-project.org/web/packages/abctools/index.html",
+            "https://cran.r-project.org/web/packages/abc/index.html",
+            "https://cran.r-project.org/web/packages/abc.data/index.html",
+            "https://cran.r-project.org/web/packages/AATtools/index.html"
+          ],
+          "any_source_at5": true,
+          "all_sources_at5": true
+        },
+        {
+          "id": "ms04",
+          "top5_urls": [
+            "https://cran.r-project.org/web/packages/AATtools/index.html",
+            "https://cran.r-project.org/web/packages/abc/index.html",
+            "https://cran.r-project.org/web/packages/a11yShiny/index.html",
+            "https://cran.r-project.org/web/packages/abctools/index.html",
+            "https://cran.r-project.org/web/packages/abc.data/index.html"
+          ],
+          "any_source_at5": true,
+          "all_sources_at5": false
+        },
+        {
+          "id": "mh01",
+          "top5_urls": [
+            "https://cran.r-project.org/web/packages/abctools/index.html",
+            "https://cran.r-project.org/web/packages/abc.data/index.html",
+            "https://cran.r-project.org/web/packages/AATtools/index.html",
+            "https://cran.r-project.org/web/packages/abc/index.html",
+            "https://rdrr.io/cran/abctools/"
+          ],
+          "any_source_at5": true,
+          "all_sources_at5": true
+        },
+        {
+          "id": "mh04",
+          "top5_urls": [
+            "https://cran.r-project.org/web/packages/actibase/index.html",
+            "https://cran.r-project.org/web/packages/actisomni/index.html",
+            "https://cran.r-project.org/web/packages/actisensorlog/index.html",
+            "https://cran.r-project.org/web/packages/actiread/index.html",
+            "https://cran.r-project.org/web/packages/actiplot/index.html"
+          ],
+          "any_source_at5": true,
+          "all_sources_at5": true
+        }
+      ],
+      "any_source_at5": 1.0,
+      "all_sources_at5": 0.9
+    }
+  ],
+  "generation": [
+    {
+      "model": "gemma3:4b",
+      "id": "sf01",
+      "expected_answer": "CRAN reports abctools 1.1.8.",
+      "raw_answer": "{\"answer\": \"1.1.8\", \"citations\": [1], \"refused\": false}",
+      "json_schema_valid": true,
+      "citation_ids_valid": true,
+      "refusal_matches": true,
+      "elapsed_ms": 24837,
+      "input_tokens": 115,
+      "output_tokens": 23
+    },
+    {
+      "model": "gemma3:4b",
+      "id": "sf02",
+      "expected_answer": "EUPL-1.2.",
+      "raw_answer": "{\"answer\": \"EUPL-1.2\", \"citations\": [1], \"refused\": false}",
+      "json_schema_valid": true,
+      "citation_ids_valid": true,
+      "refusal_matches": true,
+      "elapsed_ms": 288,
+      "input_tokens": 118,
+      "output_tokens": 24
+    },
+    {
+      "model": "gemma3:4b",
+      "id": "sf05",
+      "expected_answer": "R 3.6.0 or later.",
+      "raw_answer": "{\"answer\": \"3.6.0\", \"citations\": [1], \"refused\": false}",
+      "json_schema_valid": true,
+      "citation_ids_valid": true,
+      "refusal_matches": true,
+      "elapsed_ms": 255,
+      "input_tokens": 120,
+      "output_tokens": 23
+    },
+    {
+      "model": "gemma3:4b",
+      "id": "sf07",
+      "expected_answer": "Data used by functions of the abc package.",
+      "raw_answer": "{\"answer\": \"Data which are used by functions of the 'abc' package.\", \"citations\": [1], \"refused\": false}",
+      "json_schema_valid": true,
+      "citation_ids_valid": true,
+      "refusal_matches": true,
+      "elapsed_ms": 342,
+      "input_tokens": 119,
+      "output_tokens": 30
+    },
+    {
+      "model": "gemma3:4b",
+      "id": "ms01",
+      "expected_answer": "No. CRAN reports 1.1.8; rdrr reports 1.1.7. These are source-specific observations, not a claim about the globally latest release.",
+      "raw_answer": "{\"answer\": \"No\", \"citations\": [0, 1, 2], \"refused\": false}",
+      "json_schema_valid": true,
+      "citation_ids_valid": false,
+      "refusal_matches": true,
+      "elapsed_ms": 289,
+      "input_tokens": 149,
+      "output_tokens": 25
+    },
+    {
+      "model": "gemma3:4b",
+      "id": "mh01",
+      "expected_answer": "abctools Depends on abc, which Depends on abc.data. abc.data contains data used by abc functions.",
+      "raw_answer": "{\"answer\": \"abc.data\", \"citations\": [2, 3], \"refused\": false}",
+      "json_schema_valid": true,
+      "citation_ids_valid": true,
+      "refusal_matches": true,
+      "elapsed_ms": 294,
+      "input_tokens": 237,
+      "output_tokens": 24
+    },
+    {
+      "model": "gemma3:4b",
+      "id": "ua03",
+      "expected_answer": "The stored sources do not provide this information.",
+      "raw_answer": "{\"answer\": \"Insufficient information.\", \"citations\": [], \"refused\": true}",
+      "json_schema_valid": true,
+      "citation_ids_valid": true,
+      "refusal_matches": true,
+      "elapsed_ms": 241,
+      "input_tokens": 87,
+      "output_tokens": 18
+    },
+    {
+      "model": "gemma3:4b",
+      "id": "ua04",
+      "expected_answer": "The stored sources do not provide this information.",
+      "raw_answer": "{\"answer\": \"Insufficient evidence to answer.\", \"citations\": [], \"refused\": true}",
+      "json_schema_valid": true,
+      "citation_ids_valid": true,
+      "refusal_matches": true,
+      "elapsed_ms": 237,
+      "input_tokens": 87,
+      "output_tokens": 20
+    },
+    {
+      "model": "qwen2.5:7b",
+      "id": "sf01",
+      "expected_answer": "CRAN reports abctools 1.1.8.",
+      "raw_answer": "{\n  \"answer\": \"1.1.8\",\n  \"citations\": [1],\n  \"refused\": false\n}",
+      "json_schema_valid": true,
+      "citation_ids_valid": true,
+      "refusal_matches": true,
+      "elapsed_ms": 19282,
+      "input_tokens": 104,
+      "output_tokens": 29
+    },
+    {
+      "model": "qwen2.5:7b",
+      "id": "sf02",
+      "expected_answer": "EUPL-1.2.",
+      "raw_answer": "{\n  \"answer\": \"EUPL-1.2\",\n  \"citations\": [1],\n  \"refused\": false\n}",
+      "json_schema_valid": true,
+      "citation_ids_valid": true,
+      "refusal_matches": true,
+      "elapsed_ms": 390,
+      "input_tokens": 108,
+      "output_tokens": 30
+    },
+    {
+      "model": "qwen2.5:7b",
+      "id": "sf05",
+      "expected_answer": "R 3.6.0 or later.",
+      "raw_answer": "{\n  \"answer\": \"3.6.0\",\n  \"citations\": [1],\n  \"refused\": false\n}",
+      "json_schema_valid": true,
+      "citation_ids_valid": true,
+      "refusal_matches": true,
+      "elapsed_ms": 369,
+      "input_tokens": 109,
+      "output_tokens": 29
+    },
+    {
+      "model": "qwen2.5:7b",
+      "id": "sf07",
+      "expected_answer": "Data used by functions of the abc package.",
+      "raw_answer": "{\n  \"answer\": \"Contains data which are used by functions of the 'abc' package.\",\n  \"citations\": [1],\n  \"refused\": false\n}",
+      "json_schema_valid": true,
+      "citation_ids_valid": true,
+      "refusal_matches": true,
+      "elapsed_ms": 466,
+      "input_tokens": 106,
+      "output_tokens": 37
+    },
+    {
+      "model": "qwen2.5:7b",
+      "id": "ms01",
+      "expected_answer": "No. CRAN reports 1.1.8; rdrr reports 1.1.7. These are source-specific observations, not a claim about the globally latest release.",
+      "raw_answer": "{\n  \"answer\": \"No, the versions do not agree.\",\n  \"citations\": [1, 2],\n  \"refused\": false\n}",
+      "json_schema_valid": true,
+      "citation_ids_valid": true,
+      "refusal_matches": true,
+      "elapsed_ms": 437,
+      "input_tokens": 134,
+      "output_tokens": 34
+    },
+    {
+      "model": "qwen2.5:7b",
+      "id": "mh01",
+      "expected_answer": "abctools Depends on abc, which Depends on abc.data. abc.data contains data used by abc functions.",
+      "raw_answer": "{\n  \"answer\": \"abc.data\",\n  \"citations\": [2, 3],\n  \"refused\": false\n}",
+      "json_schema_valid": true,
+      "citation_ids_valid": true,
+      "refusal_matches": true,
+      "elapsed_ms": 385,
+      "input_tokens": 211,
+      "output_tokens": 29
+    },
+    {
+      "model": "qwen2.5:7b",
+      "id": "ua03",
+      "expected_answer": "The stored sources do not provide this information.",
+      "raw_answer": "{\n  \"answer\": \"\",\n  \"citations\": [],\n  \"refused\": true\n}",
+      "json_schema_valid": true,
+      "citation_ids_valid": true,
+      "refusal_matches": true,
+      "elapsed_ms": 276,
+      "input_tokens": 84,
+      "output_tokens": 21
+    },
+    {
+      "model": "qwen2.5:7b",
+      "id": "ua04",
+      "expected_answer": "The stored sources do not provide this information.",
+      "raw_answer": "{\n  \"answer\": \"\",\n  \"citations\": [],\n  \"refused\": true\n}",
+      "json_schema_valid": true,
+      "citation_ids_valid": true,
+      "refusal_matches": true,
+      "elapsed_ms": 271,
+      "input_tokens": 83,
+      "output_tokens": 21
+    }
+  ],
+  "api_cost_usd": 0,
+  "cost_basis": "local_zero_api_cost; excludes hardware and electricity",
+  "finished_at": "2026-12-12T06:23:09Z"
+}
