@@ -26,6 +26,71 @@
     }
   ],
   "paths": {
+    "/phase2/requests/{id}": {
+      "get": {
+        "summary": "Poll a queued Phase 2 model request",
+        "description": "Available to authenticated admin and viewer roles. Returns durable status, attempts, cache hits, timestamps, result and error. Input payload is not exposed. Generation and extraction results are unvalidated model primitives, not citation-checked answers or persisted graph facts.",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Request state",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "format": "uuid"
+                    },
+                    "status": {
+                      "type": "string",
+                      "enum": [
+                        "queued",
+                        "running",
+                        "succeeded",
+                        "failed"
+                      ]
+                    },
+                    "attempts": {
+                      "type": "integer"
+                    },
+                    "result": {
+                      "type": "object",
+                      "nullable": true
+                    },
+                    "error": {
+                      "type": "string",
+                      "nullable": true
+                    },
+                    "cache_hits": {
+                      "type": "integer",
+                      "minimum": 0
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Login required"
+          },
+          "404": {
+            "description": "Unknown request"
+          }
+        }
+      }
+    },
     "/health": {
       "get": {
         "summary": "Queue length, API health and active workers",
@@ -533,6 +598,89 @@
             }
           }
         ]
+      }
+    },
+    "/phase2/requests": {
+      "post": {
+        "summary": "Enqueue a Phase 2 infrastructure job (admin)",
+        "description": "Returns immediately with a durable request ID. index_page prepares versioned indexing state; chunking follows in Step 4. embed_query prepares retrieval vectors; embed_chunk optionally links a current chunk. extract_chunk produces unvalidated candidates. answer produces unvalidated generation from supplied messages; citation validation and user-facing question APIs follow in Step 5. No model inference runs inside this handler. Identical kind, payload, model configuration, and cache identity reuse the prior request, including a terminal failure; change the identity to explicitly retry a terminal failure.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "kind",
+                  "payload",
+                  "cacheIdentity"
+                ],
+                "properties": {
+                  "kind": {
+                    "type": "string",
+                    "enum": [
+                      "index_page",
+                      "embed_query",
+                      "embed_chunk",
+                      "extract_chunk",
+                      "answer"
+                    ]
+                  },
+                  "payload": {
+                    "type": "object",
+                    "description": "index_page: pageId and SHA-256 configHash; embed_*: nonempty text, optional chunkId for embed_chunk; extract_chunk: current chunkId; answer: nonempty messages with system/user/assistant role and content."
+                  },
+                  "cacheIdentity": {
+                    "type": "object",
+                    "description": "Caller versioned input identity: preprocessing/prompt/schema/chunk configuration. Payload and selected model configuration are also hashed server-side."
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "202": {
+            "description": "Accepted or deduplicated",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "id",
+                    "status",
+                    "statusUrl",
+                    "deduplicated"
+                  ],
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "format": "uuid"
+                    },
+                    "status": {
+                      "type": "string"
+                    },
+                    "statusUrl": {
+                      "type": "string"
+                    },
+                    "deduplicated": {
+                      "type": "boolean"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Malformed request"
+          },
+          "401": {
+            "description": "Login required"
+          },
+          "403": {
+            "description": "Admin role required"
+          }
+        }
       }
     }
   }

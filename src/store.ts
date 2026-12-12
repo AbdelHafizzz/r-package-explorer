@@ -54,6 +54,15 @@ export async function configure() {
     expireInSeconds: 180,
     heartbeatSeconds: 15
   });
+  await boss.createQueue("phase2-model-dead");
+  await boss.createQueue("phase2-model", {
+    deadLetter: "phase2-model-dead",
+    retryLimit: Number(process.env.MODEL_RETRY_LIMIT || 2),
+    retryDelay: Number(process.env.MODEL_RETRY_DELAY_SECONDS || 5),
+    retryBackoff: true,
+    expireInSeconds: Number(process.env.MODEL_JOB_LEASE_SECONDS || 900),
+    heartbeatSeconds: 30
+  });
 }
 export async function transaction<T>(fn: (c: PoolClient) => Promise<T>): Promise<T> {
   const c = await pool.connect();

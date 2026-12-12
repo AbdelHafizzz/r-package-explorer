@@ -2,6 +2,8 @@ import { createServer, type IncomingMessage, type ServerResponse } from "node:ht
 import { createHash, randomBytes, randomUUID, timingSafeEqual } from "node:crypto";
 import { readFile } from "node:fs/promises";
 import { boss, configure, pool, queue, sites, startRun, transaction } from "./store.ts";
+import { getModelRequest, enqueueModelRequest } from "./phase2-requests.ts";
+import { validateModelRequest } from "./phase2-jobs.ts";
 const digest = (s: string) => createHash("sha256").update(s).digest();
 const message = (e: unknown) => e instanceof Error ? e.message : String(e);
 const send = (res: ServerResponse, data: unknown, status = 200) => {
@@ -87,6 +89,11 @@ async function handle(req: IncomingMessage, res: ServerResponse) {
     role,
     sites: sites.map(s => s.id)
   });
+  const phase2Request = path.match(/^\/phase2\/requests\/([\da-f]{8}-[\da-f]{4}-[\da-f]{4}-[\da-f]{4}-[\da-f]{12})$/i)?.[1];
+  if (method === "GET" && phase2Request) {
+    const request = await getModelRequest(phase2Request);
+    return send(res, request || { error: "Unknown Phase 2 request" }, request ? 200 : 404);
+  }
   if (method === "GET" && path === "/openapi.json") {
     res.setHeader("Content-Type", "application/json");
     res.end(await readFile("docs/openapi.json"));
@@ -95,6 +102,19 @@ async function handle(req: IncomingMessage, res: ServerResponse) {
   if ((method === "POST" || path.startsWith("/dlq")) && role !== "admin") return send(res, {
     error: "Admin role required"
   }, 403);
+  if (path === "/phase2/requests" && method === "POST") {
+    const b = await body(req);
+    try {
+      validateModelRequest(b.kind, b.payload);
+      if (!b.cacheIdentity || typeof b.cacheIdentity !== "object" || Array.isArray(b.cacheIdentity)) {
+        throw new Error("cacheIdentity must be an object containing the input/configuration identity");
+      }
+    } catch (error) {
+      return send(res, { error: message(error) }, 400);
+    }
+    const request = await enqueueModelRequest({ kind: b.kind, payload: b.payload, cacheIdentity: b.cacheIdentity });
+    return send(res, { ...request, statusUrl: `/phase2/requests/${request.id}` }, 202);
+  }
   if (path === "/crawls" && method === "GET") return send(res, (await pool.query(runSQL + " GROUP BY r.id ORDER BY r.started_at DESC LIMIT 100")).rows);
   if (path === "/crawls" && method === "POST") {
     const b = await body(req);

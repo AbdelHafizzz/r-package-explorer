@@ -8,6 +8,8 @@ Track 1 is selected. Phase 2 will extend this application with hybrid RAG, cited
 
 Step 2 defines [the ontology](graph/ontology.md), [30 checked evaluation questions](eval/question-review.md), and [corpus preparation requirements](docs/phase2-corpus-preparation.md). See [the Step 2 review](docs/phase2-step2-review.md) for acceptance status. Run `python scripts/validate_phase2_eval.py` for offline evidence validation or add `--live` to verify the frozen corpus against PostgreSQL. Retrieval and answer-quality metrics will be produced after the RAG implementations exist.
 
+Step 3 model, queue, and pgvector storage infrastructure is implemented, verified, and accepted; see [the design and verification](docs/phase2-model-infrastructure.md) and [model trial](docs/phase2-model-trial.json). Defaults are local Nomic embeddings and Qwen 2.5 7B generation, with an optional `docker-compose.gpu.yml` override for NVIDIA. The database uses PostgreSQL 17 with pgvector. Model weights are not downloaded automatically on a fresh installation.
+
 To reproduce the read-only corpus audit against the running Compose stack:
 
 ```powershell
