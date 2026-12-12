@@ -1,6 +1,6 @@
 # Phase 2 implementation plan: RAG and GraphRAG
 
-Status: Track 1 confirmed. Steps 1-2 accepted and merged into `main`. Step 3 infrastructure on `phase2/step-03-model-infrastructure` was accepted by the user on December 12, 2026, with PR merge authorized. Steps 4-10 have not started.
+Status: Track 1 confirmed. Steps 1-3 accepted and merged into `main`. Step 4 on `phase2/step-04-chunking-indexing` was accepted on December 12, 2026, with commit, push, PR, and merge into `main` authorized. Steps 5-10 have not started.
 
 Assignment: *Distributed Web Scraper - Phase 2: RAG and GraphRAG*, dated November 22, 2026.
 
@@ -56,7 +56,7 @@ Result: [Step 1 readiness audit](phase2-step1-audit.md), with [live corpus evide
 
 ## Step 2 - Define ontology and evaluation set
 
-Result: [Step 2 review](phase2-step2-review.md), [ontology](../graph/ontology.md), and [30-question review](../eval/question-review.md). Six node types and eight edge types are defined; all 30 questions and 49 evidence excerpts passed live-corpus validation against 860 eligible package pages. Corpus preparation remains a prerequisite of Step 4 indexing. This step is not yet accepted or merged.
+Result: [Step 2 review](phase2-step2-review.md), [ontology](../graph/ontology.md), and [30-question review](../eval/question-review.md). Six node types and eight edge types are defined; all 30 questions and 49 evidence excerpts passed live-corpus validation against 860 eligible package pages. Accepted and merged into `main`; Step 4 implements corpus preparation and explicitly revises the evaluation snapshot.
 
 ### Work
 
@@ -107,6 +107,8 @@ Result: [Step 3 infrastructure and verification](phase2-model-infrastructure.md)
 - Existing database data survives migrations.
 
 ## Step 4 - Implement version-aware chunking and indexing
+
+Result: [Step 4 implementation and reproduction](phase2-step4-indexing.md). Version-preserving metadata repair, two deterministic chunking configurations, queued embeddings, transactional indexing outbox, failure/recovery state, and immediate stale/removed-chunk exclusion are implemented. All 511 METACRAN pages were repaired; the repeat produced zero new versions. The evaluation snapshot is explicitly rebased to `phase2-2026-12-12-v2`. Accepted by the user on December 12, 2026; commit, push, PR, and merge into `main` authorized.
 
 ### Work
 

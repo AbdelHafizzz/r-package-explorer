@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "corpus_revision": "phase2-2026-12-11-v1",
+  "corpus_revision": "phase2-2026-12-12-v2",
   "purpose": "Stored source blocks for offline review, never retrieval input or prompt examples",
-  "payload_sha256": "b062913242c2eed585c6cc7bea54550bd0a1facfbc101d469649789ccbf184c2",
+  "payload_sha256": "c20d1e594d9e638ba36a32f608a00f6d9123626628d67296d7847b1212a52bd4",
   "documents": [
     {
       "id": 2257,
@@ -12,17 +12,6 @@
       "hash": "2fe5c34d8c63b2e262c44a336577b24bed884efbae70fc5cf3a4ce872c531ba4",
       "removed": false,
       "title": "CRAN: Package AATtools",
-      "fields": {
-        "author": "Sercan Kahveci [aut, cre]",
-        "depends": "R (≥ 3.6.0)",
-        "imports": "magrittr , dplyr , doParallel , foreach",
-        "license": "GPL-3",
-        "package": "AATtools",
-        "version": "0.0.3",
-        "published": "2024-08-16",
-        "maintainer": "Sercan Kahveci <sercan.kahveci at plus.ac.at>",
-        "needscompilation": "no"
-      },
       "blocks": [
         {
           "text": "AATtools: Reliability and Scoring Routines for the Approach-Avoidance Task",
@@ -127,7 +116,18 @@
           "text": "Please use the canonical form https://CRAN.R-project.org/package=AATtools to link to this page.",
           "type": "p"
         }
-      ]
+      ],
+      "fields": {
+        "author": "Sercan Kahveci [aut, cre]",
+        "depends": "R (≥ 3.6.0)",
+        "imports": "magrittr , dplyr , doParallel , foreach",
+        "license": "GPL-3",
+        "package": "AATtools",
+        "version": "0.0.3",
+        "published": "2024-08-16",
+        "maintainer": "Sercan Kahveci <sercan.kahveci at plus.ac.at>",
+        "needscompilation": "no"
+      }
     },
     {
       "id": 2259,
@@ -137,18 +137,6 @@
       "hash": "b04534c01a7dbdcad2388e613e198c20e6cc37c13de25a8fb455794ee4402ffe",
       "removed": false,
       "title": "CRAN: Package ABACUS",
-      "fields": {
-        "author": "Mintu Nath [aut, cre]",
-        "depends": "R (≥ 3.1.0)",
-        "imports": "ggplot2 (≥ 3.1.0), shiny (≥ 1.3.1)",
-        "license": "GPL-3",
-        "package": "ABACUS",
-        "version": "1.0.0",
-        "suggests": "rmarkdown (≥ 1.13), knitr (≥ 1.22)",
-        "published": "2019-09-20",
-        "maintainer": "Mintu Nath <dr.m.nath at gmail.com>",
-        "needscompilation": "no"
-      },
       "blocks": [
         {
           "text": "ABACUS: Apps Based Activities for Communicating and Understanding Statistics",
@@ -257,7 +245,19 @@
           "text": "Please use the canonical form https://CRAN.R-project.org/package=ABACUS to link to this page.",
           "type": "p"
         }
-      ]
+      ],
+      "fields": {
+        "author": "Mintu Nath [aut, cre]",
+        "depends": "R (≥ 3.1.0)",
+        "imports": "ggplot2 (≥ 3.1.0), shiny (≥ 1.3.1)",
+        "license": "GPL-3",
+        "package": "ABACUS",
+        "version": "1.0.0",
+        "suggests": "rmarkdown (≥ 1.13), knitr (≥ 1.22)",
+        "published": "2019-09-20",
+        "maintainer": "Mintu Nath <dr.m.nath at gmail.com>",
+        "needscompilation": "no"
+      }
     },
     {
       "id": 2251,
@@ -267,18 +267,6 @@
       "hash": "8810c38e8c607f04a4de1a22da18f90a559c7bc86bfac46d4e77222a0bb17b43",
       "removed": false,
       "title": "CRAN: Package a11yShiny",
-      "fields": {
-        "author": "Jan Liebnitzky [aut, cre]",
-        "depends": "R (≥ 4.1)",
-        "imports": "shiny (≥ 1.9.0), htmltools (≥ 0.5.0), DT , ggplot2 , rlang",
-        "license": "EUPL-1.2",
-        "package": "a11yShiny",
-        "version": "0.1.4",
-        "suggests": "devtools , covr , knitr , rmarkdown , bslib (≥ 0.5.0), testthat (≥ 3.0.0)",
-        "published": "2026-05-27",
-        "maintainer": "Jan Liebnitzky <datenlabor at bmftr.bund.de>",
-        "needscompilation": "no"
-      },
       "blocks": [
         {
           "text": "a11yShiny: Accessibility Enhancements to Popular R Shiny Functions",
@@ -399,7 +387,19 @@
           "text": "Please use the canonical form https://CRAN.R-project.org/package=a11yShiny to link to this page.",
           "type": "p"
         }
-      ]
+      ],
+      "fields": {
+        "author": "Jan Liebnitzky [aut, cre]",
+        "depends": "R (≥ 4.1)",
+        "imports": "shiny (≥ 1.9.0), htmltools (≥ 0.5.0), DT , ggplot2 , rlang",
+        "license": "EUPL-1.2",
+        "package": "a11yShiny",
+        "version": "0.1.4",
+        "suggests": "devtools , covr , knitr , rmarkdown , bslib (≥ 0.5.0), testthat (≥ 3.0.0)",
+        "published": "2026-05-27",
+        "maintainer": "Jan Liebnitzky <datenlabor at bmftr.bund.de>",
+        "needscompilation": "no"
+      }
     },
     {
       "id": 2262,
@@ -409,16 +409,6 @@
       "hash": "d496e4e4e76960ad01e27b149dcfa1b104d4a3ba1c486c33f281facd7a813230",
       "removed": false,
       "title": "CRAN: Package abc.data",
-      "fields": {
-        "author": "Csillery Katalin [aut], Lemaire Louisiane [aut], Francois Olivier [aut], Blum Michael [aut, cre]",
-        "depends": "R (≥ 2.10)",
-        "license": "GPL (≥ 3)",
-        "package": "abc.data",
-        "version": "1.1",
-        "published": "2024-03-24",
-        "maintainer": "Blum Michael <michael.blum.temp at gmail.com>",
-        "needscompilation": "no"
-      },
       "blocks": [
         {
           "text": "abc.data: Data Only: Tools for Approximate Bayesian Computation (ABC)",
@@ -532,7 +522,17 @@
           "text": "Please use the canonical form https://CRAN.R-project.org/package=abc.data to link to this page.",
           "type": "p"
         }
-      ]
+      ],
+      "fields": {
+        "author": "Csillery Katalin [aut], Lemaire Louisiane [aut], Francois Olivier [aut], Blum Michael [aut, cre]",
+        "depends": "R (≥ 2.10)",
+        "license": "GPL (≥ 3)",
+        "package": "abc.data",
+        "version": "1.1",
+        "published": "2024-03-24",
+        "maintainer": "Blum Michael <michael.blum.temp at gmail.com>",
+        "needscompilation": "no"
+      }
     },
     {
       "id": 2261,
@@ -542,16 +542,6 @@
       "hash": "d54821ef25cc43271929a53041c9805253af204f7d1b026c5f326010c8dafde7",
       "removed": false,
       "title": "CRAN: Package abc",
-      "fields": {
-        "author": "Csillery Katalin [aut], Lemaire Louisiane [aut], Francois Olivier [aut], Blum Michael [aut, cre]",
-        "depends": "R (≥ 2.10), abc.data , nnet , quantreg , MASS , locfit",
-        "license": "GPL (≥ 3)",
-        "package": "abc",
-        "version": "2.2.2",
-        "published": "2024-12-03",
-        "maintainer": "Blum Michael <michael.blum.temp at gmail.com>",
-        "needscompilation": "no"
-      },
       "blocks": [
         {
           "text": "abc: Tools for Approximate Bayesian Computation (ABC)",
@@ -685,7 +675,17 @@
           "text": "Please use the canonical form https://CRAN.R-project.org/package=abc to link to this page.",
           "type": "p"
         }
-      ]
+      ],
+      "fields": {
+        "author": "Csillery Katalin [aut], Lemaire Louisiane [aut], Francois Olivier [aut], Blum Michael [aut, cre]",
+        "depends": "R (≥ 2.10), abc.data , nnet , quantreg , MASS , locfit",
+        "license": "GPL (≥ 3)",
+        "package": "abc",
+        "version": "2.2.2",
+        "published": "2024-12-03",
+        "maintainer": "Blum Michael <michael.blum.temp at gmail.com>",
+        "needscompilation": "no"
+      }
     },
     {
       "id": 2272,
@@ -695,18 +695,6 @@
       "hash": "0412273768bd574a072ee126c0a79c44517325006afd970d3b3a7301b7d8e78e",
       "removed": false,
       "title": "CRAN: Package abctools",
-      "fields": {
-        "author": "Matt Nunes [aut, cre], Dennis Prangle [aut], Guilherme Rodrigues [ctb]",
-        "depends": "R (≥ 2.10), abc , abind , parallel , plyr , Hmisc",
-        "imports": "methods",
-        "license": "GPL-2 | GPL-3 [expanded from: GPL (≥ 2)]",
-        "package": "abctools",
-        "version": "1.1.8",
-        "suggests": "ggplot2 , abc.data",
-        "published": "2025-07-25",
-        "maintainer": "Matt Nunes <nunesrpackages at gmail.com>",
-        "needscompilation": "yes"
-      },
       "blocks": [
         {
           "text": "abctools: Tools for ABC Analyses",
@@ -823,7 +811,19 @@
           "text": "Please use the canonical form https://CRAN.R-project.org/package=abctools to link to this page.",
           "type": "p"
         }
-      ]
+      ],
+      "fields": {
+        "author": "Matt Nunes [aut, cre], Dennis Prangle [aut], Guilherme Rodrigues [ctb]",
+        "depends": "R (≥ 2.10), abc , abind , parallel , plyr , Hmisc",
+        "imports": "methods",
+        "license": "GPL-2 | GPL-3 [expanded from: GPL (≥ 2)]",
+        "package": "abctools",
+        "version": "1.1.8",
+        "suggests": "ggplot2 , abc.data",
+        "published": "2025-07-25",
+        "maintainer": "Matt Nunes <nunesrpackages at gmail.com>",
+        "needscompilation": "yes"
+      }
     },
     {
       "id": 2281,
@@ -833,17 +833,6 @@
       "hash": "861a11f552d838f036d9a55f9c30cd466c07b2632385887dc9c9b4d7b104e65d",
       "removed": false,
       "title": "CRAN: Package abind",
-      "fields": {
-        "author": "Tony Plate [aut, cre], Richard Heiberger [aut]",
-        "depends": "R (≥ 1.5.0)",
-        "imports": "methods , utils",
-        "license": "MIT + file LICENSE",
-        "package": "abind",
-        "version": "1.4-8",
-        "published": "2024-09-12",
-        "maintainer": "Tony Plate <tplate at acm.org>",
-        "needscompilation": "no"
-      },
       "blocks": [
         {
           "text": "abind: Combine Multidimensional Arrays",
@@ -969,7 +958,18 @@
           "text": "Please use the canonical form https://CRAN.R-project.org/package=abind to link to this page.",
           "type": "p"
         }
-      ]
+      ],
+      "fields": {
+        "author": "Tony Plate [aut, cre], Richard Heiberger [aut]",
+        "depends": "R (≥ 1.5.0)",
+        "imports": "methods , utils",
+        "license": "MIT + file LICENSE",
+        "package": "abind",
+        "version": "1.4-8",
+        "published": "2024-09-12",
+        "maintainer": "Tony Plate <tplate at acm.org>",
+        "needscompilation": "no"
+      }
     },
     {
       "id": 2333,
@@ -979,16 +979,6 @@
       "hash": "3e9564167dbc4bdb4505b87b0fbcb4b59883a0acb2c57fa3302c7824d489047c",
       "removed": false,
       "title": "CRAN: Package acepack",
-      "fields": {
-        "author": "Phil Spector [aut], Jerome Friedman [aut], Robert Tibshirani [aut], Thomas Lumley [aut], Shawn Garbett [cre, aut], Jonathan Baron [aut], Bernhard Klar [aut], Scott Chasalow [aut]",
-        "license": "MIT + file LICENSE",
-        "package": "acepack",
-        "version": "1.6.3",
-        "suggests": "testthat , roxygen2",
-        "published": "2025-08-29",
-        "maintainer": "Shawn Garbett <shawn.garbett at vumc.org>",
-        "needscompilation": "yes"
-      },
       "blocks": [
         {
           "text": "acepack: ACE and AVAS for Selecting Multiple Regression Transformations",
@@ -1110,7 +1100,17 @@
           "text": "Please use the canonical form https://CRAN.R-project.org/package=acepack to link to this page.",
           "type": "p"
         }
-      ]
+      ],
+      "fields": {
+        "author": "Phil Spector [aut], Jerome Friedman [aut], Robert Tibshirani [aut], Thomas Lumley [aut], Shawn Garbett [cre, aut], Jonathan Baron [aut], Bernhard Klar [aut], Scott Chasalow [aut]",
+        "license": "MIT + file LICENSE",
+        "package": "acepack",
+        "version": "1.6.3",
+        "suggests": "testthat , roxygen2",
+        "published": "2025-08-29",
+        "maintainer": "Shawn Garbett <shawn.garbett at vumc.org>",
+        "needscompilation": "yes"
+      }
     },
     {
       "id": 2366,
@@ -1120,18 +1120,6 @@
       "hash": "df02f6bd87adf3e156b9711f3ac2daa3913c33959aea49beaa67945132ce6d01",
       "removed": false,
       "title": "CRAN: Package actibase",
-      "fields": {
-        "author": "John Muschelli [aut, cre]",
-        "depends": "R (≥ 4.1.0)",
-        "imports": "magrittr , dplyr , lubridate (≥ 1.9.0), hms , tidyr , assertthat , vctrs",
-        "license": "GPL-3",
-        "package": "actibase",
-        "version": "0.9.0",
-        "suggests": "testthat (≥ 3.0.0), utils , covr , knitr , rmarkdown , readr",
-        "published": "2026-11-16",
-        "maintainer": "John Muschelli <muschellij2 at gmail.com>",
-        "needscompilation": "no"
-      },
       "blocks": [
         {
           "text": "actibase: Baseline Functions for Actigraphy and Activity Processing and Analysis",
@@ -1265,7 +1253,19 @@
           "text": "Please use the canonical form https://CRAN.R-project.org/package=actibase to link to this page.",
           "type": "p"
         }
-      ]
+      ],
+      "fields": {
+        "author": "John Muschelli [aut, cre]",
+        "depends": "R (≥ 4.1.0)",
+        "imports": "magrittr , dplyr , lubridate (≥ 1.9.0), hms , tidyr , assertthat , vctrs",
+        "license": "GPL-3",
+        "package": "actibase",
+        "version": "0.9.0",
+        "suggests": "testthat (≥ 3.0.0), utils , covr , knitr , rmarkdown , readr",
+        "published": "2026-11-16",
+        "maintainer": "John Muschelli <muschellij2 at gmail.com>",
+        "needscompilation": "no"
+      }
     },
     {
       "id": 2372,
@@ -1275,18 +1275,6 @@
       "hash": "991648a830949fff8e40b4aadbd155a4b5376545118b720fbc5fdc2f803d26b1",
       "removed": false,
       "title": "CRAN: Package actiplot",
-      "fields": {
-        "author": "John Muschelli [aut, cre]",
-        "depends": "R (≥ 3.5)",
-        "imports": "actibase (≥ 0.6.0), ggplot2 , hms , rlang",
-        "license": "GPL-3",
-        "package": "actiplot",
-        "version": "0.1.0",
-        "suggests": "testthat (≥ 3.0.0), covr , knitr , rmarkdown , dplyr , vdiffr",
-        "published": "2026-10-16",
-        "maintainer": "John Muschelli <muschellij2 at gmail.com>",
-        "needscompilation": "no"
-      },
       "blocks": [
         {
           "text": "actiplot: Plotting Minute-Level Activity Data",
@@ -1403,7 +1391,19 @@
           "text": "Please use the canonical form https://CRAN.R-project.org/package=actiplot to link to this page.",
           "type": "p"
         }
-      ]
+      ],
+      "fields": {
+        "author": "John Muschelli [aut, cre]",
+        "depends": "R (≥ 3.5)",
+        "imports": "actibase (≥ 0.6.0), ggplot2 , hms , rlang",
+        "license": "GPL-3",
+        "package": "actiplot",
+        "version": "0.1.0",
+        "suggests": "testthat (≥ 3.0.0), covr , knitr , rmarkdown , dplyr , vdiffr",
+        "published": "2026-10-16",
+        "maintainer": "John Muschelli <muschellij2 at gmail.com>",
+        "needscompilation": "no"
+      }
     },
     {
       "id": 2373,
@@ -1413,18 +1413,6 @@
       "hash": "aab0f69ca3a83f45a28bc42aa522ad457e273866219fcbd575c3a574dfe574b2",
       "removed": false,
       "title": "CRAN: Package actiread",
-      "fields": {
-        "author": "John Muschelli [aut, cre]",
-        "depends": "R (≥ 4.1.0)",
-        "imports": "actibase (≥ 0.9.0), GGIRread , read.gt3x (≥ 0.2.0), R.utils , dplyr , lubridate , assertthat , cli , tibble , readr , tools , utils",
-        "license": "GPL-3",
-        "package": "actiread",
-        "version": "0.10.0",
-        "suggests": "testthat (≥ 3.0.0), covr , knitr , rmarkdown , reticulate , arrow",
-        "published": "2026-11-24",
-        "maintainer": "John Muschelli <muschellij2 at gmail.com>",
-        "needscompilation": "no"
-      },
       "blocks": [
         {
           "text": "actiread: Baseline Package for Reading Actigraphy and Activity Data",
@@ -1562,7 +1550,19 @@
           "text": "Please use the canonical form https://CRAN.R-project.org/package=actiread to link to this page.",
           "type": "p"
         }
-      ]
+      ],
+      "fields": {
+        "author": "John Muschelli [aut, cre]",
+        "depends": "R (≥ 4.1.0)",
+        "imports": "actibase (≥ 0.9.0), GGIRread , read.gt3x (≥ 0.2.0), R.utils , dplyr , lubridate , assertthat , cli , tibble , readr , tools , utils",
+        "license": "GPL-3",
+        "package": "actiread",
+        "version": "0.10.0",
+        "suggests": "testthat (≥ 3.0.0), covr , knitr , rmarkdown , reticulate , arrow",
+        "published": "2026-11-24",
+        "maintainer": "John Muschelli <muschellij2 at gmail.com>",
+        "needscompilation": "no"
+      }
     },
     {
       "id": 2249,
@@ -1572,18 +1572,6 @@
       "hash": "bb97f0a59b33d108b69598efefd2cf3e5ebaa0c137eac5bf823ab26a852bc69e",
       "removed": false,
       "title": "CRAN: Package actisensorlog",
-      "fields": {
-        "author": "John Muschelli [aut, cre]",
-        "depends": "R (≥ 4.1.0)",
-        "imports": "actibase (≥ 0.8.0), actiread , assertthat , dplyr , geosphere , janitor , lubridate , lutz , tidyr",
-        "license": "GPL-3",
-        "package": "actisensorlog",
-        "version": "0.3.0",
-        "suggests": "testthat (≥ 3.0.0), covr , knitr , rmarkdown",
-        "published": "2026-10-22",
-        "maintainer": "John Muschelli <muschellij2 at gmail.com>",
-        "needscompilation": "no"
-      },
       "blocks": [
         {
           "text": "actisensorlog: Summarize 'SensorLog'/'SensorLogger' Activity Data",
@@ -1700,7 +1688,19 @@
           "text": "Please use the canonical form https://CRAN.R-project.org/package=actisensorlog to link to this page.",
           "type": "p"
         }
-      ]
+      ],
+      "fields": {
+        "author": "John Muschelli [aut, cre]",
+        "depends": "R (≥ 4.1.0)",
+        "imports": "actibase (≥ 0.8.0), actiread , assertthat , dplyr , geosphere , janitor , lubridate , lutz , tidyr",
+        "license": "GPL-3",
+        "package": "actisensorlog",
+        "version": "0.3.0",
+        "suggests": "testthat (≥ 3.0.0), covr , knitr , rmarkdown",
+        "published": "2026-10-22",
+        "maintainer": "John Muschelli <muschellij2 at gmail.com>",
+        "needscompilation": "no"
+      }
     },
     {
       "id": 2250,
@@ -1710,18 +1710,6 @@
       "hash": "ce67e3c383f15dda3837341c7729d09ff955cfadc8b801a46010e45beb776209",
       "removed": false,
       "title": "CRAN: Package actisomni",
-      "fields": {
-        "author": "John Muschelli [aut, cre]",
-        "depends": "R (≥ 4.1.0)",
-        "imports": "actibase (≥ 0.8.0), dplyr , lubridate , assertthat , tibble , stats , asleep (≥ 0.4.0), sleeper",
-        "license": "GPL-3",
-        "package": "actisomni",
-        "version": "0.5.0",
-        "suggests": "testthat (≥ 3.0.0), utils , covr , knitr , httr , rmarkdown , data.table , reticulate , callr , GGIR , rlang , actimetrics , actiread , rester",
-        "published": "2026-11-13",
-        "maintainer": "John Muschelli <muschellij2 at gmail.com>",
-        "needscompilation": "no"
-      },
       "blocks": [
         {
           "text": "actisomni: Create Sleep Measures of Actigraphy and Activity Analysis",
@@ -1838,17 +1826,28 @@
           "text": "Please use the canonical form https://CRAN.R-project.org/package=actisomni to link to this page.",
           "type": "p"
         }
-      ]
+      ],
+      "fields": {
+        "author": "John Muschelli [aut, cre]",
+        "depends": "R (≥ 4.1.0)",
+        "imports": "actibase (≥ 0.8.0), dplyr , lubridate , assertthat , tibble , stats , asleep (≥ 0.4.0), sleeper",
+        "license": "GPL-3",
+        "package": "actisomni",
+        "version": "0.5.0",
+        "suggests": "testthat (≥ 3.0.0), utils , covr , knitr , httr , rmarkdown , data.table , reticulate , callr , GGIR , rlang , actimetrics , actiread , rester",
+        "published": "2026-11-13",
+        "maintainer": "John Muschelli <muschellij2 at gmail.com>",
+        "needscompilation": "no"
+      }
     },
     {
       "id": 2614,
       "url": "https://r-pkg.org/pkg/AATtools",
       "site": "metacran",
-      "version": 1,
-      "hash": "162563f9196494c5e520ab91ab8df5ce09a37e6b00fc7addd9f5df7f097210fc",
+      "version": 2,
+      "hash": "6f393fed75a445305f8d320a91b70c51d2b740c7fdbc61e57d32006a68488470",
       "removed": false,
       "title": "AATtools @ METACRAN",
-      "fields": {},
       "blocks": [
         {
           "text": "AATtools",
@@ -1966,17 +1965,23 @@
           "text": "Report a bug",
           "type": "h4"
         }
-      ]
+      ],
+      "fields": {
+        "authors": "Sercan Kahveci [aut, cre]",
+        "imports": "magrittr , dplyr , doParallel , foreach",
+        "license": "GPL-3",
+        "package": "AATtools",
+        "version": "0.0.3"
+      }
     },
     {
       "id": 2625,
       "url": "https://r-pkg.org/pkg/ABACUS",
       "site": "metacran",
-      "version": 1,
-      "hash": "c5efa3330e31e9e47713ff9feb901dc0f95314f47be1866791f6eadc2942859e",
+      "version": 2,
+      "hash": "0c60b0bd2b884461b73f19c69fcc0c259817f4e853717f3809b6bd0b20efe1e1",
       "removed": false,
       "title": "ABACUS @ METACRAN",
-      "fields": {},
       "blocks": [
         {
           "text": "ABACUS",
@@ -2098,17 +2103,24 @@
           "text": "Report a bug",
           "type": "h4"
         }
-      ]
+      ],
+      "fields": {
+        "authors": "Mintu Nath [aut, cre]",
+        "imports": "ggplot2 , shiny",
+        "license": "GPL-3",
+        "package": "ABACUS",
+        "version": "1.0.0",
+        "suggests": "rmarkdown , knitr"
+      }
     },
     {
       "id": 2612,
       "url": "https://r-pkg.org/pkg/a11yShiny",
       "site": "metacran",
-      "version": 1,
-      "hash": "88fdb2e03989daaef6d1992ed15035c0f7c58701029d5c43bebc7cdc40d6d73e",
+      "version": 2,
+      "hash": "0dad1ba3a8775d4ef4ab3e350f70395f40eab5130fc66ba6c84a2ef065fb9ebd",
       "removed": false,
       "title": "a11yShiny @ METACRAN",
-      "fields": {},
       "blocks": [
         {
           "text": "a11yShiny",
@@ -2139,8 +2151,16 @@
           "type": "p"
         },
         {
+          "text": "install.packages(\"devtools\")\ndevtools::install_git(\"https://gitlab.opencode.de/bmbf/datenlabor/barrierefrei-r.git\")",
+          "type": "pre"
+        },
+        {
           "text": "Alternatively, clone the repository and use renv for reproducible dependency management:",
           "type": "p"
+        },
+        {
+          "text": "# Set your working directory to the package root\nsetwd(\"path/to/barrierefrei-r\")\n\nrenv::init()\nrenv::install(\".\")\nrenv::snapshot()",
+          "type": "pre"
         },
         {
           "text": "Getting Started",
@@ -2151,12 +2171,24 @@
           "type": "p"
         },
         {
+          "text": "library(a11yShiny)\n\nui <- a11y_fluidPage(\n  lang = \"de\",\n  title = \"Accessible Demo\",\n  a11y_fluidRow(\n    a11y_column(6, a11y_actionButton(\"go\", label = \"Go!\")),\n    a11y_column(6, a11y_selectInput(\"sel\", label = \"Choose\", choices = 1:3))\n  )\n)",
+          "type": "pre"
+        },
+        {
           "text": "For accessible DataTables and basic line/bar charts:",
           "type": "p"
         },
         {
+          "text": "output$tbl <- a11y_renderDataTable({ head(iris, 10) }, lang = \"de\")\n\noutput$plt <- renderPlotly({\n  p <- a11y_ggplot2_line(data = iris, x = ~Species, y = ~Sepal.Length)\n  plotly::ggplotly(p)\n})",
+          "type": "pre"
+        },
+        {
           "text": "A full demo app is included in the package:",
           "type": "p"
+        },
+        {
+          "text": "shiny::runApp(system.file(\"examples\", \"demo\", \"app.R\", package = \"a11yShiny\"))",
+          "type": "pre"
         },
         {
           "text": "For detailed documentation on each function, see the package reference ( ?a11y_fluidPage , ?a11y_actionButton , etc.) and the examples in inst/examples/ .",
@@ -2291,6 +2323,10 @@
             "Sets KeyTab keyboard navigation as default.",
             "Optional clear contrast and focus styling with the class .a11y-dt : To enable CSS style, wrap dataTableOutput() in a div with a custom class, e.g.:"
           ]
+        },
+        {
+          "text": "div(class = \"a11y-dt\", DT::dataTableOutput(\"mytable\"))",
+          "type": "pre"
         },
         {
           "type": "ul",
@@ -2531,17 +2567,24 @@
           "text": "Report a bug",
           "type": "h4"
         }
-      ]
+      ],
+      "fields": {
+        "authors": "Jan Liebnitzky [aut, cre]",
+        "imports": "shiny , htmltools , DT , ggplot2 , rlang",
+        "license": "EUPL-1.2",
+        "package": "a11yShiny",
+        "version": "0.1.4",
+        "suggests": "devtools , covr , knitr , rmarkdown , bslib , testthat"
+      }
     },
     {
       "id": 2629,
       "url": "https://r-pkg.org/pkg/abctools",
       "site": "metacran",
-      "version": 1,
-      "hash": "de90871d046bdebab5d07e08f4a47ca8d572a89bd0a2f8a8bca10d2003259ebc",
+      "version": 2,
+      "hash": "e38875a37d44d4ad7c266525d689920774eceb2e72062f638ad2bec37b00d105",
       "removed": false,
       "title": "abctools @ METACRAN",
-      "fields": {},
       "blocks": [
         {
           "text": "abctools",
@@ -2671,17 +2714,24 @@
           "text": "Report a bug",
           "type": "h4"
         }
-      ]
+      ],
+      "fields": {
+        "authors": "Matt Nunes [aut, cre] , Dennis Prangle [aut] , Guilherme Rodrigues [ctb]",
+        "imports": "methods",
+        "license": "GPL (>= 2)",
+        "package": "abctools",
+        "version": "1.1.8",
+        "suggests": "ggplot2 , abc.data"
+      }
     },
     {
       "id": 2638,
       "url": "https://r-pkg.org/pkg/abind",
       "site": "metacran",
-      "version": 1,
-      "hash": "3b6d9ad2e6b677431db03eed92b2c7050168c1634e3ebecccdcf0a8e2f7a7602",
+      "version": 2,
+      "hash": "cc8a80284eea469e89dceb69261cc0f61eb92e0c32a07285f9284b03f4b4373f",
       "removed": false,
       "title": "abind @ METACRAN",
-      "fields": {},
       "blocks": [
         {
           "text": "abind",
@@ -2807,7 +2857,14 @@
           "text": "Report a bug",
           "type": "h4"
         }
-      ]
+      ],
+      "fields": {
+        "authors": "Tony Plate [aut, cre] , Richard Heiberger [aut]",
+        "imports": "methods , utils",
+        "license": "MIT + file LICENSE",
+        "package": "abind",
+        "version": "1.4-8"
+      }
     },
     {
       "id": 2429,
@@ -2817,13 +2874,6 @@
       "hash": "64d8cdc56323dbe5cdbb78f25db949d7d60f84e0c67994addf764cd90c1b1aba",
       "removed": false,
       "title": "a11yShiny: Accessibility Enhancements to Popular R Shiny Functions version 0.1.4 from CRAN",
-      "fields": {
-        "author": "Jan Liebnitzky [aut, cre]",
-        "license": "EUPL-1.2",
-        "package": "a11yShiny",
-        "version": "0.1.4",
-        "maintainer": "Jan Liebnitzky <datenlabor@bmftr.bund.de>"
-      },
       "blocks": [
         {
           "text": "a11yShiny Accessibility Enhancements to Popular R Shiny Functions",
@@ -2941,7 +2991,14 @@
           "text": "For more information on customizing the embed code, read Embedding Snippets .",
           "type": "p"
         }
-      ]
+      ],
+      "fields": {
+        "author": "Jan Liebnitzky [aut, cre]",
+        "license": "EUPL-1.2",
+        "package": "a11yShiny",
+        "version": "0.1.4",
+        "maintainer": "Jan Liebnitzky <datenlabor@bmftr.bund.de>"
+      }
     },
     {
       "id": 2456,
@@ -2951,13 +3008,6 @@
       "hash": "1acc46cda7061976b85f5cfac5c854711815922e9ebadec6bd6b790027a43bff",
       "removed": false,
       "title": "abctools: Tools for ABC Analyses version 1.1.7 from CRAN",
-      "fields": {
-        "author": "Matt Nunes [aut, cre], Dennis Prangle [aut], Guilherme Rodrigues [ctb]",
-        "license": "GPL (>= 2)",
-        "package": "abctools",
-        "version": "1.1.7",
-        "maintainer": "Matt Nunes <nunesrpackages@gmail.com>"
-      },
       "blocks": [
         {
           "text": "abctools Tools for ABC Analyses",
@@ -3074,7 +3124,14 @@
           "text": "For more information on customizing the embed code, read Embedding Snippets .",
           "type": "p"
         }
-      ]
+      ],
+      "fields": {
+        "author": "Matt Nunes [aut, cre], Dennis Prangle [aut], Guilherme Rodrigues [ctb]",
+        "license": "GPL (>= 2)",
+        "package": "abctools",
+        "version": "1.1.7",
+        "maintainer": "Matt Nunes <nunesrpackages@gmail.com>"
+      }
     },
     {
       "id": 2467,
@@ -3084,13 +3141,6 @@
       "hash": "1228c4466af00ef648cce460920273783f1c399b7ef1b5e4e7e6694f09da6e61",
       "removed": false,
       "title": "abind: Combine Multidimensional Arrays version 1.4-8 from CRAN",
-      "fields": {
-        "author": "Tony Plate [aut, cre], Richard Heiberger [aut]",
-        "license": "MIT + file LICENSE",
-        "package": "abind",
-        "version": "1.4-8",
-        "maintainer": "Tony Plate <tplate@acm.org>"
-      },
       "blocks": [
         {
           "text": "abind Combine Multidimensional Arrays",
@@ -3187,7 +3237,14 @@
           "text": "For more information on customizing the embed code, read Embedding Snippets .",
           "type": "p"
         }
-      ]
+      ],
+      "fields": {
+        "author": "Tony Plate [aut, cre], Richard Heiberger [aut]",
+        "license": "MIT + file LICENSE",
+        "package": "abind",
+        "version": "1.4-8",
+        "maintainer": "Tony Plate <tplate@acm.org>"
+      }
     },
     {
       "id": 2529,
@@ -3197,13 +3254,6 @@
       "hash": "5dc6f992d57fb207e705c026d86c1f0d627e1de3a2c0ca4c51ea24b2d1408628",
       "removed": false,
       "title": "acepack: ACE and AVAS for Selecting Multiple Regression Transformations version 1.6.1 from CRAN",
-      "fields": {
-        "author": "Phil Spector [aut], Jerome Friedman [aut], Robert Tibshirani [aut], Thomas Lumley [aut], Shawn Garbett [cre, aut] (<https://orcid.org/0000-0003-4079-5621>), Jonathan Baron [aut], Bernhard Klar [aut], Scott Chasalow [aut]",
-        "license": "MIT + file LICENSE",
-        "package": "acepack",
-        "version": "1.6.1",
-        "maintainer": "Shawn Garbett <shawn.garbett@vumc.org>"
-      },
       "blocks": [
         {
           "text": "acepack ACE and AVAS for Selecting Multiple Regression Transformations",
@@ -3305,7 +3355,14 @@
           "text": "For more information on customizing the embed code, read Embedding Snippets .",
           "type": "p"
         }
-      ]
+      ],
+      "fields": {
+        "author": "Phil Spector [aut], Jerome Friedman [aut], Robert Tibshirani [aut], Thomas Lumley [aut], Shawn Garbett [cre, aut] (<https://orcid.org/0000-0003-4079-5621>), Jonathan Baron [aut], Bernhard Klar [aut], Scott Chasalow [aut]",
+        "license": "MIT + file LICENSE",
+        "package": "acepack",
+        "version": "1.6.1",
+        "maintainer": "Shawn Garbett <shawn.garbett@vumc.org>"
+      }
     },
     {
       "id": 2567,
@@ -3315,13 +3372,6 @@
       "hash": "c4efebdcadf53382f986173279ae35fb717435fc5cca0daccfcc2a470ed11957",
       "removed": false,
       "title": "actibase: Baseline Functions for Actigraphy and Activity Processing and Analysis version 0.6.0 from CRAN",
-      "fields": {
-        "author": "John Muschelli [aut, cre] (ORCID: <https://orcid.org/0000-0001-6469-1750>)",
-        "license": "GPL-3",
-        "package": "actibase",
-        "version": "0.6.0",
-        "maintainer": "John Muschelli <muschellij2@gmail.com>"
-      },
       "blocks": [
         {
           "text": "actibase Baseline Functions for Actigraphy and Activity Processing and Analysis",
@@ -3448,7 +3498,14 @@
           "text": "For more information on customizing the embed code, read Embedding Snippets .",
           "type": "p"
         }
-      ]
+      ],
+      "fields": {
+        "author": "John Muschelli [aut, cre] (ORCID: <https://orcid.org/0000-0001-6469-1750>)",
+        "license": "GPL-3",
+        "package": "actibase",
+        "version": "0.6.0",
+        "maintainer": "John Muschelli <muschellij2@gmail.com>"
+      }
     },
     {
       "id": 2573,
@@ -3458,13 +3515,6 @@
       "hash": "0c44c46c71ccbf24051f8b87896ff3853865cfec211ff16782883e0aad2986d3",
       "removed": false,
       "title": "actiread: Baseline Package for Reading Actigraphy and Activity Data version 0.10.0 from CRAN",
-      "fields": {
-        "author": "John Muschelli [aut, cre] (ORCID: <https://orcid.org/0000-0001-6469-1750>)",
-        "license": "GPL-3",
-        "package": "actiread",
-        "version": "0.10.0",
-        "maintainer": "John Muschelli <muschellij2@gmail.com>"
-      },
       "blocks": [
         {
           "text": "actiread Baseline Package for Reading Actigraphy and Activity Data",
@@ -3582,7 +3632,14 @@
           "text": "For more information on customizing the embed code, read Embedding Snippets .",
           "type": "p"
         }
-      ]
+      ],
+      "fields": {
+        "author": "John Muschelli [aut, cre] (ORCID: <https://orcid.org/0000-0001-6469-1750>)",
+        "license": "GPL-3",
+        "package": "actiread",
+        "version": "0.10.0",
+        "maintainer": "John Muschelli <muschellij2@gmail.com>"
+      }
     }
   ]
 }

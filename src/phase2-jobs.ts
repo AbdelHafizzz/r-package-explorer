@@ -1,4 +1,5 @@
 import type { PoolClient } from "pg";
+import { indexPage, refreshIndexState } from "./indexing.ts";
 import { createModelProvider, hashModelInput, type ModelMessage, type Usage } from "./model-provider.ts";
 
 export const requestKinds = ["index_page", "extract_chunk", "embed_chunk", "embed_query", "answer"] as const;
@@ -37,24 +38,7 @@ export function modelConfiguration(): ModelConfig {
 
 export async function executeModelJob(c: PoolClient, kind: Phase2RequestKind, payload: Record<string, unknown>) {
   validateModelRequest(kind, payload);
-  if (kind === "index_page") {
-    const row = (await c.query(`SELECT p.id,p.version,p.hash,p.removed,p.url FROM pages p
-      JOIN versions v ON (v.page_id,v.version)=(p.id,p.version) WHERE p.id=$1 FOR SHARE OF p`, [payload.pageId])).rows[0];
-    if (!row || row.removed) throw new Error("No current document available for indexing");
-    if (payload._documentVersion !== row.version || payload._documentHash !== row.hash) {
-      throw new Error("Document changed after submission; submit its current version");
-    }
-    const url = new URL(row.url);
-    const eligible = url.protocol === "https:" && !url.search && !url.hash && !url.username && !url.password && (
-      (url.hostname === "cran.r-project.org" && /^\/web\/packages\/[A-Za-z][A-Za-z0-9.]*\/index.html$/.test(url.pathname)) ||
-      (url.hostname === "rdrr.io" && /^\/cran\/[A-Za-z][A-Za-z0-9.]*\/$/.test(url.pathname)) ||
-      (url.hostname === "r-pkg.org" && /^\/pkg\/[A-Za-z][A-Za-z0-9.]*$/.test(url.pathname)));
-    await c.query(`INSERT INTO phase2_index_state(page_id,document_version,document_hash,config_hash,status)
-      VALUES($1,$2,$3,$4,$5) ON CONFLICT DO NOTHING`,
-    [row.id, row.version, row.hash, payload.configHash, eligible ? "pending" : "excluded"]);
-    return { result: { pageId: row.id, documentVersion: row.version, documentHash: row.hash,
-      stage: eligible ? "prepared_for_chunking" : "excluded", configHash: payload.configHash }, usage: undefined };
-  }
+  if (kind === "index_page") return indexPage(c, payload);
   const config = payload._modelConfig as ModelConfig | undefined;
   const provider = createModelProvider(config?.name);
   // Requests keep their selected model names even when worker defaults change.
@@ -71,9 +55,11 @@ async function runModel(c: PoolClient, provider: ReturnType<typeof createModelPr
     if (kind === "embed_chunk" && payload.chunkId) {
       const chunk = (await c.query(`SELECT c.content FROM phase2_chunks c JOIN pages p ON p.id=c.page_id
         WHERE c.id=$1 AND c.document_version=p.version AND c.document_hash=p.hash AND NOT p.removed`, [payload.chunkId])).rows[0];
-      if (!chunk || chunk.content !== payload.text) throw new Error("Chunk embedding input must match its current chunk text");
+      if (!chunk) return { result: { stage: "superseded" } };
+      if (chunk.content !== payload.text) throw new Error("Chunk embedding input must match its current chunk text");
     }
     const digest = await provider.modelDigest(provider.embeddingModel);
+    if (payload._expectedEmbeddingDigest && payload._expectedEmbeddingDigest !== digest) throw new Error("Embedding model digest changed; register a new index configuration");
     const revision = ((payload._modelConfig as ModelConfig | undefined)?.revision || "1") + "/task-prefix-v1";
     const modelKey = hashModelInput({ provider: provider.name, model: provider.embeddingModel, digest, revision });
     const input = embeddingInput(provider.embeddingModel, payload.text as string, kind);
@@ -91,6 +77,10 @@ async function runModel(c: PoolClient, provider: ReturnType<typeof createModelPr
     if (kind === "embed_chunk" && payload.chunkId) {
       await c.query(`INSERT INTO phase2_chunk_embeddings(chunk_id,model_key,input_hash) VALUES($1,$2,$3)
         ON CONFLICT(chunk_id,model_key) DO UPDATE SET input_hash=excluded.input_hash`, [payload.chunkId, modelKey, inputHash]);
+    }
+    if (payload.chunkId && payload._indexConfigHash) {
+      const chunk = (await c.query("SELECT page_id,document_version,config_hash FROM phase2_chunks WHERE id=$1", [payload.chunkId])).rows[0];
+      await refreshIndexState(c, chunk.page_id, chunk.document_version, chunk.config_hash);
     }
     return { result: { vector: output.vector, modelKey, inputHash }, cached: Boolean(cached), usage: output.usage,
       model: provider.embeddingModel, operation: "embedding", provider: provider.name };

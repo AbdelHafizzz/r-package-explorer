@@ -102,6 +102,16 @@ async function handle(req: IncomingMessage, res: ServerResponse) {
   if ((method === "POST" || path.startsWith("/dlq")) && role !== "admin") return send(res, {
     error: "Admin role required"
   }, 403);
+  if (path === "/phase2/index-configs" && method === "GET") {
+    return send(res, (await pool.query("SELECT hash,name,configuration,active FROM phase2_index_configs ORDER BY name,hash")).rows);
+  }
+  if (path === "/phase2/index-status" && method === "GET") {
+    const pageId = u.searchParams.get("pageId");
+    if (!pageId || !/^[1-9]\d*$/.test(pageId)) return send(res, { error: "A positive pageId is required" }, 400);
+    return send(res, (await pool.query(`SELECT s.*,
+      (SELECT count(*)::int FROM phase2_chunks c WHERE (c.page_id,c.document_version,c.config_hash)=(s.page_id,s.version,s.config_hash)) AS chunks
+      FROM phase2_current_index_status s WHERE page_id=$1 ORDER BY config_hash`, [pageId])).rows);
+  }
   if (path === "/phase2/requests" && method === "POST") {
     const b = await body(req);
     try {

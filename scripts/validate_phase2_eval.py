@@ -175,8 +175,8 @@ def load_export(path):
 
 
 def render_review(question_set):
-    lines = ["# Step 2 question review", "",
-             "Corpus revision: `" + question_set["corpus_revision"] + "`. Agent-checked against stored source blocks; awaiting user acceptance.",
+    lines = ["# Evaluation question review", "",
+             "Corpus revision: `" + question_set["corpus_revision"] + "`. Agent-checked against stored source blocks; this corpus revision awaits user acceptance.",
              "", "Generated from `questions.json`; edit JSON first and regenerate this view.", ""]
     for question in question_set["questions"]:
         lines.extend(["## " + question["id"] + " - " + question["category"], "",

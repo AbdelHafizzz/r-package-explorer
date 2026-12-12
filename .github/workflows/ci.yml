@@ -11,5 +11,8 @@ jobs:
       - run: docker compose run --rm --no-deps worker npm test
       - run: docker compose up -d --scale worker=2
       - run: python3 scripts/evidence.py smoke
+      - run: docker compose exec -T db createdb -U apparel phase2_step4_check
+      - run: docker compose run --rm --no-deps -e POSTGRES_DB=phase2_step4_check worker ./node_modules/.bin/tsx scripts/migrate.ts
+      - run: docker compose run --rm --no-deps -e POSTGRES_DB=phase2_step4_check worker ./node_modules/.bin/tsx scripts/verify-phase2-indexing.ts
       - if: failure()
         run: docker compose logs --tail 100 api worker migrate

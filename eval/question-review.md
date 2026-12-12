@@ -1,6 +1,6 @@
-# Step 2 question review
+# Evaluation question review
 
-Corpus revision: `phase2-2026-12-11-v1`. Agent-checked against stored source blocks; awaiting user acceptance.
+Corpus revision: `phase2-2026-12-12-v2`. Agent-checked against stored source blocks; this corpus revision was accepted with Step 4 on December 12, 2026.
 
 Generated from `questions.json`; edit JSON first and regenerate this view.
 
@@ -90,7 +90,7 @@ What AATtools version is displayed on the stored METACRAN page?
 
 **Expected answer:** 0.0.3.
 
-Source: [https://r-pkg.org/pkg/AATtools](https://r-pkg.org/pkg/AATtools); document 2614, version 1.
+Source: [https://r-pkg.org/pkg/AATtools](https://r-pkg.org/pkg/AATtools); document 2614, version 2.
 
 > 0.0.3 by Sercan Kahveci , 2 years ago
 
@@ -100,7 +100,7 @@ Which WCAG version and conformance level does the stored METACRAN a11yShiny desc
 
 **Expected answer:** WCAG 2.1 AA.
 
-Source: [https://r-pkg.org/pkg/a11yShiny](https://r-pkg.org/pkg/a11yShiny); document 2612, version 1.
+Source: [https://r-pkg.org/pkg/a11yShiny](https://r-pkg.org/pkg/a11yShiny); document 2612, version 2.
 
 > Accessible wrappers for popular 'shiny' UI components, enforcing ARIA attributes and structural requirements in line with BITV 2.0 (Barrierefreie-Informationstechnik-Verordnung) and WCAG 2.1 AA. Covers action buttons, text and select inputs, fluid page layouts with HTML landmarks and skip links, 'DT' data tables, and bar and line graphs from 'ggplot2'. Components validate label presence, expose keyboard-accessible ARIA states, and provide a high-contrast toggle. This package was developed by d-fine GmbH on behalf of the German Federal Ministry of Research, Technology and Space (BMFTR).
 
@@ -156,7 +156,7 @@ Source: [https://cran.r-project.org/web/packages/AATtools/index.html](https://cr
 
 > License: | GPL-3
 
-Source: [https://r-pkg.org/pkg/AATtools](https://r-pkg.org/pkg/AATtools); document 2614, version 1.
+Source: [https://r-pkg.org/pkg/AATtools](https://r-pkg.org/pkg/AATtools); document 2614, version 2.
 
 > GPL-3 license
 
@@ -170,7 +170,7 @@ Source: [https://cran.r-project.org/web/packages/a11yShiny/index.html](https://c
 
 > Accessible wrappers for popular 'shiny' UI components, enforcing ARIA attributes and structural requirements in line with BITV 2.0 (Barrierefreie-Informationstechnik-Verordnung) and WCAG 2.1 AA. Covers action buttons, text and select inputs, fluid page layouts with HTML landmarks and skip links, 'DT' data tables, and bar and line graphs from 'ggplot2'. Components validate label presence, expose keyboard-accessible ARIA states, and provide a high-contrast toggle. This package was developed by d-fine GmbH on behalf of the German Federal Ministry of Research, Technology and Space (BMFTR).
 
-Source: [https://r-pkg.org/pkg/ABACUS](https://r-pkg.org/pkg/ABACUS); document 2625, version 1.
+Source: [https://r-pkg.org/pkg/ABACUS](https://r-pkg.org/pkg/ABACUS); document 2625, version 2.
 
 > A set of Shiny apps for effective communication and understanding in statistics. The current version includes properties of normal distribution, properties of sampling distribution, one-sample z and t tests, two samples independent (unpaired) t test and analysis of variance.
 

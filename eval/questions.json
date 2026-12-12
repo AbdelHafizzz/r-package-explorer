@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "corpus_revision": "phase2-2026-12-11-v1",
+  "corpus_revision": "phase2-2026-12-12-v2",
   "questions": [
     {
       "id": "sf01",
@@ -307,8 +307,8 @@
         {
           "source_url": "https://r-pkg.org/pkg/AATtools",
           "document_id": "2614",
-          "document_version": 1,
-          "content_hash": "162563f9196494c5e520ab91ab8df5ce09a37e6b00fc7addd9f5df7f097210fc",
+          "document_version": 2,
+          "content_hash": "6f393fed75a445305f8d320a91b70c51d2b740c7fdbc61e57d32006a68488470",
           "locator": [
             "blocks",
             5,
@@ -342,8 +342,8 @@
         {
           "source_url": "https://r-pkg.org/pkg/a11yShiny",
           "document_id": "2612",
-          "document_version": 1,
-          "content_hash": "88fdb2e03989daaef6d1992ed15035c0f7c58701029d5c43bebc7cdc40d6d73e",
+          "document_version": 2,
+          "content_hash": "0dad1ba3a8775d4ef4ab3e350f70395f40eab5130fc66ba6c84a2ef065fb9ebd",
           "locator": [
             "blocks",
             2,
@@ -541,8 +541,8 @@
         {
           "source_url": "https://r-pkg.org/pkg/AATtools",
           "document_id": "2614",
-          "document_version": 1,
-          "content_hash": "162563f9196494c5e520ab91ab8df5ce09a37e6b00fc7addd9f5df7f097210fc",
+          "document_version": 2,
+          "content_hash": "6f393fed75a445305f8d320a91b70c51d2b740c7fdbc61e57d32006a68488470",
           "locator": [
             "blocks",
             10,
@@ -588,8 +588,8 @@
         {
           "source_url": "https://r-pkg.org/pkg/ABACUS",
           "document_id": "2625",
-          "document_version": 1,
-          "content_hash": "c5efa3330e31e9e47713ff9feb901dc0f95314f47be1866791f6eadc2942859e",
+          "document_version": 2,
+          "content_hash": "0c60b0bd2b884461b73f19c69fcc0c259817f4e853717f3809b6bd0b20efe1e1",
           "locator": [
             "blocks",
             2,
@@ -1563,10 +1563,16 @@
             "pattern": "(?:support|subscription).{0,80}(?:\\$|USD|price|monthly)",
             "source_url": "https://r-pkg.org/pkg/viewpoly",
             "matched_text": "supported by Breeding-Insight . Funded by USD"
+          },
+          {
+            "pattern": "(?:support|subscription).{0,80}(?:\\$|USD|price|monthly)",
+            "source_url": "https://r-pkg.org/pkg/SelectBoost",
+            "matched_text": "support: num [1:10] 1 1 1 0 0 0 0 0 0 0\\n#>  $"
           }
         ],
         "reason": "No paid support pricing is stated. Global search hits are mathematical support notation and unrelated funding text, not an a11yShiny subscription. Its license does not establish a support price.",
-        "limitation": "Keyword checks supplement direct inspection; zero matches alone do not prove absence."
+        "limitation": "Keyword checks supplement direct inspection; zero matches alone do not prove absence.",
+        "rebase_review": "Re-extracted SelectBoost code includes an R list's numeric support vector followed by the next $ component. This is program output, not a paid support subscription or an a11yShiny price. The expected refusal is unchanged."
       }
     },
     {
