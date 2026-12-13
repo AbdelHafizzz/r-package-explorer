@@ -1,6 +1,6 @@
 # Phase 2 implementation plan: RAG and GraphRAG
 
-Status: Track 1 confirmed. Steps 1-4 accepted and merged into `main`. Step 4 merged through [PR #2](https://github.com/AbdelHafizzz/r-package-explorer/pull/2) on December 12, 2026 (`7d3b821`), with both GitHub CI runs passing. Step 5 is complete and reverified on December 13, 2026; the user authorized finishing, pushing, and continuing to Step 6. Steps 6-10 have not started.
+Status: Track 1 confirmed. Steps 1-5 are merged into `main`. Step 5 was reverified and pushed on December 13, 2026 (`94e278a`, merge `20051cd`) under the user's authorization to finish, publish, and continue. Step 6 has started on `phase2/step-06-graph-extraction`; its candidate validator is tested, but extraction and persistence integration remain unfinished. Steps 7-10 have not started.
 
 Assignment: *Distributed Web Scraper - Phase 2: RAG and GraphRAG*, dated November 22, 2026.
 
@@ -152,6 +152,8 @@ Result: [Step 5 backend and reproduction](phase2-step5-rag.md). Asynchronous hyb
 - Baseline RAG can be evaluated independently of graph extraction.
 
 ## Step 6 - Build graph extraction, resolution, and updates
+
+Progress: [Step 6 checkpoint and remaining work](phase2-step6-graph.md). The ontology-constrained candidate validation boundary and adversarial tests are implemented. This is an initial checkpoint, not completion of the acceptance criteria.
 
 ### Work
 
