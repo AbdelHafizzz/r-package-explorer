@@ -112,7 +112,7 @@ When you have a remote, push branch main and confirm passing CI before submittin
 
 ## Where to read the code
 
-Phase 2 Step 4 adds [version-aware chunking and indexing](docs/phase2-step4-indexing.md). [Step 5 adds baseline hybrid RAG](docs/phase2-step5-rag.md): queued `/search/hybrid` and `/ask` requests, status polling, validated claim-level citations, refusals, and current-evidence checks. The Ask UI and GraphRAG remain later steps.
+Phase 2 Step 4 adds [version-aware chunking and indexing](docs/phase2-step4-indexing.md). [Step 5 adds baseline hybrid RAG](docs/phase2-step5-rag.md): queued `/search/hybrid` and `/ask` requests, status polling, validated claim-level citations, refusals, and current-evidence checks. [Step 6 adds graph construction](docs/phase2-step6-graph.md): queued extraction, ontology validation, evidence-backed entity resolution and update handling, with a [20-merge audit](graph/merge-audit.md). Its verified live graph covers twelve sampled pages; full-corpus extraction is available through the documented script. The Ask UI and GraphRAG retrieval remain later steps.
 
 | Question | Files |
 |---|---|

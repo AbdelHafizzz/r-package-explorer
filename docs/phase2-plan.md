@@ -1,6 +1,6 @@
 # Phase 2 implementation plan: RAG and GraphRAG
 
-Status: Track 1 confirmed. Steps 1-5 are merged into `main`. Step 5 was reverified and pushed on December 13, 2026 (`94e278a`, merge `20051cd`) under the user's authorization to finish, publish, and continue. Step 6 has started on `phase2/step-06-graph-extraction`; its candidate validator is tested, but extraction and persistence integration remain unfinished. Steps 7-10 have not started.
+Status: Track 1 confirmed. Steps 1-5 are merged into `main`. Step 5 was reverified and pushed on December 13, 2026 (`94e278a`, merge `20051cd`). Step 6 is implemented and verified on `phase2/step-06-graph-extraction`, including queued extraction, resolution, persistence, update handling and a 20-merge audit. Its live graph covers twelve sampled pages; broader indexing is available through the registration script. Step 6 awaits acceptance/merge. Steps 7-10 have not started.
 
 Assignment: *Distributed Web Scraper - Phase 2: RAG and GraphRAG*, dated November 22, 2026.
 
@@ -153,7 +153,7 @@ Result: [Step 5 backend and reproduction](phase2-step5-rag.md). Asynchronous hyb
 
 ## Step 6 - Build graph extraction, resolution, and updates
 
-Progress: [Step 6 checkpoint and remaining work](phase2-step6-graph.md). The ontology-constrained candidate validation boundary and adversarial tests are implemented. This is an initial checkpoint, not completion of the acceptance criteria.
+Result: [Step 6 implementation and reproduction](phase2-step6-graph.md), [verification](phase2-step6-verification.json), [live graph evidence](phase2-step6-live-verification.json), and [20-merge audit](../graph/merge-audit.md). Two-worker lifecycle tests and the Step 5 regression passed. Current-only evidence views, stale-fact pruning, independent support preservation, queued/cached inference, conservative resolution and rejection logging are implemented. The twelve-page live sample has 53 nodes and 53 edges; thirteen rejected model drafts retain valid selector facts. All existing crawl/index/embedding rows passed backup comparison. Pending acceptance and merge.
 
 ### Work
 
