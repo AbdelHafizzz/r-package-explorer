@@ -1,6 +1,6 @@
 # Phase 2 implementation plan: RAG and GraphRAG
 
-Status: Track 1 confirmed. Steps 1-7 are accepted and merged into `main` (Step 7: `e000d1f`). Step 8 is implemented and verified; the user authorized finalization and merge on December 13, 2026. The graph currently covers twelve sampled pages. Steps 9-10 have not started.
+Status: Track 1 confirmed. Steps 1-8 are accepted and merged into `main` (Step 7: `e000d1f`; Step 8: `c0e531f`). The user authorized Step 8 finalization and merge on December 13, 2026. The graph currently covers twelve sampled pages. Steps 9-10 have not started.
 
 Assignment: *Distributed Web Scraper - Phase 2: RAG and GraphRAG*, dated November 22, 2026.
 
