@@ -8,6 +8,7 @@ import {hashModelInput} from "../src/model-provider.ts";
 import {registerGraphConfig} from "../src/graph-extraction.ts";
 import {contentHash,type Content} from "../src/document.ts";
 import {runPhase2Job} from "../src/phase2-worker.ts";
+import {graphNeighborhood,resolveGraphEntities} from "../src/graph-retrieval.ts";
 if(!/^phase2_step6_check(?:_[a-z0-9]+)?$/.test(process.env.POSTGRES_DB||""))throw new Error("Use a fresh isolated phase2_step6_check database");
 let calls=0,retries=0,fail=true,logs="";
 const digest="6".repeat(64),children:ChildProcess[]=[];
@@ -61,12 +62,24 @@ try {
   const b=await seed("https://rdrr.io/cran/Alpha/",text,fields());
   const bad=await seed("https://r-pkg.org/pkg/Bad","Bad BAD MIT",fields("Bad"));
   const retry=await seed("https://r-pkg.org/pkg/Retry","Retry RETRY MIT",fields("Retry"));
+  const beta=await seed("https://r-pkg.org/pkg/Beta","Beta version 1.0. MIT. Depends: Alpha.",{...fields("Beta"),depends:"Alpha"});
   graphHash=await registerGraphConfig(indexHash);
   for(let i=0;i<2;i++){
     const child=spawn(process.execPath,["--experimental-strip-types","src/worker.ts"],{env:process.env,stdio:["ignore","pipe","pipe"]});
     children.push(child);child.stdout?.on("data",b=>{logs+=b;});child.stderr?.on("data",b=>{logs+=b;});
   }
   await state(a.chunk,"ready");await state(b.chunk,"ready");await state(bad.chunk,"rejected");await state(retry.chunk,"ready");
+  await state(beta.chunk,"ready");
+  await transaction(async c=>{
+    const scope={configHash:indexHash,sites:["cran","rdrr","metacran"]};
+    const seeds=await resolveGraphEntities(c,"Beta",scope);assert.equal(seeds.length,1);
+    const graph=await graphNeighborhood(c,seeds,scope,6,["DEPENDS_ON","PROVIDES_FUNCTION"],"outgoing");
+    assert.ok(graph.edges.some(e=>e.type==='PROVIDES_FUNCTION'&&e.depth===2));
+    assert.ok(graph.edges.length<=4,"cycle traversal terminates without path explosion");
+    assert.ok(graph.edges.every(e=>e.evidence.length>0&&e.evidence.length<=3));
+    const shallow=await graphNeighborhood(c,seeds,scope,1,["DEPENDS_ON","PROVIDES_FUNCTION"],"outgoing");
+    assert.ok(!shallow.edges.some(e=>e.type==='PROVIDES_FUNCTION'));
+  });
   assert.equal(retries,2);
   assert.equal(await count("SELECT count(*) FROM phase2_current_graph_edges WHERE type='PROVIDES_FUNCTION'"),1);
   assert.equal(await count("SELECT count(*) FROM phase2_current_graph_nodes WHERE canonical_key='R'"),0);

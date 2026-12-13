@@ -1,6 +1,6 @@
 # Phase 2 implementation plan: RAG and GraphRAG
 
-Status: Track 1 confirmed. Steps 1-6 are accepted and merged into `main`. Step 6 merged with user authorization on December 13, 2026 (`899cb38`), including queued extraction, resolution, persistence, update handling and a 20-merge audit. Its live graph covers twelve sampled pages; broader indexing is available through the registration script. The user requested a Step 8 branch next (`phase2/step-08-api-ui`). Step 7 remains unimplemented; creating the Step 8 branch does not complete or replace it. Implementation of Steps 7-10 has not started.
+Status: Track 1 confirmed. Steps 1-6 are accepted and merged into `main`. Step 7 is implemented on `phase2/step-07-graphrag`, with a verified two-hop answer and bounded, current-evidence traversal. The user authorized completing and merging Step 7, then implementing, verifying and merging Step 8. The graph currently covers twelve sampled pages. Steps 9-10 have not started.
 
 Assignment: *Distributed Web Scraper - Phase 2: RAG and GraphRAG*, dated November 22, 2026.
 
@@ -175,6 +175,8 @@ Result: [Step 6 implementation and reproduction](phase2-step6-graph.md), [verifi
 - Document updates remove obsolete facts without deleting independently supported facts.
 
 ## Step 7 - Implement GraphRAG retrieval
+
+Result: [GraphRAG implementation](phase2-step7-graphrag.md) and [live two-hop evidence](phase2-step7-live-verification.json). Queued graph/hybrid retrieval shares the citation/refusal contract, bounds recursive traversal, detects cycles, filters current site-scoped evidence and invalidates stale graph results. The user authorized completion and merge before Step 8.
 
 ### Work
 
