@@ -1,0 +1,283 @@
+{
+  "status": "passed",
+  "backend": "real_ollama",
+  "measuredAt": "2026-12-13T04:01:30.110Z",
+  "corpusRevision": "phase2-2026-12-12-v2",
+  "scope": "Seven selected examples, including two multi-source questions and all four reviewed unanswerable questions. Not a full retrieval/answer benchmark.",
+  "examples": [
+    {
+      "id": "371a1c15-322d-421a-a153-9c50eb31ee44",
+      "question": "What version of abctools is reported by the stored CRAN page?",
+      "expectedAnswer": "CRAN reports abctools 1.1.8.",
+      "answer": "The version of abctools reported by the stored CRAN page is 1.1.8. [C1.1]",
+      "refused": false,
+      "generationAttempts": 1,
+      "validationFailures": 0,
+      "durationMs": 4053,
+      "configHash": "29048587f3dac80fa43765c9b16e9e2be75e2f6ee112e7bc0038bb683888ac16",
+      "citations": [
+        {
+          "id": "C1.1",
+          "site": "cran",
+          "quote": "Version: | 1.1.8",
+          "pageId": "2272",
+          "chunkId": "56735f25-4bbc-4154-814d-fe0e5371499c",
+          "spanEnd": 290,
+          "sourceUrl": "https://cran.r-project.org/web/packages/abctools/index.html",
+          "spanStart": 274,
+          "evidenceId": "E1",
+          "offsetUnit": "unicode_code_points",
+          "documentHash": "0412273768bd574a072ee126c0a79c44517325006afd970d3b3a7301b7d8e78e",
+          "documentVersion": 1
+        }
+      ],
+      "retrievedSourceUrls": [
+        "https://cran.r-project.org/web/packages/abctools/index.html",
+        "https://cran.r-project.org/web/packages/abctools/index.html",
+        "https://cran.r-project.org/web/packages/abctools/index.html",
+        "https://cran.r-project.org/web/packages/abc.data/index.html",
+        "https://cran.r-project.org/web/packages/AdaptHyCensor/index.html",
+        "https://cran.r-project.org/web/packages/acousticTS/index.html",
+        "https://cran.r-project.org/web/packages/abcpp/index.html",
+        "https://cran.r-project.org/web/packages/adabag/index.html"
+      ]
+    },
+    {
+      "id": "52dafe90-6b9a-4255-b53b-ab540fa94ee5",
+      "question": "Compare the abctools versions reported by the stored CRAN and rdrr pages. Do they agree?",
+      "expectedAnswer": "No. CRAN reports 1.1.8; rdrr reports 1.1.7. These are source-specific observations, not a claim about the globally latest release.",
+      "answer": "The abctools version reported on CRAN is 1.1.8, while the version on rdrr.io is 1.1.7. They do not agree. [C1.1] [C1.2]",
+      "refused": false,
+      "generationAttempts": 1,
+      "validationFailures": 0,
+      "durationMs": 3031,
+      "configHash": "29048587f3dac80fa43765c9b16e9e2be75e2f6ee112e7bc0038bb683888ac16",
+      "citations": [
+        {
+          "id": "C1.1",
+          "site": "rdrr",
+          "quote": "Version | 1.1.7",
+          "pageId": "2456",
+          "chunkId": "038b3430-4fcc-4f8f-b58a-921d233b8ee6",
+          "spanEnd": 207,
+          "sourceUrl": "https://rdrr.io/cran/abctools/",
+          "spanStart": 192,
+          "evidenceId": "E1",
+          "offsetUnit": "unicode_code_points",
+          "documentHash": "1acc46cda7061976b85f5cfac5c854711815922e9ebadec6bd6b790027a43bff",
+          "documentVersion": 1
+        },
+        {
+          "id": "C1.2",
+          "site": "cran",
+          "quote": "Version: | 1.1.8",
+          "pageId": "2272",
+          "chunkId": "56735f25-4bbc-4154-814d-fe0e5371499c",
+          "spanEnd": 290,
+          "sourceUrl": "https://cran.r-project.org/web/packages/abctools/index.html",
+          "spanStart": 274,
+          "evidenceId": "E3",
+          "offsetUnit": "unicode_code_points",
+          "documentHash": "0412273768bd574a072ee126c0a79c44517325006afd970d3b3a7301b7d8e78e",
+          "documentVersion": 1
+        }
+      ],
+      "retrievedSourceUrls": [
+        "https://rdrr.io/cran/abctools/",
+        "https://r-pkg.org/pkg/abctools",
+        "https://cran.r-project.org/web/packages/abctools/index.html",
+        "https://cran.r-project.org/web/packages/abctools/index.html",
+        "https://r-pkg.org/pkg/Rcpp",
+        "https://r-pkg.org/pkg/RcppArmadillo",
+        "https://r-pkg.org/pkg/RItools",
+        "https://cran.r-project.org/web/packages/abctools/index.html"
+      ]
+    },
+    {
+      "id": "1769ca4f-12ae-41d0-8fde-46bd8c288ae2",
+      "question": "Do the stored CRAN and METACRAN AATtools pages agree on its license? Cite both.",
+      "expectedAnswer": "Yes. Both state GPL-3.",
+      "answer": "The AATtools package is licensed under GPL-3 according to both METACRAN and CRAN sources. [C1.1] [C1.2]",
+      "refused": false,
+      "generationAttempts": 1,
+      "validationFailures": 0,
+      "durationMs": 4033,
+      "configHash": "29048587f3dac80fa43765c9b16e9e2be75e2f6ee112e7bc0038bb683888ac16",
+      "citations": [
+        {
+          "id": "C1.1",
+          "site": "metacran",
+          "quote": "GPL-3 license",
+          "pageId": "2614",
+          "chunkId": "e14b363d-77cd-4485-98a1-a9f891e425e8",
+          "spanEnd": 247,
+          "sourceUrl": "https://r-pkg.org/pkg/AATtools",
+          "spanStart": 234,
+          "evidenceId": "E1",
+          "offsetUnit": "unicode_code_points",
+          "documentHash": "6f393fed75a445305f8d320a91b70c51d2b740c7fdbc61e57d32006a68488470",
+          "documentVersion": 2
+        },
+        {
+          "id": "C1.2",
+          "site": "cran",
+          "quote": "License: | GPL-3",
+          "pageId": "2257",
+          "chunkId": "43567ca2-5f15-49dc-9e74-812bce0e987d",
+          "spanEnd": 599,
+          "sourceUrl": "https://cran.r-project.org/web/packages/AATtools/index.html",
+          "spanStart": 583,
+          "evidenceId": "E7",
+          "offsetUnit": "unicode_code_points",
+          "documentHash": "2fe5c34d8c63b2e262c44a336577b24bed884efbae70fc5cf3a4ce872c531ba4",
+          "documentVersion": 1
+        }
+      ],
+      "retrievedSourceUrls": [
+        "https://r-pkg.org/pkg/AATtools",
+        "https://rdrr.io/cran/AATtools/",
+        "https://cran.r-project.org/web/packages/AATtools/index.html",
+        "https://r-pkg.org/pkg/Rcpp",
+        "https://r-pkg.org/pkg/abn",
+        "https://r-pkg.org/pkg/targeted",
+        "https://cran.r-project.org/web/packages/AATtools/index.html",
+        "https://rdrr.io/cran/aamatch/"
+      ]
+    },
+    {
+      "id": "4294ba02-0e3f-4714-96fe-0960186466c7",
+      "question": "What exact calendar date is the next abctools release scheduled for after the release shown in this corpus?",
+      "expectedAnswer": "The stored sources do not provide this information.",
+      "answer": "I couldn't find enough evidence in the indexed sources to answer this question.",
+      "refused": true,
+      "generationAttempts": 1,
+      "validationFailures": 0,
+      "durationMs": 4030,
+      "configHash": "29048587f3dac80fa43765c9b16e9e2be75e2f6ee112e7bc0038bb683888ac16",
+      "citations": [],
+      "retrievedSourceUrls": [
+        "https://cran.r-project.org/web/packages/abctools/index.html",
+        "https://rdrr.io/cran/abctools/",
+        "https://cran.r-project.org/web/packages/abctools/index.html",
+        "https://rdrr.io/cran/abctools/",
+        "https://r-pkg.org/pkg/abctools",
+        "https://r-pkg.org/pkg/ABCDscores",
+        "https://rdrr.io/cran/abctools/",
+        "https://r-pkg.org/pkg/abctools"
+      ]
+    },
+    {
+      "id": "3ed48aae-6468-4963-9636-f1041be902c9",
+      "question": "What is the measured peak RAM usage when actiread reads a 10 GB GT3X file on a machine with 16 GB RAM?",
+      "expectedAnswer": "The stored sources do not provide this information.",
+      "answer": "I couldn't find enough evidence in the indexed sources to answer this question.",
+      "refused": true,
+      "generationAttempts": 1,
+      "validationFailures": 0,
+      "durationMs": 4029,
+      "configHash": "29048587f3dac80fa43765c9b16e9e2be75e2f6ee112e7bc0038bb683888ac16",
+      "citations": [],
+      "retrievedSourceUrls": [
+        "https://cran.r-project.org/web/packages/actiread/index.html",
+        "https://rdrr.io/cran/actiread/",
+        "https://rdrr.io/cran/actiread/",
+        "https://cran.r-project.org/web/packages/actiread/index.html",
+        "https://cran.r-project.org/web/packages/actiRhythm/index.html",
+        "https://cran.r-project.org/web/packages/actiread/index.html",
+        "https://rdrr.io/cran/actiread/",
+        "https://rdrr.io/cran/actilifecounts/"
+      ]
+    },
+    {
+      "id": "d120fe46-94ff-44cf-a2bd-2e74c244ed3b",
+      "question": "What is the monthly USD price of a paid support subscription for a11yShiny?",
+      "expectedAnswer": "The stored sources do not provide this information.",
+      "answer": "I couldn't find enough evidence in the indexed sources to answer this question.",
+      "refused": true,
+      "generationAttempts": 1,
+      "validationFailures": 0,
+      "durationMs": 4029,
+      "configHash": "29048587f3dac80fa43765c9b16e9e2be75e2f6ee112e7bc0038bb683888ac16",
+      "citations": [],
+      "retrievedSourceUrls": [
+        "https://r-pkg.org/pkg/a11yShiny",
+        "https://r-pkg.org/pkg/a11yShiny",
+        "https://r-pkg.org/pkg/a11yShiny",
+        "https://cran.r-project.org/web/packages/a11yShiny/index.html",
+        "https://rdrr.io/cran/a11yShiny/",
+        "https://rdrr.io/cran/a11yShiny/",
+        "https://cran.r-project.org/web/packages/a11yShiny/index.html",
+        "https://cran.r-project.org/web/packages/a11yShiny/index.html"
+      ]
+    },
+    {
+      "id": "4b894fe3-400b-40cf-a355-5506d6c26b79",
+      "question": "On what date was abind::afill deprecated, and which function officially replaced it?",
+      "expectedAnswer": "The stored sources do not provide this information.",
+      "answer": "I couldn't find enough evidence in the indexed sources to answer this question.",
+      "refused": true,
+      "generationAttempts": 1,
+      "validationFailures": 0,
+      "durationMs": 4030,
+      "configHash": "29048587f3dac80fa43765c9b16e9e2be75e2f6ee112e7bc0038bb683888ac16",
+      "citations": [],
+      "retrievedSourceUrls": [
+        "https://cran.r-project.org/web/packages/abind/index.html",
+        "https://rdrr.io/cran/abind/",
+        "https://rdrr.io/cran/abind/",
+        "https://r-pkg.org/pkg/abind",
+        "https://rdrr.io/cran/abind/",
+        "https://cran.r-project.org/web/packages/abind/index.html",
+        "https://cran.r-project.org/web/packages/abind/index.html",
+        "https://r-pkg.org/pkg/magic"
+      ]
+    }
+  ],
+  "configurations": [
+    {
+      "config_hash": "29048587f3dac80fa43765c9b16e9e2be75e2f6ee112e7bc0038bb683888ac16",
+      "generation_config": {
+        "name": "ollama",
+        "revision": "step3-trial-v1",
+        "embeddingModel": "nomic-embed-text",
+        "generationModel": "qwen2.5:7b"
+      },
+      "generation_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+      "prompt_hash": "c2b6c4eb030f98b9cda92e9ebe1a47087d3273ca612dc95c48d32a0ffba8e2e8",
+      "retrieval_version": "hybrid-rrf-v1"
+    }
+  ],
+  "referencedModelWork": [
+    {
+      "kind": "answer",
+      "distinct_model_jobs": 10,
+      "cache_hits": 16
+    },
+    {
+      "kind": "embed_query",
+      "distinct_model_jobs": 7,
+      "cache_hits": 12
+    }
+  ],
+  "usageForDistinctReferencedModelJobs": [
+    {
+      "operation": "embedding",
+      "successful_calls": 7,
+      "input_tokens": "186",
+      "output_tokens": null,
+      "api_cost_usd": 0
+    },
+    {
+      "operation": "generation",
+      "successful_calls": 10,
+      "input_tokens": "16681",
+      "output_tokens": "298",
+      "api_cost_usd": 0
+    }
+  ],
+  "accountingNote": "Includes successful calls for cached jobs reused by this run; does not count them again per request. Not incremental wall-clock-run cost. Preliminary development calls are outside this report. Local API cost excludes hardware/electricity.",
+  "graphRows": {
+    "nodes": 0,
+    "edges": 0
+  }
+}

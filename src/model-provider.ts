@@ -4,6 +4,7 @@ export type ModelMessage = { role: "system" | "user" | "assistant"; content: str
 export type Usage = { inputTokens?: number; outputTokens?: number };
 export type EmbeddingResult = { vector: number[]; usage?: Usage };
 export type GenerationResult = { text: string; usage?: Usage };
+export type GenerationOptions = { json?: boolean; temperature?: number; seed?: number; contextTokens?: number; maxTokens?: number };
 
 export interface ModelProvider {
   readonly name: string;
@@ -11,7 +12,7 @@ export interface ModelProvider {
   readonly generationModel: string;
   modelDigest(model: string): Promise<string>;
   embed(input: string, signal?: AbortSignal): Promise<EmbeddingResult>;
-  generate(messages: ModelMessage[], signal?: AbortSignal): Promise<GenerationResult>;
+  generate(messages: ModelMessage[], signal?: AbortSignal, options?: GenerationOptions): Promise<GenerationResult>;
 }
 
 export function hashModelInput(value: unknown): string {
@@ -124,10 +125,13 @@ export class OllamaProvider implements ModelProvider {
     return entry.digest;
   }
 
-  async generate(messages: ModelMessage[], signal?: AbortSignal): Promise<GenerationResult> {
+  async generate(messages: ModelMessage[], signal?: AbortSignal, options?: GenerationOptions): Promise<GenerationResult> {
     if (messages.length === 0 || messages.some(m => !m.content.trim())) throw new Error("Generation requires nonempty messages");
     const value = await postJSON(this.baseURL, "/api/chat", {
-      model: this.generationModel, messages, stream: false
+      model: this.generationModel, messages, stream: false,
+      ...(options ? { format: options.json ? "json" : undefined, options: {
+        temperature: options.temperature, seed: options.seed, num_ctx: options.contextTokens, num_predict: options.maxTokens
+      } } : {})
     }, this.timeoutMs, signal);
     const message = value.message as Record<string, unknown> | undefined;
     if (typeof message?.content !== "string" || !message.content.trim()) throw new Error("Ollama returned an empty generation");

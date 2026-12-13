@@ -4,6 +4,7 @@ import { readFile } from "node:fs/promises";
 import { boss, configure, pool, queue, sites, startRun, transaction } from "./store.ts";
 import { getModelRequest, enqueueModelRequest } from "./phase2-requests.ts";
 import { validateModelRequest } from "./phase2-jobs.ts";
+import { submitRagRequest, getRagRequest } from "./rag-requests.ts";
 const digest = (s: string) => createHash("sha256").update(s).digest();
 const message = (e: unknown) => e instanceof Error ? e.message : String(e);
 const send = (res: ServerResponse, data: unknown, status = 200) => {
@@ -98,6 +99,18 @@ async function handle(req: IncomingMessage, res: ServerResponse) {
     res.setHeader("Content-Type", "application/json");
     res.end(await readFile("docs/openapi.json"));
     return;
+  }
+  if ((path === "/ask" && method === "POST") || (path === "/search/hybrid" && method === "GET")) {
+    const kind = path === "/ask" ? "ask" : "search";
+    const input = kind === "ask" ? await body(req) : {question:u.searchParams.get("q"),
+      sites:u.searchParams.getAll("site").flatMap(s=>s.split(",")),configHash:u.searchParams.get("configHash") || undefined,
+      limit:u.searchParams.has("limit") ? Number(u.searchParams.get("limit")) : undefined};
+    return send(res,await submitRagRequest(kind,input,key),202);
+  }
+  const ragRequest = path.match(/^\/rag\/requests\/([\da-f]{8}-[\da-f]{4}-[\da-f]{4}-[\da-f]{4}-[\da-f]{12})$/i)?.[1];
+  if (method === "GET" && ragRequest) {
+    const request = await getRagRequest(ragRequest,key,role === "admin");
+    return send(res,request || {error:"Unknown RAG request"},request ? 200 : 404);
   }
   if ((method === "POST" || path.startsWith("/dlq")) && role !== "admin") return send(res, {
     error: "Admin role required"

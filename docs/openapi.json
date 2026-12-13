@@ -748,6 +748,252 @@
           }
         }
       }
+    },
+    "/ask": {
+      "post": {
+        "summary": "Queue a baseline RAG answer with validated claim-level citations",
+        "description": "Access: viewer or admin. No model inference in the handler. Only mode rag is implemented. Results are scoped to the submitting session (admins may inspect them). Every embedding, generation and support check runs through existing queued model jobs.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "question"
+                ],
+                "properties": {
+                  "question": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 1500
+                  },
+                  "mode": {
+                    "enum": [
+                      "rag"
+                    ],
+                    "default": "rag"
+                  },
+                  "sites": {
+                    "type": "array",
+                    "items": {
+                      "enum": [
+                        "cran",
+                        "rdrr",
+                        "metacran"
+                      ]
+                    },
+                    "description": "Omitted or empty means all three sites"
+                  },
+                  "configHash": {
+                    "type": "string",
+                    "pattern": "^[0-9a-f]{64}$",
+                    "description": "One active registered configuration. Default: RAG_INDEX_CONFIG or newest active compact configuration."
+                  },
+                  "limit": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 10,
+                    "default": 8
+                  },
+                  "idempotencyKey": {
+                    "type": "string",
+                    "pattern": "^[\\w.-]{1,100}$",
+                    "description": "Optional session-scoped replay key. Reusing it with different input is rejected."
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "202": {
+            "description": "Queued request; poll statusUrl",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "id",
+                    "status",
+                    "statusUrl"
+                  ],
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "format": "uuid"
+                    },
+                    "status": {
+                      "type": "string"
+                    },
+                    "statusUrl": {
+                      "type": "string"
+                    },
+                    "deduplicated": {
+                      "type": "boolean"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid question, mode, filters, configuration or idempotency key"
+          },
+          "401": {
+            "description": "Login required"
+          }
+        }
+      }
+    },
+    "/search/hybrid": {
+      "get": {
+        "summary": "Queue keyword/vector retrieval with reciprocal rank fusion",
+        "description": "Access: viewer or admin. Returns 202 because uncached question embeddings must run in workers. Poll statusUrl for ranked chunks, raw keyword/vector scores, channel ranks, source URLs, version/hash and source locators. Does not generate an answer.",
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 1500
+            }
+          },
+          {
+            "name": "site",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Repeat or comma-separate cran, rdrr, metacran. Omit for all sites."
+          },
+          {
+            "name": "configHash",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 10,
+              "default": 5
+            }
+          }
+        ],
+        "responses": {
+          "202": {
+            "description": "Queued request; poll statusUrl",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "id",
+                    "status",
+                    "statusUrl"
+                  ],
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "format": "uuid"
+                    },
+                    "status": {
+                      "type": "string"
+                    },
+                    "statusUrl": {
+                      "type": "string"
+                    },
+                    "deduplicated": {
+                      "type": "boolean"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid question, mode, filters, configuration or idempotency key"
+          },
+          "401": {
+            "description": "Login required"
+          }
+        }
+      }
+    },
+    "/rag/requests/{id}": {
+      "get": {
+        "summary": "Poll hybrid search or RAG answer progress and results",
+        "description": "Access: submitting session or admin. A corpus change produces stale with result null even for a previously completed answer; submit a new request to refresh. indexing_pending waits for current source indexes instead of answering from obsolete chunks. Refused answers have no claims or citations. Claims include citations with exact supporting quotes and Unicode code-point spans. The answer string is assembled only from validated claims.",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Progress or terminal result",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "format": "uuid"
+                    },
+                    "status": {
+                      "enum": [
+                        "queued",
+                        "indexing_pending",
+                        "embedding",
+                        "generating",
+                        "validating",
+                        "succeeded",
+                        "failed",
+                        "stale"
+                      ]
+                    },
+                    "result": {
+                      "type": "object",
+                      "nullable": true
+                    },
+                    "error": {
+                      "type": "string",
+                      "nullable": true
+                    },
+                    "generationAttempts": {
+                      "type": "integer"
+                    },
+                    "validationFailures": {
+                      "type": "integer"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Login required"
+          },
+          "404": {
+            "description": "Unknown or inaccessible request"
+          }
+        }
+      }
     }
   }
 }

@@ -1,6 +1,6 @@
 import type { PoolClient } from "pg";
 import { indexPage, refreshIndexState } from "./indexing.ts";
-import { createModelProvider, hashModelInput, type ModelMessage, type Usage } from "./model-provider.ts";
+import { createModelProvider, hashModelInput, type ModelMessage, type Usage, type GenerationOptions } from "./model-provider.ts";
 
 export const requestKinds = ["index_page", "extract_chunk", "embed_chunk", "embed_query", "answer"] as const;
 export type Phase2RequestKind = typeof requestKinds[number];
@@ -94,7 +94,10 @@ async function runModel(c: PoolClient, provider: ReturnType<typeof createModelPr
       { role: "user", content: chunk.content }
     ];
   }
-  const output = await provider.generate(messages);
+  if (payload._expectedGenerationDigest && payload._expectedGenerationDigest !== await provider.modelDigest(provider.generationModel)) {
+    throw new Error("Generation model digest changed; resubmit the question");
+  }
+  const output = await provider.generate(messages, undefined, payload._generationOptions as GenerationOptions | undefined);
   // These are model primitives. Step 5 validates answer citations; Step 6 resolves
   // and validates ontology properties before candidate facts may enter the graph.
   return { result: { text: output.text, stage: kind === "extract_chunk" ? "unvalidated_extraction" : "unvalidated_generation" },

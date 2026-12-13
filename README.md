@@ -112,7 +112,7 @@ When you have a remote, push branch main and confirm passing CI before submittin
 
 ## Where to read the code
 
-Phase 2 Step 4 adds [version-aware chunking and indexing](docs/phase2-step4-indexing.md), including corpus-repair commands, indexing configuration hashes, progress endpoints, and verification. Hybrid retrieval and cited answers follow in Step 5.
+Phase 2 Step 4 adds [version-aware chunking and indexing](docs/phase2-step4-indexing.md). [Step 5 adds baseline hybrid RAG](docs/phase2-step5-rag.md): queued `/search/hybrid` and `/ask` requests, status polling, validated claim-level citations, refusals, and current-evidence checks. The Ask UI and GraphRAG remain later steps.
 
 | Question | Files |
 |---|---|

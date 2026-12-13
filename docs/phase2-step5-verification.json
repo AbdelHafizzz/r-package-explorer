@@ -1,0 +1,93 @@
+{
+  "status": "passed",
+  "step": 5,
+  "reverified_on": "2026-12-13",
+  "reverification": "Docker build, 26 TypeScript tests, 13 Python tests, lint, typecheck, isolated RAG pipeline, Step 4 indexing regression and all seven live examples passed. Preservation evidence below is from the original Step 5 run.",
+  "corpus_revision": "phase2-2026-12-12-v2",
+  "checks": {
+    "typescript_tests": 26,
+    "python_tests": 13,
+    "typecheck": "passed",
+    "lint": "passed",
+    "step4_indexing_regression": "passed"
+  },
+  "isolated_pipeline": {
+    "backend": "mock",
+    "apiSubmissionModelCalls": 0,
+    "crossSiteAnswer": true,
+    "citationsResolve": true,
+    "siteAndConfigFilters": true,
+    "vectorOnlyFallback": true,
+    "listingAndRemovedExcluded": true,
+    "idempotencyAndOwnerIsolation": true,
+    "cacheReuse": true,
+    "invalidCitationRegenerated": true,
+    "invalidQuotesRefused": true,
+    "unsupportedClaimsRefused": true,
+    "explicitRefusal": true,
+    "providerRetry": true,
+    "indexingPending": true,
+    "staleAnswersWithheld": true,
+    "changedDuringGenerationWithheld": true,
+    "currentVersionOnly": true,
+    "terminalFailureVisible": true,
+    "explicitFailureRetry": true,
+    "graphIndependent": true,
+    "calls": {
+      "embeddings": 14,
+      "generation": 17,
+      "verification": 8
+    }
+  },
+  "preservation": {
+    "status": "passed",
+    "pageRowsUnchanged": 1396,
+    "versionsUnchanged": 1924,
+    "rawFetchesUnchanged": 3255,
+    "indexConfigurationsUnchanged": 2,
+    "indexStatesUnchanged": 2792,
+    "chunksUnchanged": 12690,
+    "embeddingLinksUnchanged": 12690,
+    "existingEmbeddingsUnchanged": 6713,
+    "newQueryCacheRows": 7,
+    "graphRowsUnchanged": true
+  },
+  "live_examples": {
+    "report": "phase2-step5-live-verification.json",
+    "answerableExamples": 3,
+    "multiSourceExamples": 2,
+    "unanswerableExamples": 4,
+    "correctRefusalsInSelectedExamples": 4,
+    "citationSpansVerifiedAgainstCurrentChunks": true,
+    "graphNodes": 0,
+    "graphEdges": 0
+  },
+  "alternate_configuration": {
+    "questionId": "sf01",
+    "configHash": "e76f9fc6f5933d3f05e223a970940764f1d5148dd44c8e69eceb2859f93e1128",
+    "answer": "The version of abctools reported by the stored CRAN page is 1.1.8. [C1.1]",
+    "refused": false,
+    "citations": [
+      {
+        "id": "C1.1",
+        "site": "cran",
+        "quote": "Version: | 1.1.8",
+        "pageId": "2272",
+        "chunkId": "b42dcc59-19f4-44ae-b1ff-3d2e227a170d",
+        "spanEnd": 290,
+        "sourceUrl": "https://cran.r-project.org/web/packages/abctools/index.html",
+        "spanStart": 274,
+        "evidenceId": "E1",
+        "offsetUnit": "unicode_code_points",
+        "documentHash": "0412273768bd574a072ee126c0a79c44517325006afd970d3b3a7301b7d8e78e",
+        "documentVersion": 1
+      }
+    ]
+  },
+  "limitations": [
+    "Selected examples are not full 30-question retrieval/answer evaluation.",
+    "Semantic support checking uses the same local model as generation and can make mistakes.",
+    "Some fused results are irrelevant; retrieval tuning and comparative metrics remain Step 9.",
+    "UI and GraphRAG are later steps."
+  ]
+}
