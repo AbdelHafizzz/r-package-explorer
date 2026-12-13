@@ -1,6 +1,6 @@
 # Phase 2 implementation plan: RAG and GraphRAG
 
-Status: Track 1 confirmed. Steps 1-6 are accepted and merged into `main`. Step 7 is implemented on `phase2/step-07-graphrag`, with a verified two-hop answer and bounded, current-evidence traversal. The user authorized completing and merging Step 7, then implementing, verifying and merging Step 8. The graph currently covers twelve sampled pages. Steps 9-10 have not started.
+Status: Track 1 confirmed. Steps 1-7 are accepted and merged into `main` (Step 7: `e000d1f`). Step 8 is implemented and verified; the user authorized finalization and merge on December 13, 2026. The graph currently covers twelve sampled pages. Steps 9-10 have not started.
 
 Assignment: *Distributed Web Scraper - Phase 2: RAG and GraphRAG*, dated November 22, 2026.
 
@@ -196,12 +196,14 @@ Result: [GraphRAG implementation](phase2-step7-graphrag.md) and [live two-hop ev
 
 ## Step 8 - Extend API and UI
 
+Result: [API and UI implementation](phase2-step8-api-ui.md) and [live browser verification](phase2-step8-verification.json). Ask supports RAG/GraphRAG, progress, numbered citations and answer subgraphs. Graph search and bounded neighborhoods expose current edge evidence and coverage. Authentication, viewer/admin boundaries, mobile layout and failure/refusal/stale states passed live Chromium checks. Build, lint, type checking, all 49 unit tests and the isolated two-worker graph/API lifecycle regression passed. Finalization and merge were authorized on December 13, 2026.
+
 | Endpoint | Purpose |
 | --- | --- |
 | `GET /search/hybrid?q=` | Hybrid retrieval with scores and site filtering |
 | `POST /ask` | Submit a question with `mode: rag` or `mode: graph` |
 | `GET /graph/nodes/:id/neighbors?depth=` | Return a bounded graph neighborhood |
-| Additional request-status endpoint, to be named | Poll queued retrieval/answer work and obtain completed results |
+| `GET /rag/requests/:id` | Poll queued retrieval/answer work and obtain completed results |
 
 ### Work
 

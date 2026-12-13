@@ -70,6 +70,23 @@ try {
   }
   await state(a.chunk,"ready");await state(b.chunk,"ready");await state(bad.chunk,"rejected");await state(retry.chunk,"ready");
   await state(beta.chunk,"ready");
+  process.env.PORT='3106';
+  const apiChild=spawn(process.execPath,['--experimental-strip-types','src/api.ts'],{env:process.env,stdio:['ignore','pipe','pipe']});
+  children.push(apiChild);apiChild.stdout?.on('data',b=>{logs+=b;});apiChild.stderr?.on('data',b=>{logs+=b;});
+  const base='http://127.0.0.1:3106';
+  await until(async()=>{try{return (await fetch(base+'/health')).ok;}catch{return false;}},'graph API startup');
+  assert.equal((await fetch(base+'/graph/nodes?q=Alpha')).status,401);
+  const login=await fetch(base+'/login',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({role:'viewer',password:process.env.VIEWER_PASSWORD})});
+  assert.equal(login.status,200);const token=(await login.json() as {token:string}).token;
+  const headers={authorization:`Bearer ${token}`,'content-type':'application/json'};
+  const nodesResponse=await fetch(base+'/graph/nodes?q=Alpha',{headers});assert.equal(nodesResponse.status,200);
+  const nodes=await nodesResponse.json() as {nodes:{id:string}[]};assert.ok(nodes.nodes.length);
+  const nodeId=nodes.nodes[0].id;
+  assert.equal((await fetch(base+`/graph/nodes/${nodeId}/neighbors?depth=2`,{headers})).status,200);
+  assert.equal((await fetch(base+`/graph/nodes/${nodeId}/neighbors?depth=7`,{headers})).status,400);
+  assert.equal((await fetch(base+'/graph/nodes?q=Alpha&site=invalid',{headers})).status,400);
+  assert.equal((await fetch(base+'/graph/nodes/00000000-0000-0000-0000-000000000000/neighbors',{headers})).status,404);
+  assert.equal((await fetch(base+'/crawls',{method:'POST',headers,body:'{}'})).status,403);
   await transaction(async c=>{
     const scope={configHash:indexHash,sites:["cran","rdrr","metacran"]};
     const seeds=await resolveGraphEntities(c,"Beta",scope);assert.equal(seeds.length,1);
