@@ -15,7 +15,7 @@ test("RRF adds independent rank contributions and resolves ties deterministicall
 test("inputs restrict mode, configuration, sites and work size",()=>{
   assert.deepEqual(parseRagInput({question:" q ",sites:["cran","cran"]},"search").sites,["cran"]);
   assert.equal(parseRagInput({question:"q"},"search").limit,5);
-  for(const value of [{question:" "},{question:"q",mode:"graph"},{question:"q",sites:["evil"]},
+  for(const value of [{question:" "},{question:"q",mode:"unknown"},{question:"q",sites:["evil"]},
     {question:"q",limit:99},{question:"q",configHash:"bad"},{question:"q",sites:"cran"}]) assert.throws(()=>parseRagInput(value,"ask"));
   assert.deepEqual(lexicalTerms("What version of A.b is reported by the stored CRAN page?"),["version","a.b","cran"]);
 });

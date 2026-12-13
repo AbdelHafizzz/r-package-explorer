@@ -1,0 +1,2266 @@
+{
+  "status": "passed",
+  "twoHopAcrossPages": true,
+  "siteFilters": true,
+  "depthBounds": true,
+  "evidenceSpans": true,
+  "graphFreshnessSignature": true,
+  "graph": {
+    "nodes": [
+      {
+        "id": "01be19f3-2214-4688-a688-8f69e0d0c4c3",
+        "type": "Function",
+        "name": "asub",
+        "canonicalKey": "R:abind::asub"
+      },
+      {
+        "id": "02ff1b10-62c8-4acf-9d5a-1807c3abeee9",
+        "type": "Function",
+        "name": "afill",
+        "canonicalKey": "R:abind::afill"
+      },
+      {
+        "id": "0bf973ca-358f-4bcf-aa9e-0c6543d382cc",
+        "type": "Package",
+        "name": "abind",
+        "canonicalKey": "R:abind"
+      },
+      {
+        "id": "0f604ccd-577a-4244-bbb4-a78d6da649c4",
+        "type": "Package",
+        "name": "plyr",
+        "canonicalKey": "R:plyr"
+      },
+      {
+        "id": "13866016-9d2f-4416-aa35-bc9a23d85404",
+        "type": "Package",
+        "name": "quantreg",
+        "canonicalKey": "R:quantreg"
+      },
+      {
+        "id": "164168d1-e480-4711-bab3-56b6b39450c9",
+        "type": "Package",
+        "name": "Hmisc",
+        "canonicalKey": "R:Hmisc"
+      },
+      {
+        "id": "2313910b-76b6-41db-8280-1f21de4b105f",
+        "type": "Package",
+        "name": "parallel",
+        "canonicalKey": "R:parallel"
+      },
+      {
+        "id": "256ef591-edcb-4a89-9736-7a8921b103f1",
+        "type": "Package",
+        "name": "locfit",
+        "canonicalKey": "R:locfit"
+      },
+      {
+        "id": "28f20c20-573d-47e2-a603-410321d190b6",
+        "type": "Function",
+        "name": "acorn",
+        "canonicalKey": "R:abind::acorn"
+      },
+      {
+        "id": "2d96da74-c690-4884-ae06-6e68c6f0005e",
+        "type": "Package",
+        "name": "utils",
+        "canonicalKey": "R:utils"
+      },
+      {
+        "id": "33d150eb-7d7f-4d35-9bbb-a5e8b539b58c",
+        "type": "Package",
+        "name": "MASS",
+        "canonicalKey": "R:MASS"
+      },
+      {
+        "id": "505a09e9-b8e9-45bd-80b0-0c103bb360e7",
+        "type": "Package",
+        "name": "abc.data",
+        "canonicalKey": "R:abc.data"
+      },
+      {
+        "id": "54a1e459-8e49-4b62-9bcd-61baecf74aa7",
+        "type": "Function",
+        "name": "adrop",
+        "canonicalKey": "R:abind::adrop"
+      },
+      {
+        "id": "6234f192-ee5b-43dd-a1ad-7fb6b55bd74d",
+        "type": "Package",
+        "name": "abctools",
+        "canonicalKey": "R:abctools"
+      },
+      {
+        "id": "80b2f800-cb3e-4d9d-b357-44564ee7b66c",
+        "type": "Package",
+        "name": "methods",
+        "canonicalKey": "R:methods"
+      },
+      {
+        "id": "93b9957c-fe04-49ac-92ed-c4f876c1243a",
+        "type": "Package",
+        "name": "nnet",
+        "canonicalKey": "R:nnet"
+      },
+      {
+        "id": "dbd6e08b-8215-4eab-9098-9b58d27e07fe",
+        "type": "Package",
+        "name": "abc",
+        "canonicalKey": "R:abc"
+      }
+    ],
+    "edges": [
+      {
+        "id": "0d5ebdc2-5e8e-42b7-be09-97a8d81516be",
+        "type": "DEPENDS_ON",
+        "source": "6234f192-ee5b-43dd-a1ad-7fb6b55bd74d",
+        "target": "0f604ccd-577a-4244-bbb4-a78d6da649c4",
+        "props": {
+          "kind": "depends"
+        },
+        "evidence": [
+          {
+            "id": "407580b3-db52-4e9d-b56e-b0d91ecea63e",
+            "chunkId": "56735f25-4bbc-4154-814d-fe0e5371499c",
+            "sourceUrl": "https://cran.r-project.org/web/packages/abctools/index.html",
+            "site": "cran",
+            "documentVersion": 1,
+            "quote": "plyr",
+            "spanStart": 339,
+            "spanEnd": 343
+          }
+        ],
+        "depth": 1
+      },
+      {
+        "id": "176943e9-d7ec-4bd9-9987-66e76695b0ae",
+        "type": "DEPENDS_ON",
+        "source": "0bf973ca-358f-4bcf-aa9e-0c6543d382cc",
+        "target": "80b2f800-cb3e-4d9d-b357-44564ee7b66c",
+        "props": {
+          "kind": "imports"
+        },
+        "evidence": [
+          {
+            "id": "623a5606-575d-484d-a0a8-b79cfb5a767f",
+            "chunkId": "441530c8-e546-40e3-9a1c-3ba9effeee53",
+            "sourceUrl": "https://cran.r-project.org/web/packages/abind/index.html",
+            "site": "cran",
+            "documentVersion": 1,
+            "quote": "methods",
+            "spanStart": 382,
+            "spanEnd": 389
+          },
+          {
+            "id": "8d92b9cc-bd25-4714-8848-fca9f91a844f",
+            "chunkId": "0775a20a-1489-4013-a2b1-8d7fc3dc6b8f",
+            "sourceUrl": "https://r-pkg.org/pkg/abind",
+            "site": "metacran",
+            "documentVersion": 2,
+            "quote": "methods",
+            "spanStart": 221,
+            "spanEnd": 228
+          }
+        ],
+        "depth": 2
+      },
+      {
+        "id": "1cee062c-6448-427d-9921-6e62e7c6b88c",
+        "type": "DEPENDS_ON",
+        "source": "dbd6e08b-8215-4eab-9098-9b58d27e07fe",
+        "target": "33d150eb-7d7f-4d35-9bbb-a5e8b539b58c",
+        "props": {
+          "kind": "depends"
+        },
+        "evidence": [
+          {
+            "id": "8c91d443-d231-4b38-9387-3491a2893ac8",
+            "chunkId": "23dc861f-393d-4ef6-b3f8-89c14394ab45",
+            "sourceUrl": "https://cran.r-project.org/web/packages/abc/index.html",
+            "site": "cran",
+            "documentVersion": 1,
+            "quote": "MASS",
+            "spanStart": 394,
+            "spanEnd": 398
+          }
+        ],
+        "depth": 2
+      },
+      {
+        "id": "22892def-4794-4d78-a0e3-d7331e0055a5",
+        "type": "DEPENDS_ON",
+        "source": "6234f192-ee5b-43dd-a1ad-7fb6b55bd74d",
+        "target": "80b2f800-cb3e-4d9d-b357-44564ee7b66c",
+        "props": {
+          "kind": "imports"
+        },
+        "evidence": [
+          {
+            "id": "2da2bb30-337f-48bd-b8e2-58ce41277001",
+            "chunkId": "56735f25-4bbc-4154-814d-fe0e5371499c",
+            "sourceUrl": "https://cran.r-project.org/web/packages/abctools/index.html",
+            "site": "cran",
+            "documentVersion": 1,
+            "quote": "methods",
+            "spanStart": 363,
+            "spanEnd": 370
+          },
+          {
+            "id": "c02f890b-46c6-440e-801a-bd86f61b9288",
+            "chunkId": "d3cb7031-2254-409d-a559-4ec7b92d27db",
+            "sourceUrl": "https://r-pkg.org/pkg/abctools",
+            "site": "metacran",
+            "documentVersion": 2,
+            "quote": "methods",
+            "spanStart": 347,
+            "spanEnd": 354
+          }
+        ],
+        "depth": 1
+      },
+      {
+        "id": "2e84d45f-142b-4fb7-872a-5acadcaa10c7",
+        "type": "DEPENDS_ON",
+        "source": "6234f192-ee5b-43dd-a1ad-7fb6b55bd74d",
+        "target": "0bf973ca-358f-4bcf-aa9e-0c6543d382cc",
+        "props": {
+          "kind": "depends"
+        },
+        "evidence": [
+          {
+            "id": "73aaf334-a2af-4108-b52c-0e226ef8213f",
+            "chunkId": "56735f25-4bbc-4154-814d-fe0e5371499c",
+            "sourceUrl": "https://cran.r-project.org/web/packages/abctools/index.html",
+            "site": "cran",
+            "documentVersion": 1,
+            "quote": "abind",
+            "spanStart": 320,
+            "spanEnd": 325
+          }
+        ],
+        "depth": 1
+      },
+      {
+        "id": "2f306846-4e0a-49d9-8b4d-a016f321959e",
+        "type": "DEPENDS_ON",
+        "source": "0bf973ca-358f-4bcf-aa9e-0c6543d382cc",
+        "target": "2d96da74-c690-4884-ae06-6e68c6f0005e",
+        "props": {
+          "kind": "imports"
+        },
+        "evidence": [
+          {
+            "id": "b187eff8-f454-4bce-ae6f-37ed1329e82e",
+            "chunkId": "441530c8-e546-40e3-9a1c-3ba9effeee53",
+            "sourceUrl": "https://cran.r-project.org/web/packages/abind/index.html",
+            "site": "cran",
+            "documentVersion": 1,
+            "quote": "utils",
+            "spanStart": 392,
+            "spanEnd": 397
+          },
+          {
+            "id": "dd4bd926-60df-4e28-88f4-ed6f4a784f1f",
+            "chunkId": "0775a20a-1489-4013-a2b1-8d7fc3dc6b8f",
+            "sourceUrl": "https://r-pkg.org/pkg/abind",
+            "site": "metacran",
+            "documentVersion": 2,
+            "quote": "utils",
+            "spanStart": 231,
+            "spanEnd": 236
+          }
+        ],
+        "depth": 2
+      },
+      {
+        "id": "360a86be-6b38-4ba6-b44c-e3a9349d79f8",
+        "type": "PROVIDES_FUNCTION",
+        "source": "0bf973ca-358f-4bcf-aa9e-0c6543d382cc",
+        "target": "54a1e459-8e49-4b62-9bcd-61baecf74aa7",
+        "props": {},
+        "evidence": [
+          {
+            "id": "a048da27-f4b4-49bf-bcad-92fc0bc2bf6b",
+            "chunkId": "db37457a-3d62-4ef3-a8da-aee336ca6d9d",
+            "sourceUrl": "https://rdrr.io/cran/abind/",
+            "site": "rdrr",
+            "documentVersion": 1,
+            "quote": "adrop: Drop dimensions of an array object",
+            "spanStart": 132,
+            "spanEnd": 173
+          }
+        ],
+        "depth": 2
+      },
+      {
+        "id": "40e1a6fa-21f9-4a7b-8483-e93e879535d9",
+        "type": "DEPENDS_ON",
+        "source": "6234f192-ee5b-43dd-a1ad-7fb6b55bd74d",
+        "target": "2313910b-76b6-41db-8280-1f21de4b105f",
+        "props": {
+          "kind": "depends"
+        },
+        "evidence": [
+          {
+            "id": "d662d825-cbef-416c-811b-84f2fdfd8e49",
+            "chunkId": "56735f25-4bbc-4154-814d-fe0e5371499c",
+            "sourceUrl": "https://cran.r-project.org/web/packages/abctools/index.html",
+            "site": "cran",
+            "documentVersion": 1,
+            "quote": "parallel",
+            "spanStart": 328,
+            "spanEnd": 336
+          }
+        ],
+        "depth": 1
+      },
+      {
+        "id": "4ee11611-b9e7-4920-9fde-c111f02427e7",
+        "type": "DEPENDS_ON",
+        "source": "6234f192-ee5b-43dd-a1ad-7fb6b55bd74d",
+        "target": "164168d1-e480-4711-bab3-56b6b39450c9",
+        "props": {
+          "kind": "depends"
+        },
+        "evidence": [
+          {
+            "id": "f924b18c-701a-47b6-9fc4-d6fb3b92a925",
+            "chunkId": "56735f25-4bbc-4154-814d-fe0e5371499c",
+            "sourceUrl": "https://cran.r-project.org/web/packages/abctools/index.html",
+            "site": "cran",
+            "documentVersion": 1,
+            "quote": "Hmisc",
+            "spanStart": 346,
+            "spanEnd": 351
+          }
+        ],
+        "depth": 1
+      },
+      {
+        "id": "680ec6bc-af5b-43d4-87df-0c72bae7e8b2",
+        "type": "DEPENDS_ON",
+        "source": "dbd6e08b-8215-4eab-9098-9b58d27e07fe",
+        "target": "256ef591-edcb-4a89-9736-7a8921b103f1",
+        "props": {
+          "kind": "depends"
+        },
+        "evidence": [
+          {
+            "id": "f102be1d-7833-4499-8207-095fd0a10a00",
+            "chunkId": "23dc861f-393d-4ef6-b3f8-89c14394ab45",
+            "sourceUrl": "https://cran.r-project.org/web/packages/abc/index.html",
+            "site": "cran",
+            "documentVersion": 1,
+            "quote": "locfit",
+            "spanStart": 401,
+            "spanEnd": 407
+          }
+        ],
+        "depth": 2
+      },
+      {
+        "id": "6a26c7c8-fe32-442c-a3af-40ba08f16464",
+        "type": "PROVIDES_FUNCTION",
+        "source": "0bf973ca-358f-4bcf-aa9e-0c6543d382cc",
+        "target": "01be19f3-2214-4688-a688-8f69e0d0c4c3",
+        "props": {},
+        "evidence": [
+          {
+            "id": "f4b94ddd-cd1b-4e46-853b-88230eb017cf",
+            "chunkId": "db37457a-3d62-4ef3-a8da-aee336ca6d9d",
+            "sourceUrl": "https://rdrr.io/cran/abind/",
+            "site": "rdrr",
+            "documentVersion": 1,
+            "quote": "asub: Arbitrary subsetting of array-like objects at specified...",
+            "spanStart": 210,
+            "spanEnd": 274
+          }
+        ],
+        "depth": 2
+      },
+      {
+        "id": "6c331f9a-62d2-4bad-b5bf-6bd72f3311f8",
+        "type": "DEPENDS_ON",
+        "source": "dbd6e08b-8215-4eab-9098-9b58d27e07fe",
+        "target": "13866016-9d2f-4416-aa35-bc9a23d85404",
+        "props": {
+          "kind": "depends"
+        },
+        "evidence": [
+          {
+            "id": "8f1ec78f-f71b-4ed3-b194-74faad3a61ae",
+            "chunkId": "23dc861f-393d-4ef6-b3f8-89c14394ab45",
+            "sourceUrl": "https://cran.r-project.org/web/packages/abc/index.html",
+            "site": "cran",
+            "documentVersion": 1,
+            "quote": "quantreg",
+            "spanStart": 383,
+            "spanEnd": 391
+          }
+        ],
+        "depth": 2
+      },
+      {
+        "id": "7846715a-8d75-4de0-9dcb-62f09a87199e",
+        "type": "PROVIDES_FUNCTION",
+        "source": "0bf973ca-358f-4bcf-aa9e-0c6543d382cc",
+        "target": "28f20c20-573d-47e2-a603-410321d190b6",
+        "props": {},
+        "evidence": [
+          {
+            "id": "36d4fd5f-e56e-43b7-96d6-49521fdc31da",
+            "chunkId": "db37457a-3d62-4ef3-a8da-aee336ca6d9d",
+            "sourceUrl": "https://rdrr.io/cran/abind/",
+            "site": "rdrr",
+            "documentVersion": 1,
+            "quote": "acorn: Return a corner of an array object (like head)",
+            "spanStart": 78,
+            "spanEnd": 131
+          }
+        ],
+        "depth": 2
+      },
+      {
+        "id": "7d01fdf9-c3f0-451a-97f8-0f33406d0339",
+        "type": "DEPENDS_ON",
+        "source": "dbd6e08b-8215-4eab-9098-9b58d27e07fe",
+        "target": "93b9957c-fe04-49ac-92ed-c4f876c1243a",
+        "props": {
+          "kind": "depends"
+        },
+        "evidence": [
+          {
+            "id": "2a4ad11d-a160-4388-b65d-451ee33cc2af",
+            "chunkId": "23dc861f-393d-4ef6-b3f8-89c14394ab45",
+            "sourceUrl": "https://cran.r-project.org/web/packages/abc/index.html",
+            "site": "cran",
+            "documentVersion": 1,
+            "quote": "nnet",
+            "spanStart": 376,
+            "spanEnd": 380
+          }
+        ],
+        "depth": 2
+      },
+      {
+        "id": "abadc7ea-d20e-485d-bac8-2ffb15e7558f",
+        "type": "DEPENDS_ON",
+        "source": "dbd6e08b-8215-4eab-9098-9b58d27e07fe",
+        "target": "505a09e9-b8e9-45bd-80b0-0c103bb360e7",
+        "props": {
+          "kind": "depends"
+        },
+        "evidence": [
+          {
+            "id": "c321892c-6fba-4c00-b7c2-1b191d1f0de5",
+            "chunkId": "23dc861f-393d-4ef6-b3f8-89c14394ab45",
+            "sourceUrl": "https://cran.r-project.org/web/packages/abc/index.html",
+            "site": "cran",
+            "documentVersion": 1,
+            "quote": "abc.data",
+            "spanStart": 365,
+            "spanEnd": 373
+          }
+        ],
+        "depth": 2
+      },
+      {
+        "id": "f6b1b3de-6e47-468b-a8d8-5819e0847f10",
+        "type": "DEPENDS_ON",
+        "source": "6234f192-ee5b-43dd-a1ad-7fb6b55bd74d",
+        "target": "dbd6e08b-8215-4eab-9098-9b58d27e07fe",
+        "props": {
+          "kind": "depends"
+        },
+        "evidence": [
+          {
+            "id": "c65f61dc-1524-4149-909c-f7ab14914f7c",
+            "chunkId": "56735f25-4bbc-4154-814d-fe0e5371499c",
+            "sourceUrl": "https://cran.r-project.org/web/packages/abctools/index.html",
+            "site": "cran",
+            "documentVersion": 1,
+            "quote": "abc",
+            "spanStart": 0,
+            "spanEnd": 3
+          }
+        ],
+        "depth": 1
+      },
+      {
+        "id": "f782eac5-d0d2-4586-96ee-5a0d61b39f91",
+        "type": "PROVIDES_FUNCTION",
+        "source": "0bf973ca-358f-4bcf-aa9e-0c6543d382cc",
+        "target": "02ff1b10-62c8-4acf-9d5a-1807c3abeee9",
+        "props": {},
+        "evidence": [
+          {
+            "id": "33014d19-0358-4407-ae85-a5398f52eaab",
+            "chunkId": "db37457a-3d62-4ef3-a8da-aee336ca6d9d",
+            "sourceUrl": "https://rdrr.io/cran/abind/",
+            "site": "rdrr",
+            "documentVersion": 1,
+            "quote": "afill: Fill an array with subarrays",
+            "spanStart": 174,
+            "spanEnd": 209
+          }
+        ],
+        "depth": 2
+      }
+    ],
+    "seeds": [
+      "6234f192-ee5b-43dd-a1ad-7fb6b55bd74d"
+    ],
+    "depth": 2,
+    "direction": "outgoing",
+    "truncated": false
+  },
+  "result": {
+    "id": "602740ed-2002-449f-8d1f-d77372270a3a",
+    "kind": "ask",
+    "question": "Give one example of a function provided by a package that abctools depends on, and name that dependency package. Cite both the dependency and function evidence.",
+    "mode": "graph",
+    "sites": [
+      "cran",
+      "metacran",
+      "rdrr"
+    ],
+    "configHash": "29048587f3dac80fa43765c9b16e9e2be75e2f6ee112e7bc0038bb683888ac16",
+    "status": "succeeded",
+    "createdAt": "2026-12-13T09:27:01.049Z",
+    "updatedAt": "2026-12-13T09:27:28.130Z",
+    "generationAttempts": 1,
+    "validationFailures": 0,
+    "error": null,
+    "result": {
+      "mode": "graph",
+      "answer": "The function `adrop` is provided by the package `abind`, which `abctools` depends on. [C1.1] [C1.2]",
+      "claims": [
+        {
+          "id": "C1",
+          "text": "The function `adrop` is provided by the package `abind`, which `abctools` depends on.",
+          "citations": [
+            {
+              "id": "C1.1",
+              "site": "rdrr",
+              "quote": "adrop: Drop dimensions of an array object",
+              "pageId": "2467",
+              "chunkId": "db37457a-3d62-4ef3-a8da-aee336ca6d9d",
+              "spanEnd": 173,
+              "sourceUrl": "https://rdrr.io/cran/abind/",
+              "spanStart": 132,
+              "evidenceId": "E1",
+              "offsetUnit": "unicode_code_points",
+              "documentHash": "1228c4466af00ef648cce460920273783f1c399b7ef1b5e4e7e6694f09da6e61",
+              "documentVersion": 1
+            },
+            {
+              "id": "C1.2",
+              "site": "cran",
+              "quote": "abind",
+              "pageId": "2272",
+              "chunkId": "56735f25-4bbc-4154-814d-fe0e5371499c",
+              "spanEnd": 325,
+              "sourceUrl": "https://cran.r-project.org/web/packages/abctools/index.html",
+              "spanStart": 320,
+              "evidenceId": "E5",
+              "offsetUnit": "unicode_code_points",
+              "documentHash": "0412273768bd574a072ee126c0a79c44517325006afd970d3b3a7301b7d8e78e",
+              "documentVersion": 1
+            }
+          ]
+        }
+      ],
+      "refused": false,
+      "question": "Give one example of a function provided by a package that abctools depends on, and name that dependency package. Cite both the dependency and function evidence.",
+      "subgraph": {
+        "depth": 2,
+        "edges": [
+          {
+            "id": "0d5ebdc2-5e8e-42b7-be09-97a8d81516be",
+            "type": "DEPENDS_ON",
+            "depth": 1,
+            "props": {
+              "kind": "depends"
+            },
+            "source": "6234f192-ee5b-43dd-a1ad-7fb6b55bd74d",
+            "target": "0f604ccd-577a-4244-bbb4-a78d6da649c4",
+            "evidence": [
+              {
+                "id": "407580b3-db52-4e9d-b56e-b0d91ecea63e",
+                "site": "cran",
+                "quote": "plyr",
+                "chunkId": "56735f25-4bbc-4154-814d-fe0e5371499c",
+                "spanEnd": 343,
+                "sourceUrl": "https://cran.r-project.org/web/packages/abctools/index.html",
+                "spanStart": 339,
+                "documentVersion": 1
+              }
+            ]
+          },
+          {
+            "id": "176943e9-d7ec-4bd9-9987-66e76695b0ae",
+            "type": "DEPENDS_ON",
+            "depth": 2,
+            "props": {
+              "kind": "imports"
+            },
+            "source": "0bf973ca-358f-4bcf-aa9e-0c6543d382cc",
+            "target": "80b2f800-cb3e-4d9d-b357-44564ee7b66c",
+            "evidence": [
+              {
+                "id": "623a5606-575d-484d-a0a8-b79cfb5a767f",
+                "site": "cran",
+                "quote": "methods",
+                "chunkId": "441530c8-e546-40e3-9a1c-3ba9effeee53",
+                "spanEnd": 389,
+                "sourceUrl": "https://cran.r-project.org/web/packages/abind/index.html",
+                "spanStart": 382,
+                "documentVersion": 1
+              },
+              {
+                "id": "8d92b9cc-bd25-4714-8848-fca9f91a844f",
+                "site": "metacran",
+                "quote": "methods",
+                "chunkId": "0775a20a-1489-4013-a2b1-8d7fc3dc6b8f",
+                "spanEnd": 228,
+                "sourceUrl": "https://r-pkg.org/pkg/abind",
+                "spanStart": 221,
+                "documentVersion": 2
+              }
+            ]
+          },
+          {
+            "id": "1cee062c-6448-427d-9921-6e62e7c6b88c",
+            "type": "DEPENDS_ON",
+            "depth": 2,
+            "props": {
+              "kind": "depends"
+            },
+            "source": "dbd6e08b-8215-4eab-9098-9b58d27e07fe",
+            "target": "33d150eb-7d7f-4d35-9bbb-a5e8b539b58c",
+            "evidence": [
+              {
+                "id": "8c91d443-d231-4b38-9387-3491a2893ac8",
+                "site": "cran",
+                "quote": "MASS",
+                "chunkId": "23dc861f-393d-4ef6-b3f8-89c14394ab45",
+                "spanEnd": 398,
+                "sourceUrl": "https://cran.r-project.org/web/packages/abc/index.html",
+                "spanStart": 394,
+                "documentVersion": 1
+              }
+            ]
+          },
+          {
+            "id": "22892def-4794-4d78-a0e3-d7331e0055a5",
+            "type": "DEPENDS_ON",
+            "depth": 1,
+            "props": {
+              "kind": "imports"
+            },
+            "source": "6234f192-ee5b-43dd-a1ad-7fb6b55bd74d",
+            "target": "80b2f800-cb3e-4d9d-b357-44564ee7b66c",
+            "evidence": [
+              {
+                "id": "2da2bb30-337f-48bd-b8e2-58ce41277001",
+                "site": "cran",
+                "quote": "methods",
+                "chunkId": "56735f25-4bbc-4154-814d-fe0e5371499c",
+                "spanEnd": 370,
+                "sourceUrl": "https://cran.r-project.org/web/packages/abctools/index.html",
+                "spanStart": 363,
+                "documentVersion": 1
+              },
+              {
+                "id": "c02f890b-46c6-440e-801a-bd86f61b9288",
+                "site": "metacran",
+                "quote": "methods",
+                "chunkId": "d3cb7031-2254-409d-a559-4ec7b92d27db",
+                "spanEnd": 354,
+                "sourceUrl": "https://r-pkg.org/pkg/abctools",
+                "spanStart": 347,
+                "documentVersion": 2
+              }
+            ]
+          },
+          {
+            "id": "2e84d45f-142b-4fb7-872a-5acadcaa10c7",
+            "type": "DEPENDS_ON",
+            "depth": 1,
+            "props": {
+              "kind": "depends"
+            },
+            "source": "6234f192-ee5b-43dd-a1ad-7fb6b55bd74d",
+            "target": "0bf973ca-358f-4bcf-aa9e-0c6543d382cc",
+            "evidence": [
+              {
+                "id": "73aaf334-a2af-4108-b52c-0e226ef8213f",
+                "site": "cran",
+                "quote": "abind",
+                "chunkId": "56735f25-4bbc-4154-814d-fe0e5371499c",
+                "spanEnd": 325,
+                "sourceUrl": "https://cran.r-project.org/web/packages/abctools/index.html",
+                "spanStart": 320,
+                "documentVersion": 1
+              }
+            ]
+          },
+          {
+            "id": "2f306846-4e0a-49d9-8b4d-a016f321959e",
+            "type": "DEPENDS_ON",
+            "depth": 2,
+            "props": {
+              "kind": "imports"
+            },
+            "source": "0bf973ca-358f-4bcf-aa9e-0c6543d382cc",
+            "target": "2d96da74-c690-4884-ae06-6e68c6f0005e",
+            "evidence": [
+              {
+                "id": "b187eff8-f454-4bce-ae6f-37ed1329e82e",
+                "site": "cran",
+                "quote": "utils",
+                "chunkId": "441530c8-e546-40e3-9a1c-3ba9effeee53",
+                "spanEnd": 397,
+                "sourceUrl": "https://cran.r-project.org/web/packages/abind/index.html",
+                "spanStart": 392,
+                "documentVersion": 1
+              },
+              {
+                "id": "dd4bd926-60df-4e28-88f4-ed6f4a784f1f",
+                "site": "metacran",
+                "quote": "utils",
+                "chunkId": "0775a20a-1489-4013-a2b1-8d7fc3dc6b8f",
+                "spanEnd": 236,
+                "sourceUrl": "https://r-pkg.org/pkg/abind",
+                "spanStart": 231,
+                "documentVersion": 2
+              }
+            ]
+          },
+          {
+            "id": "360a86be-6b38-4ba6-b44c-e3a9349d79f8",
+            "type": "PROVIDES_FUNCTION",
+            "depth": 2,
+            "props": {},
+            "source": "0bf973ca-358f-4bcf-aa9e-0c6543d382cc",
+            "target": "54a1e459-8e49-4b62-9bcd-61baecf74aa7",
+            "evidence": [
+              {
+                "id": "a048da27-f4b4-49bf-bcad-92fc0bc2bf6b",
+                "site": "rdrr",
+                "quote": "adrop: Drop dimensions of an array object",
+                "chunkId": "db37457a-3d62-4ef3-a8da-aee336ca6d9d",
+                "spanEnd": 173,
+                "sourceUrl": "https://rdrr.io/cran/abind/",
+                "spanStart": 132,
+                "documentVersion": 1
+              }
+            ]
+          },
+          {
+            "id": "40e1a6fa-21f9-4a7b-8483-e93e879535d9",
+            "type": "DEPENDS_ON",
+            "depth": 1,
+            "props": {
+              "kind": "depends"
+            },
+            "source": "6234f192-ee5b-43dd-a1ad-7fb6b55bd74d",
+            "target": "2313910b-76b6-41db-8280-1f21de4b105f",
+            "evidence": [
+              {
+                "id": "d662d825-cbef-416c-811b-84f2fdfd8e49",
+                "site": "cran",
+                "quote": "parallel",
+                "chunkId": "56735f25-4bbc-4154-814d-fe0e5371499c",
+                "spanEnd": 336,
+                "sourceUrl": "https://cran.r-project.org/web/packages/abctools/index.html",
+                "spanStart": 328,
+                "documentVersion": 1
+              }
+            ]
+          },
+          {
+            "id": "4ee11611-b9e7-4920-9fde-c111f02427e7",
+            "type": "DEPENDS_ON",
+            "depth": 1,
+            "props": {
+              "kind": "depends"
+            },
+            "source": "6234f192-ee5b-43dd-a1ad-7fb6b55bd74d",
+            "target": "164168d1-e480-4711-bab3-56b6b39450c9",
+            "evidence": [
+              {
+                "id": "f924b18c-701a-47b6-9fc4-d6fb3b92a925",
+                "site": "cran",
+                "quote": "Hmisc",
+                "chunkId": "56735f25-4bbc-4154-814d-fe0e5371499c",
+                "spanEnd": 351,
+                "sourceUrl": "https://cran.r-project.org/web/packages/abctools/index.html",
+                "spanStart": 346,
+                "documentVersion": 1
+              }
+            ]
+          },
+          {
+            "id": "680ec6bc-af5b-43d4-87df-0c72bae7e8b2",
+            "type": "DEPENDS_ON",
+            "depth": 2,
+            "props": {
+              "kind": "depends"
+            },
+            "source": "dbd6e08b-8215-4eab-9098-9b58d27e07fe",
+            "target": "256ef591-edcb-4a89-9736-7a8921b103f1",
+            "evidence": [
+              {
+                "id": "f102be1d-7833-4499-8207-095fd0a10a00",
+                "site": "cran",
+                "quote": "locfit",
+                "chunkId": "23dc861f-393d-4ef6-b3f8-89c14394ab45",
+                "spanEnd": 407,
+                "sourceUrl": "https://cran.r-project.org/web/packages/abc/index.html",
+                "spanStart": 401,
+                "documentVersion": 1
+              }
+            ]
+          },
+          {
+            "id": "6a26c7c8-fe32-442c-a3af-40ba08f16464",
+            "type": "PROVIDES_FUNCTION",
+            "depth": 2,
+            "props": {},
+            "source": "0bf973ca-358f-4bcf-aa9e-0c6543d382cc",
+            "target": "01be19f3-2214-4688-a688-8f69e0d0c4c3",
+            "evidence": [
+              {
+                "id": "f4b94ddd-cd1b-4e46-853b-88230eb017cf",
+                "site": "rdrr",
+                "quote": "asub: Arbitrary subsetting of array-like objects at specified...",
+                "chunkId": "db37457a-3d62-4ef3-a8da-aee336ca6d9d",
+                "spanEnd": 274,
+                "sourceUrl": "https://rdrr.io/cran/abind/",
+                "spanStart": 210,
+                "documentVersion": 1
+              }
+            ]
+          },
+          {
+            "id": "6c331f9a-62d2-4bad-b5bf-6bd72f3311f8",
+            "type": "DEPENDS_ON",
+            "depth": 2,
+            "props": {
+              "kind": "depends"
+            },
+            "source": "dbd6e08b-8215-4eab-9098-9b58d27e07fe",
+            "target": "13866016-9d2f-4416-aa35-bc9a23d85404",
+            "evidence": [
+              {
+                "id": "8f1ec78f-f71b-4ed3-b194-74faad3a61ae",
+                "site": "cran",
+                "quote": "quantreg",
+                "chunkId": "23dc861f-393d-4ef6-b3f8-89c14394ab45",
+                "spanEnd": 391,
+                "sourceUrl": "https://cran.r-project.org/web/packages/abc/index.html",
+                "spanStart": 383,
+                "documentVersion": 1
+              }
+            ]
+          },
+          {
+            "id": "7846715a-8d75-4de0-9dcb-62f09a87199e",
+            "type": "PROVIDES_FUNCTION",
+            "depth": 2,
+            "props": {},
+            "source": "0bf973ca-358f-4bcf-aa9e-0c6543d382cc",
+            "target": "28f20c20-573d-47e2-a603-410321d190b6",
+            "evidence": [
+              {
+                "id": "36d4fd5f-e56e-43b7-96d6-49521fdc31da",
+                "site": "rdrr",
+                "quote": "acorn: Return a corner of an array object (like head)",
+                "chunkId": "db37457a-3d62-4ef3-a8da-aee336ca6d9d",
+                "spanEnd": 131,
+                "sourceUrl": "https://rdrr.io/cran/abind/",
+                "spanStart": 78,
+                "documentVersion": 1
+              }
+            ]
+          },
+          {
+            "id": "7d01fdf9-c3f0-451a-97f8-0f33406d0339",
+            "type": "DEPENDS_ON",
+            "depth": 2,
+            "props": {
+              "kind": "depends"
+            },
+            "source": "dbd6e08b-8215-4eab-9098-9b58d27e07fe",
+            "target": "93b9957c-fe04-49ac-92ed-c4f876c1243a",
+            "evidence": [
+              {
+                "id": "2a4ad11d-a160-4388-b65d-451ee33cc2af",
+                "site": "cran",
+                "quote": "nnet",
+                "chunkId": "23dc861f-393d-4ef6-b3f8-89c14394ab45",
+                "spanEnd": 380,
+                "sourceUrl": "https://cran.r-project.org/web/packages/abc/index.html",
+                "spanStart": 376,
+                "documentVersion": 1
+              }
+            ]
+          },
+          {
+            "id": "abadc7ea-d20e-485d-bac8-2ffb15e7558f",
+            "type": "DEPENDS_ON",
+            "depth": 2,
+            "props": {
+              "kind": "depends"
+            },
+            "source": "dbd6e08b-8215-4eab-9098-9b58d27e07fe",
+            "target": "505a09e9-b8e9-45bd-80b0-0c103bb360e7",
+            "evidence": [
+              {
+                "id": "c321892c-6fba-4c00-b7c2-1b191d1f0de5",
+                "site": "cran",
+                "quote": "abc.data",
+                "chunkId": "23dc861f-393d-4ef6-b3f8-89c14394ab45",
+                "spanEnd": 373,
+                "sourceUrl": "https://cran.r-project.org/web/packages/abc/index.html",
+                "spanStart": 365,
+                "documentVersion": 1
+              }
+            ]
+          },
+          {
+            "id": "f6b1b3de-6e47-468b-a8d8-5819e0847f10",
+            "type": "DEPENDS_ON",
+            "depth": 1,
+            "props": {
+              "kind": "depends"
+            },
+            "source": "6234f192-ee5b-43dd-a1ad-7fb6b55bd74d",
+            "target": "dbd6e08b-8215-4eab-9098-9b58d27e07fe",
+            "evidence": [
+              {
+                "id": "c65f61dc-1524-4149-909c-f7ab14914f7c",
+                "site": "cran",
+                "quote": "abc",
+                "chunkId": "56735f25-4bbc-4154-814d-fe0e5371499c",
+                "spanEnd": 3,
+                "sourceUrl": "https://cran.r-project.org/web/packages/abctools/index.html",
+                "spanStart": 0,
+                "documentVersion": 1
+              }
+            ]
+          },
+          {
+            "id": "f782eac5-d0d2-4586-96ee-5a0d61b39f91",
+            "type": "PROVIDES_FUNCTION",
+            "depth": 2,
+            "props": {},
+            "source": "0bf973ca-358f-4bcf-aa9e-0c6543d382cc",
+            "target": "02ff1b10-62c8-4acf-9d5a-1807c3abeee9",
+            "evidence": [
+              {
+                "id": "33014d19-0358-4407-ae85-a5398f52eaab",
+                "site": "rdrr",
+                "quote": "afill: Fill an array with subarrays",
+                "chunkId": "db37457a-3d62-4ef3-a8da-aee336ca6d9d",
+                "spanEnd": 209,
+                "sourceUrl": "https://rdrr.io/cran/abind/",
+                "spanStart": 174,
+                "documentVersion": 1
+              }
+            ]
+          }
+        ],
+        "nodes": [
+          {
+            "id": "01be19f3-2214-4688-a688-8f69e0d0c4c3",
+            "name": "asub",
+            "type": "Function",
+            "canonicalKey": "R:abind::asub"
+          },
+          {
+            "id": "02ff1b10-62c8-4acf-9d5a-1807c3abeee9",
+            "name": "afill",
+            "type": "Function",
+            "canonicalKey": "R:abind::afill"
+          },
+          {
+            "id": "0bf973ca-358f-4bcf-aa9e-0c6543d382cc",
+            "name": "abind",
+            "type": "Package",
+            "canonicalKey": "R:abind"
+          },
+          {
+            "id": "0f604ccd-577a-4244-bbb4-a78d6da649c4",
+            "name": "plyr",
+            "type": "Package",
+            "canonicalKey": "R:plyr"
+          },
+          {
+            "id": "13866016-9d2f-4416-aa35-bc9a23d85404",
+            "name": "quantreg",
+            "type": "Package",
+            "canonicalKey": "R:quantreg"
+          },
+          {
+            "id": "164168d1-e480-4711-bab3-56b6b39450c9",
+            "name": "Hmisc",
+            "type": "Package",
+            "canonicalKey": "R:Hmisc"
+          },
+          {
+            "id": "2313910b-76b6-41db-8280-1f21de4b105f",
+            "name": "parallel",
+            "type": "Package",
+            "canonicalKey": "R:parallel"
+          },
+          {
+            "id": "256ef591-edcb-4a89-9736-7a8921b103f1",
+            "name": "locfit",
+            "type": "Package",
+            "canonicalKey": "R:locfit"
+          },
+          {
+            "id": "28f20c20-573d-47e2-a603-410321d190b6",
+            "name": "acorn",
+            "type": "Function",
+            "canonicalKey": "R:abind::acorn"
+          },
+          {
+            "id": "2d96da74-c690-4884-ae06-6e68c6f0005e",
+            "name": "utils",
+            "type": "Package",
+            "canonicalKey": "R:utils"
+          },
+          {
+            "id": "33d150eb-7d7f-4d35-9bbb-a5e8b539b58c",
+            "name": "MASS",
+            "type": "Package",
+            "canonicalKey": "R:MASS"
+          },
+          {
+            "id": "505a09e9-b8e9-45bd-80b0-0c103bb360e7",
+            "name": "abc.data",
+            "type": "Package",
+            "canonicalKey": "R:abc.data"
+          },
+          {
+            "id": "54a1e459-8e49-4b62-9bcd-61baecf74aa7",
+            "name": "adrop",
+            "type": "Function",
+            "canonicalKey": "R:abind::adrop"
+          },
+          {
+            "id": "6234f192-ee5b-43dd-a1ad-7fb6b55bd74d",
+            "name": "abctools",
+            "type": "Package",
+            "canonicalKey": "R:abctools"
+          },
+          {
+            "id": "80b2f800-cb3e-4d9d-b357-44564ee7b66c",
+            "name": "methods",
+            "type": "Package",
+            "canonicalKey": "R:methods"
+          },
+          {
+            "id": "93b9957c-fe04-49ac-92ed-c4f876c1243a",
+            "name": "nnet",
+            "type": "Package",
+            "canonicalKey": "R:nnet"
+          },
+          {
+            "id": "dbd6e08b-8215-4eab-9098-9b58d27e07fe",
+            "name": "abc",
+            "type": "Package",
+            "canonicalKey": "R:abc"
+          }
+        ],
+        "seeds": [
+          "6234f192-ee5b-43dd-a1ad-7fb6b55bd74d"
+        ],
+        "coverage": {
+          "chunks": 68,
+          "pending": 0,
+          "available": true,
+          "signature": "5af8ccd9464c54a582f4d0a0e9694e43",
+          "incomplete": 13,
+          "scopeLimited": true
+        },
+        "direction": "outgoing",
+        "truncated": false
+      },
+      "citations": [
+        {
+          "id": "C1.1",
+          "site": "rdrr",
+          "quote": "adrop: Drop dimensions of an array object",
+          "pageId": "2467",
+          "chunkId": "db37457a-3d62-4ef3-a8da-aee336ca6d9d",
+          "spanEnd": 173,
+          "sourceUrl": "https://rdrr.io/cran/abind/",
+          "spanStart": 132,
+          "evidenceId": "E1",
+          "offsetUnit": "unicode_code_points",
+          "documentHash": "1228c4466af00ef648cce460920273783f1c399b7ef1b5e4e7e6694f09da6e61",
+          "documentVersion": 1
+        },
+        {
+          "id": "C1.2",
+          "site": "cran",
+          "quote": "abind",
+          "pageId": "2272",
+          "chunkId": "56735f25-4bbc-4154-814d-fe0e5371499c",
+          "spanEnd": 325,
+          "sourceUrl": "https://cran.r-project.org/web/packages/abctools/index.html",
+          "spanStart": 320,
+          "evidenceId": "E5",
+          "offsetUnit": "unicode_code_points",
+          "documentHash": "0412273768bd574a072ee126c0a79c44517325006afd970d3b3a7301b7d8e78e",
+          "documentVersion": 1
+        }
+      ],
+      "retrieval": {
+        "rrfK": 60,
+        "method": "graph-hybrid-v1",
+        "results": [
+          {
+            "site": "rdrr",
+            "score": 0,
+            "title": "abind: Combine Multidimensional Arrays version 1.4-8 from CRAN",
+            "pageId": "2467",
+            "chunkId": "db37457a-3d62-4ef3-a8da-aee336ca6d9d",
+            "content": "abind Combine Multidimensional Arrays\nabind: Combine multi-dimensional arrays\nacorn: Return a corner of an array object (like head)\nadrop: Drop dimensions of an array object\nafill: Fill an array with subarrays\nasub: Arbitrary subsetting of array-like objects at specified...\nBrowse all...",
+            "sourceUrl": "https://rdrr.io/cran/abind/",
+            "configHash": "29048587f3dac80fa43765c9b16e9e2be75e2f6ee112e7bc0038bb683888ac16",
+            "evidenceId": "E1",
+            "vectorRank": null,
+            "contentHash": "8805f7719dc304e3efd00cba5e336a4e1057459a25454e297ba85b2b1f551f0e",
+            "headingPath": [
+              "abind Combine Multidimensional Arrays"
+            ],
+            "keywordRank": null,
+            "documentHash": "1228c4466af00ef648cce460920273783f1c399b7ef1b5e4e7e6694f09da6e61",
+            "keywordScore": null,
+            "sourceLocator": {
+              "url": "https://rdrr.io/cran/abind/",
+              "spans": [
+                {
+                  "end": 37,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    0,
+                    "text"
+                  ]
+                },
+                {
+                  "end": 39,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    1,
+                    "items",
+                    0
+                  ]
+                },
+                {
+                  "end": 53,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    1,
+                    "items",
+                    1
+                  ]
+                },
+                {
+                  "end": 41,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    1,
+                    "items",
+                    2
+                  ]
+                },
+                {
+                  "end": 35,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    1,
+                    "items",
+                    3
+                  ]
+                },
+                {
+                  "end": 64,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    1,
+                    "items",
+                    4
+                  ]
+                },
+                {
+                  "end": 13,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    1,
+                    "items",
+                    5
+                  ]
+                }
+              ],
+              "oversized": false
+            },
+            "documentVersion": 1,
+            "vectorSimilarity": null
+          },
+          {
+            "site": "cran",
+            "score": 0,
+            "title": "CRAN: Package abind",
+            "pageId": "2281",
+            "chunkId": "441530c8-e546-40e3-9a1c-3ba9effeee53",
+            "content": "abind: Combine Multidimensional Arrays\nCombine multidimensional arrays into a single array.\n This is a generalization of 'cbind' and 'rbind'.\n Works with vectors, matrices, and higher-dimensional arrays (aka tensors).\n Also provides functions 'adrop', 'asub', and 'afill' for manipulating, extracting and replacing data in arrays.\nVersion: | 1.4-8\nDepends: | R (≥ 1.5.0)\nImports: | methods , utils\nPublished: | 2024-09-12\nDOI: | 10.32614/CRAN.package.abind\nAuthor: | Tony Plate [aut, cre], Richard Heiberger [aut]\nMaintainer: | Tony Plate <tplate at acm.org>\nLicense: | MIT + file LICENSE\nNeedsCompilation: | no\nMaterials: | ChangeLog\nCRAN checks: | abind results",
+            "sourceUrl": "https://cran.r-project.org/web/packages/abind/index.html",
+            "configHash": "29048587f3dac80fa43765c9b16e9e2be75e2f6ee112e7bc0038bb683888ac16",
+            "evidenceId": "E2",
+            "vectorRank": null,
+            "contentHash": "01b5378dd355ce0de79d6dc92cb20ddf922b85d6690f146be01d086022a1c148",
+            "headingPath": [
+              "abind: Combine Multidimensional Arrays"
+            ],
+            "keywordRank": null,
+            "documentHash": "861a11f552d838f036d9a55f9c30cd466c07b2632385887dc9c9b4d7b104e65d",
+            "keywordScore": null,
+            "sourceLocator": {
+              "url": "https://cran.r-project.org/web/packages/abind/index.html",
+              "spans": [
+                {
+                  "end": 38,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    0,
+                    "text"
+                  ]
+                },
+                {
+                  "end": 52,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    1,
+                    "text"
+                  ]
+                },
+                {
+                  "end": 101,
+                  "start": 52,
+                  "locator": [
+                    "blocks",
+                    1,
+                    "text"
+                  ]
+                },
+                {
+                  "end": 176,
+                  "start": 101,
+                  "locator": [
+                    "blocks",
+                    1,
+                    "text"
+                  ]
+                },
+                {
+                  "end": 288,
+                  "start": 176,
+                  "locator": [
+                    "blocks",
+                    1,
+                    "text"
+                  ]
+                },
+                {
+                  "end": 16,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "rows",
+                    0
+                  ]
+                },
+                {
+                  "end": 22,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "rows",
+                    1
+                  ]
+                },
+                {
+                  "end": 26,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "rows",
+                    2
+                  ]
+                },
+                {
+                  "end": 23,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "rows",
+                    3
+                  ]
+                },
+                {
+                  "end": 34,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "rows",
+                    4
+                  ]
+                },
+                {
+                  "end": 56,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "rows",
+                    5
+                  ]
+                },
+                {
+                  "end": 44,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "rows",
+                    6
+                  ]
+                },
+                {
+                  "end": 29,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "rows",
+                    7
+                  ]
+                },
+                {
+                  "end": 22,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "rows",
+                    8
+                  ]
+                },
+                {
+                  "end": 22,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "rows",
+                    9
+                  ]
+                },
+                {
+                  "end": 28,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "rows",
+                    10
+                  ]
+                }
+              ],
+              "oversized": false
+            },
+            "documentVersion": 1,
+            "vectorSimilarity": null
+          },
+          {
+            "site": "metacran",
+            "score": 0,
+            "title": "abind @ METACRAN",
+            "pageId": "2638",
+            "chunkId": "0775a20a-1489-4013-a2b1-8d7fc3dc6b8f",
+            "content": "Reference manual\n1.4-8 by Tony Plate , 2 years ago\nBrowse source code at https://github.com/cran/abind\nAuthors: Tony Plate [aut, cre] , Richard Heiberger [aut]\nDocumentation: PDF Manual\nMIT + file LICENSE license\nImports methods , utils",
+            "sourceUrl": "https://r-pkg.org/pkg/abind",
+            "configHash": "29048587f3dac80fa43765c9b16e9e2be75e2f6ee112e7bc0038bb683888ac16",
+            "evidenceId": "E3",
+            "vectorRank": null,
+            "contentHash": "eeb48eaea0f03c8fbd0019e8b77d711c7b8f51f33cd572658ea4bf5bb5f87c91",
+            "headingPath": [
+              "Reference manual"
+            ],
+            "keywordRank": null,
+            "documentHash": "cc8a80284eea469e89dceb69261cc0f61eb92e0c32a07285f9284b03f4b4373f",
+            "keywordScore": null,
+            "sourceLocator": {
+              "url": "https://r-pkg.org/pkg/abind",
+              "spans": [
+                {
+                  "end": 16,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    3,
+                    "text"
+                  ]
+                },
+                {
+                  "end": 33,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    5,
+                    "text"
+                  ]
+                },
+                {
+                  "end": 51,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    6,
+                    "text"
+                  ]
+                },
+                {
+                  "end": 56,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    7,
+                    "text"
+                  ]
+                },
+                {
+                  "end": 25,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    8,
+                    "text"
+                  ]
+                },
+                {
+                  "end": 26,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    9,
+                    "text"
+                  ]
+                },
+                {
+                  "end": 23,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    10,
+                    "text"
+                  ]
+                }
+              ],
+              "oversized": false
+            },
+            "documentVersion": 2,
+            "vectorSimilarity": null
+          },
+          {
+            "site": "cran",
+            "score": 0,
+            "title": "CRAN: Package abc",
+            "pageId": "2261",
+            "chunkId": "23dc861f-393d-4ef6-b3f8-89c14394ab45",
+            "content": "abc: Tools for Approximate Bayesian Computation (ABC)\nImplements several ABC algorithms for performing parameter estimation, model selection, and goodness-of-fit.\n Cross-validation tools are also available for measuring the accuracy of ABC estimates, and to calculate the misclassification probabilities of different models.\nVersion: | 2.2.2\nDepends: | R (≥ 2.10), abc.data , nnet , quantreg , MASS , locfit\nPublished: | 2024-12-03\nDOI: | 10.32614/CRAN.package.abc\nAuthor: | Csillery Katalin [aut], Lemaire Louisiane [aut], Francois Olivier [aut], Blum Michael [aut, cre]\nMaintainer: | Blum Michael <michael.blum.temp at gmail.com>\nLicense: | GPL (≥ 3)\nNeedsCompilation: | no\nCitation: | abc citation info\nMaterials: | README\nIn views: | Bayesian\nCRAN checks: | abc results",
+            "sourceUrl": "https://cran.r-project.org/web/packages/abc/index.html",
+            "configHash": "29048587f3dac80fa43765c9b16e9e2be75e2f6ee112e7bc0038bb683888ac16",
+            "evidenceId": "E4",
+            "vectorRank": null,
+            "contentHash": "938c1709df4149da4a588cc7bacdd83c59d522f29e4fad2875fc9915a3752f3e",
+            "headingPath": [
+              "abc: Tools for Approximate Bayesian Computation (ABC)"
+            ],
+            "keywordRank": null,
+            "documentHash": "d54821ef25cc43271929a53041c9805253af204f7d1b026c5f326010c8dafde7",
+            "keywordScore": null,
+            "sourceLocator": {
+              "url": "https://cran.r-project.org/web/packages/abc/index.html",
+              "spans": [
+                {
+                  "end": 53,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    0,
+                    "text"
+                  ]
+                },
+                {
+                  "end": 108,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    1,
+                    "text"
+                  ]
+                },
+                {
+                  "end": 269,
+                  "start": 108,
+                  "locator": [
+                    "blocks",
+                    1,
+                    "text"
+                  ]
+                },
+                {
+                  "end": 16,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "rows",
+                    0
+                  ]
+                },
+                {
+                  "end": 65,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "rows",
+                    1
+                  ]
+                },
+                {
+                  "end": 23,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "rows",
+                    2
+                  ]
+                },
+                {
+                  "end": 32,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "rows",
+                    3
+                  ]
+                },
+                {
+                  "end": 106,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "rows",
+                    4
+                  ]
+                },
+                {
+                  "end": 59,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "rows",
+                    5
+                  ]
+                },
+                {
+                  "end": 20,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "rows",
+                    6
+                  ]
+                },
+                {
+                  "end": 22,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "rows",
+                    7
+                  ]
+                },
+                {
+                  "end": 29,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "rows",
+                    8
+                  ]
+                },
+                {
+                  "end": 19,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "rows",
+                    9
+                  ]
+                },
+                {
+                  "end": 20,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "rows",
+                    10
+                  ]
+                },
+                {
+                  "end": 26,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "rows",
+                    11
+                  ]
+                }
+              ],
+              "oversized": false
+            },
+            "documentVersion": 1,
+            "vectorSimilarity": null
+          },
+          {
+            "site": "cran",
+            "score": 0,
+            "title": "CRAN: Package abctools",
+            "pageId": "2272",
+            "chunkId": "56735f25-4bbc-4154-814d-fe0e5371499c",
+            "content": "abctools: Tools for ABC Analyses\nTools for approximate Bayesian computation including summary statistic selection and assessing coverage.\n See Nunes and Prangle (2015) < doi:10.32614/RJ-2015-030 > and Rodrigues, Prangle and Sisson (2018) < doi:10.1016/j.csda.2018.04.004 >.\nVersion: | 1.1.8\nDepends: | R (≥ 2.10), abc , abind , parallel , plyr , Hmisc\nImports: | methods\nSuggests: | ggplot2 , abc.data\nPublished: | 2025-07-25\nDOI: | 10.32614/CRAN.package.abctools\nAuthor: | Matt Nunes [aut, cre], Dennis Prangle [aut], Guilherme Rodrigues [ctb]\nMaintainer: | Matt Nunes <nunesrpackages at gmail.com>\nBugReports: | https://github.com/dennisprangle/abctools/issues\nLicense: | GPL-2 | GPL-3 [expanded from: GPL (≥ 2)]\nURL: | https://github.com/dennisprangle/abctools\nNeedsCompilation: | yes\nCitation: | abctools citation info\nCRAN checks: | abctools results",
+            "sourceUrl": "https://cran.r-project.org/web/packages/abctools/index.html",
+            "configHash": "29048587f3dac80fa43765c9b16e9e2be75e2f6ee112e7bc0038bb683888ac16",
+            "evidenceId": "E5",
+            "vectorRank": null,
+            "contentHash": "e3573b0f0d99dce960eea539c48788e50cb05d65982f37903a5b54468d71e2af",
+            "headingPath": [
+              "abctools: Tools for ABC Analyses"
+            ],
+            "keywordRank": null,
+            "documentHash": "0412273768bd574a072ee126c0a79c44517325006afd970d3b3a7301b7d8e78e",
+            "keywordScore": null,
+            "sourceLocator": {
+              "url": "https://cran.r-project.org/web/packages/abctools/index.html",
+              "spans": [
+                {
+                  "end": 32,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    0,
+                    "text"
+                  ]
+                },
+                {
+                  "end": 104,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    1,
+                    "text"
+                  ]
+                },
+                {
+                  "end": 239,
+                  "start": 104,
+                  "locator": [
+                    "blocks",
+                    1,
+                    "text"
+                  ]
+                },
+                {
+                  "end": 16,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "rows",
+                    0
+                  ]
+                },
+                {
+                  "end": 60,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "rows",
+                    1
+                  ]
+                },
+                {
+                  "end": 18,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "rows",
+                    2
+                  ]
+                },
+                {
+                  "end": 30,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "rows",
+                    3
+                  ]
+                },
+                {
+                  "end": 23,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "rows",
+                    4
+                  ]
+                },
+                {
+                  "end": 37,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "rows",
+                    5
+                  ]
+                },
+                {
+                  "end": 80,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "rows",
+                    6
+                  ]
+                },
+                {
+                  "end": 54,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "rows",
+                    7
+                  ]
+                },
+                {
+                  "end": 62,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "rows",
+                    8
+                  ]
+                },
+                {
+                  "end": 51,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "rows",
+                    9
+                  ]
+                },
+                {
+                  "end": 48,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "rows",
+                    10
+                  ]
+                },
+                {
+                  "end": 23,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "rows",
+                    11
+                  ]
+                },
+                {
+                  "end": 34,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "rows",
+                    12
+                  ]
+                },
+                {
+                  "end": 31,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "rows",
+                    13
+                  ]
+                }
+              ],
+              "oversized": false
+            },
+            "documentVersion": 1,
+            "vectorSimilarity": null
+          },
+          {
+            "site": "metacran",
+            "score": 0,
+            "title": "abctools @ METACRAN",
+            "pageId": "2629",
+            "chunkId": "d3cb7031-2254-409d-a559-4ec7b92d27db",
+            "content": "Reference manual\n1.1.8 by Matt Nunes , a year ago\nhttps://github.com/dennisprangle/abctools\nReport a bug at https://github.com/dennisprangle/abctools/issues\nBrowse source code at https://github.com/cran/abctools\nAuthors: Matt Nunes [aut, cre] , Dennis Prangle [aut] , Guilherme Rodrigues [ctb]\nDocumentation: PDF Manual\nGPL (>= 2) license\nImports methods\nDepends on abc , abind , parallel , plyr , Hmisc\nSuggests ggplot2 , abc.data\nSee at CRAN",
+            "sourceUrl": "https://r-pkg.org/pkg/abctools",
+            "configHash": "29048587f3dac80fa43765c9b16e9e2be75e2f6ee112e7bc0038bb683888ac16",
+            "evidenceId": "E6",
+            "vectorRank": null,
+            "contentHash": "e6332293094b4d9474c2bb82211b335cb11543c601ea8a2bb1b7a5489ca99036",
+            "headingPath": [
+              "Reference manual"
+            ],
+            "keywordRank": null,
+            "documentHash": "e38875a37d44d4ad7c266525d689920774eceb2e72062f638ad2bec37b00d105",
+            "keywordScore": null,
+            "sourceLocator": {
+              "url": "https://r-pkg.org/pkg/abctools",
+              "spans": [
+                {
+                  "end": 16,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    3,
+                    "text"
+                  ]
+                },
+                {
+                  "end": 32,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    5,
+                    "text"
+                  ]
+                },
+                {
+                  "end": 41,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    6,
+                    "text"
+                  ]
+                },
+                {
+                  "end": 64,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    7,
+                    "text"
+                  ]
+                },
+                {
+                  "end": 54,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    8,
+                    "text"
+                  ]
+                },
+                {
+                  "end": 81,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    9,
+                    "text"
+                  ]
+                },
+                {
+                  "end": 25,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    10,
+                    "text"
+                  ]
+                },
+                {
+                  "end": 18,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    11,
+                    "text"
+                  ]
+                },
+                {
+                  "end": 15,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    12,
+                    "text"
+                  ]
+                },
+                {
+                  "end": 48,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    13,
+                    "text"
+                  ]
+                },
+                {
+                  "end": 27,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    14,
+                    "text"
+                  ]
+                },
+                {
+                  "end": 11,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    15,
+                    "text"
+                  ]
+                }
+              ],
+              "oversized": false
+            },
+            "documentVersion": 2,
+            "vectorSimilarity": null
+          },
+          {
+            "site": "rdrr",
+            "score": 0.0315136476426799,
+            "title": "abctools: Tools for ABC Analyses version 1.1.7 from CRAN",
+            "pageId": "2456",
+            "chunkId": "6bf3235c-bcd3-42de-a9d8-9ae653460b34",
+            "content": "abctools Tools for ABC Analyses\nPackage overview\nabctools-package: Tools for ABC analyses\nAS.select: Summary statistics selection using approximate sufficiency.\nAS.test: Test for relative approximate sufficiency between two...\ncoal: Examples of coalescent data\ncombmat: table of combinations\ncov.pi: Coverage property diagnostics\nmc.ci: Diagnostic plots for model choice coverage output\nmincrit: Summary statistics selection by minimizing a posterior sample...\nnn.ent: Works out entropy of a sample.\nrecalibrationABC: ABC inference with a recalibration adjustment\nrsse: Simulation error measures.\nsaABC: Summary statistic construction by semi-automatic ABC\nselectsumm: Generic function for selecting summary statistics in ABC...\nsemiauto.abc: Performs semi-automatic ABC based on summary statistics...\nstage2: stage2\nBrowse all...",
+            "sourceUrl": "https://rdrr.io/cran/abctools/",
+            "configHash": "29048587f3dac80fa43765c9b16e9e2be75e2f6ee112e7bc0038bb683888ac16",
+            "evidenceId": "E7",
+            "vectorRank": 5,
+            "contentHash": "f10c0df984b1ab8018530bec1107009940958ff1a3d29665652aa1c45406fffb",
+            "headingPath": [
+              "abctools Tools for ABC Analyses"
+            ],
+            "keywordRank": 2,
+            "documentHash": "1acc46cda7061976b85f5cfac5c854711815922e9ebadec6bd6b790027a43bff",
+            "keywordScore": 0.312724913,
+            "sourceLocator": {
+              "url": "https://rdrr.io/cran/abctools/",
+              "spans": [
+                {
+                  "end": 31,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    0,
+                    "text"
+                  ]
+                },
+                {
+                  "end": 16,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    1,
+                    "items",
+                    0
+                  ]
+                },
+                {
+                  "end": 40,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "items",
+                    0
+                  ]
+                },
+                {
+                  "end": 70,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "items",
+                    1
+                  ]
+                },
+                {
+                  "end": 65,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "items",
+                    2
+                  ]
+                },
+                {
+                  "end": 33,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "items",
+                    3
+                  ]
+                },
+                {
+                  "end": 30,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "items",
+                    4
+                  ]
+                },
+                {
+                  "end": 37,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "items",
+                    5
+                  ]
+                },
+                {
+                  "end": 56,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "items",
+                    6
+                  ]
+                },
+                {
+                  "end": 73,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "items",
+                    7
+                  ]
+                },
+                {
+                  "end": 38,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "items",
+                    8
+                  ]
+                },
+                {
+                  "end": 63,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "items",
+                    9
+                  ]
+                },
+                {
+                  "end": 32,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "items",
+                    10
+                  ]
+                },
+                {
+                  "end": 59,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "items",
+                    11
+                  ]
+                },
+                {
+                  "end": 71,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "items",
+                    12
+                  ]
+                },
+                {
+                  "end": 72,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "items",
+                    13
+                  ]
+                },
+                {
+                  "end": 14,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "items",
+                    14
+                  ]
+                },
+                {
+                  "end": 13,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    2,
+                    "items",
+                    15
+                  ]
+                }
+              ],
+              "oversized": false
+            },
+            "documentVersion": 1,
+            "vectorSimilarity": 0.745259554889409
+          },
+          {
+            "site": "rdrr",
+            "score": 0.030090497737556562,
+            "title": "abctools: Tools for ABC Analyses version 1.1.7 from CRAN",
+            "pageId": "2456",
+            "chunkId": "72bfe2c4-05a5-4152-a7af-c414e02d3839",
+            "content": "abctools: Tools for ABC Analyses\nTools for approximate Bayesian computation including summary statistic selection and assessing coverage.\n See Nunes and Prangle (2015) <doi:10.32614/RJ-2015-030> and Rodrigues, Prangle and Sisson (2018) <doi:10.1016/j.csda.2018.04.004>.",
+            "sourceUrl": "https://rdrr.io/cran/abctools/",
+            "configHash": "29048587f3dac80fa43765c9b16e9e2be75e2f6ee112e7bc0038bb683888ac16",
+            "evidenceId": "E8",
+            "vectorRank": 8,
+            "contentHash": "e222842b3f37fe0c3cb98549095e6efa28e94592614eb7b961a5138714f6ee8c",
+            "headingPath": [
+              "abctools: Tools for ABC Analyses"
+            ],
+            "keywordRank": 5,
+            "documentHash": "1acc46cda7061976b85f5cfac5c854711815922e9ebadec6bd6b790027a43bff",
+            "keywordScore": 0.11272491300000001,
+            "sourceLocator": {
+              "url": "https://rdrr.io/cran/abctools/",
+              "spans": [
+                {
+                  "end": 32,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    3,
+                    "text"
+                  ]
+                },
+                {
+                  "end": 104,
+                  "start": 0,
+                  "locator": [
+                    "blocks",
+                    4,
+                    "text"
+                  ]
+                },
+                {
+                  "end": 235,
+                  "start": 104,
+                  "locator": [
+                    "blocks",
+                    4,
+                    "text"
+                  ]
+                }
+              ],
+              "oversized": false
+            },
+            "documentVersion": 1,
+            "vectorSimilarity": 0.7400297546315988
+          }
+        ],
+        "configHash": "29048587f3dac80fa43765c9b16e9e2be75e2f6ee112e7bc0038bb683888ac16",
+        "corpusSignature": "c7147ae7a74b6da6b55799baad0fec14"
+      },
+      "refusalReason": null
+    }
+  }
+}

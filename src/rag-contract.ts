@@ -20,7 +20,9 @@ export type Draft = { answerable: boolean; claims: { id: string; text: string; c
 export function parseRagInput(value: unknown, kind: "search" | "ask") {
   if (!value || typeof value !== "object" || Array.isArray(value)) throw new Error("Invalid request body");
   const v = value as Record<string, unknown>;
-  if (v.mode !== undefined && v.mode !== "rag") throw new Error("Invalid mode: only rag is implemented");
+  if (v.mode !== undefined && !["rag","graph"].includes(v.mode as string)) throw new Error("Invalid mode: use rag or graph");
+  if (kind === "search" && v.mode === "graph") throw new Error("Invalid mode for hybrid search");
+  if (v.depth !== undefined && (!Number.isInteger(v.depth) || Number(v.depth)<1 || Number(v.depth)>6)) throw new Error("Invalid depth: use 1-6");
   if (typeof v.question !== "string" || !v.question.trim() || v.question.length > 1500) throw new Error("Invalid question: use 1-1500 characters");
   if (v.sites !== undefined && (!Array.isArray(v.sites) || v.sites.some(s => typeof s !== "string" || !ragSites.includes(s)))) throw new Error("Invalid sites");
   if (v.configHash !== undefined && (typeof v.configHash !== "string" || !/^[0-9a-f]{64}$/.test(v.configHash))) throw new Error("Invalid configHash");
@@ -28,7 +30,7 @@ export function parseRagInput(value: unknown, kind: "search" | "ask") {
   if (v.idempotencyKey !== undefined && (typeof v.idempotencyKey !== "string" || !/^[\w.-]{1,100}$/.test(v.idempotencyKey))) throw new Error("Invalid idempotencyKey");
   return { question: v.question.trim(), sites: [...new Set((v.sites as string[] | undefined)?.length ? v.sites as string[] : ragSites)].sort(),
     configHash: v.configHash as string | undefined, limit: Number(v.limit ?? (kind === "search" ? 5 : 8)),
-    idempotencyKey: v.idempotencyKey as string | undefined };
+    idempotencyKey: v.idempotencyKey as string | undefined, mode:(v.mode || "rag") as "rag"|"graph", depth:Number(v.depth ?? 2) };
 }
 
 export function reciprocalRankFusion(keyword: string[], vector: string[], k = retrievalSettings.rrfK) {
