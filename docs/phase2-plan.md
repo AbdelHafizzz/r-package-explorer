@@ -1,6 +1,6 @@
 # Phase 2 implementation plan: RAG and GraphRAG
 
-Status: Track 1 confirmed. Steps 1-4 accepted and merged into `main`. Step 4 merged through [PR #2](https://github.com/AbdelHafizzz/r-package-explorer/pull/2) on December 12, 2026 (`7d3b821`), with both GitHub CI runs passing. Step 5 is complete and reverified on December 13, 2026; the user authorized finishing, pushing, and continuing to Step 6. Steps 6-10 have not started.
+Status: Track 1 confirmed. Steps 1-5 are merged into `main`. Step 5 was reverified and pushed on December 13, 2026 (`94e278a`, merge `20051cd`). Step 6 is implemented and verified on `phase2/step-06-graph-extraction`, including queued extraction, resolution, persistence, update handling and a 20-merge audit. Its live graph covers twelve sampled pages; broader indexing is available through the registration script. Step 6 awaits acceptance/merge. Steps 7-10 have not started.
 
 Assignment: *Distributed Web Scraper - Phase 2: RAG and GraphRAG*, dated November 22, 2026.
 
@@ -152,6 +152,8 @@ Result: [Step 5 backend and reproduction](phase2-step5-rag.md). Asynchronous hyb
 - Baseline RAG can be evaluated independently of graph extraction.
 
 ## Step 6 - Build graph extraction, resolution, and updates
+
+Result: [Step 6 implementation and reproduction](phase2-step6-graph.md), [verification](phase2-step6-verification.json), [live graph evidence](phase2-step6-live-verification.json), and [20-merge audit](../graph/merge-audit.md). Two-worker lifecycle tests and the Step 5 regression passed. Current-only evidence views, stale-fact pruning, independent support preservation, queued/cached inference, conservative resolution and rejection logging are implemented. The twelve-page live sample has 53 nodes and 53 edges; thirteen rejected model drafts retain valid selector facts. All existing crawl/index/embedding rows passed backup comparison. Pending acceptance and merge.
 
 ### Work
 

@@ -1,5 +1,6 @@
 import { dispatchIndexOutbox, failIndexRequest } from "./indexing.ts";
 import { advanceRagRequests } from "./rag-requests.ts";
+import { advanceGraphExtraction } from "./graph-extraction.ts";
 import { hostname } from "node:os";
 import { boss, configure, pool, queue, transaction, settle, type Task } from "./store.ts";
 import { processTask } from "./crawl.ts";
@@ -75,7 +76,7 @@ async function main() {
   const dispatch = async () => {
     if (dispatching) return;
     dispatching = true;
-    try { await dispatchIndexOutbox(); await advanceRagRequests(); } catch (error) { console.error("Worker dispatch", error); }
+    try { await dispatchIndexOutbox(); await advanceRagRequests(); await advanceGraphExtraction(); } catch (error) { console.error("Worker dispatch", error); }
     finally { dispatching = false; }
   };
   await dispatch();

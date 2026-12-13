@@ -1,0 +1,71 @@
+{
+  "step": 6,
+  "status": "passed",
+  "verified_on": "2026-12-13",
+  "checks": {
+    "typescript_tests": 34,
+    "python_tests": 13,
+    "typecheck": "passed",
+    "lint": "passed",
+    "step5_rag_regression": "passed",
+    "graph_pipeline_workers": 2,
+    "queued_extraction": true,
+    "duplicate_delivery": true,
+    "model_cache_reuse": true,
+    "invalid_output_rejected": true,
+    "valid_selector_facts_survive_model_rejection": true,
+    "provider_retry": true,
+    "terminal_failure_recovery": true,
+    "original_person_aliases": true,
+    "current_evidence_only": true,
+    "independent_support_preserved": true,
+    "unsupported_edges_pruned": true,
+    "restoration_uses_cache": true
+  },
+  "preservation": {
+    "status": "passed",
+    "pages": 1396,
+    "versions": 1924,
+    "fetches": 3255,
+    "index_configurations": 2,
+    "index_states": 2792,
+    "chunks": 12690,
+    "embedding_links": 12690,
+    "embedding_cache_rows": 6720,
+    "method": "Whole-row sorted fingerprints compared to the pre-Step-6 backup restored into an isolated database"
+  },
+  "live_sample": {
+    "report": "phase2-step6-live-verification.json",
+    "packages": ["AATtools", "abc", "abctools", "abind"],
+    "pages": 12,
+    "chunks": 68,
+    "ready_chunks": 55,
+    "rejected_model_drafts": 13,
+    "pending_or_failed_chunks": 0,
+    "nodes": 53,
+    "edges": 53,
+    "evidence": 346,
+    "aliases": 235,
+    "all_evidence_spans_match": true,
+    "generation_calls_referenced_by_final_configuration": 68,
+    "input_tokens": 26098,
+    "output_tokens": 2469,
+    "local_api_cost_usd": 0
+  },
+  "merge_audit": {
+    "report": "../graph/merge-audit.md",
+    "reviewer": "agent manual review, not independent human certification",
+    "reviewed": 20,
+    "correct_selected_merges": 20,
+    "observed_undermerges": ["Matt Nunes author/identified maintainer", "Tony Plate author/identified maintainer"]
+  },
+  "limitations": [
+    "Live graph indexes the stated twelve-page sample, not the entire corpus.",
+    "Thirteen rejected model drafts reduce coverage; valid selector facts are retained.",
+    "Semantic extraction and organization detection are heuristic; exact spans do not prove entailment.",
+    "Conservative person matching can leave duplicate identities.",
+    "Final-configuration usage excludes earlier development calls and hardware/electricity.",
+    "GraphRAG traversal, graph API/UI and full evaluation are later steps.",
+    "Hosted CI results have not been verified in this session."
+  ]
+}

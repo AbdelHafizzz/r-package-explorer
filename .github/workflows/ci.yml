@@ -17,5 +17,8 @@ jobs:
       - run: docker compose exec -T db createdb -U apparel phase2_step5_check
       - run: docker compose run --rm --no-deps -e POSTGRES_DB=phase2_step5_check worker ./node_modules/.bin/tsx scripts/migrate.ts
       - run: docker compose run --rm --no-deps -e POSTGRES_DB=phase2_step5_check worker ./node_modules/.bin/tsx scripts/verify-phase2-rag.ts
+      - run: docker compose exec -T db createdb -U apparel phase2_step6_check
+      - run: docker compose run --rm --no-deps -e POSTGRES_DB=phase2_step6_check worker ./node_modules/.bin/tsx scripts/migrate.ts
+      - run: docker compose run --rm --no-deps -e POSTGRES_DB=phase2_step6_check worker ./node_modules/.bin/tsx scripts/verify-phase2-graph.ts
       - if: failure()
         run: docker compose logs --tail 100 api worker migrate

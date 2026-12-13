@@ -10,7 +10,7 @@ import { modelConfiguration, embeddingInput } from "../src/phase2-jobs.ts";
 import { contentHash, searchableText, type Content } from "../src/document.ts";
 import { chunkSettings } from "../src/chunking.ts";
 
-if(process.env.POSTGRES_DB!=="phase2_step5_check")throw new Error("Use a fresh isolated phase2_step5_check database");
+if(!/^phase2_step5_check(?:_[a-z0-9]+)?$/.test(process.env.POSTGRES_DB||""))throw new Error("Use a fresh isolated phase2_step5_check database");
 const digest="5".repeat(64),calls={embeddings:0,generation:0,verification:0};
 let retryCalls=0, log="", failingProvider=true;
 const children:ChildProcess[]=[];
