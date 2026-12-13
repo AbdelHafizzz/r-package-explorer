@@ -26,71 +26,6 @@
     }
   ],
   "paths": {
-    "/phase2/requests/{id}": {
-      "get": {
-        "summary": "Poll a queued Phase 2 model request",
-        "description": "Available to authenticated admin and viewer roles. Returns durable status, attempts, cache hits, timestamps, result and error. Input payload is not exposed. Generation and extraction results are unvalidated model primitives, not citation-checked answers or persisted graph facts.",
-        "parameters": [
-          {
-            "name": "id",
-            "in": "path",
-            "required": true,
-            "schema": {
-              "type": "string",
-              "format": "uuid"
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": "Request state",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "type": "object",
-                  "properties": {
-                    "id": {
-                      "type": "string",
-                      "format": "uuid"
-                    },
-                    "status": {
-                      "type": "string",
-                      "enum": [
-                        "queued",
-                        "running",
-                        "succeeded",
-                        "failed"
-                      ]
-                    },
-                    "attempts": {
-                      "type": "integer"
-                    },
-                    "result": {
-                      "type": "object",
-                      "nullable": true
-                    },
-                    "error": {
-                      "type": "string",
-                      "nullable": true
-                    },
-                    "cache_hits": {
-                      "type": "integer",
-                      "minimum": 0
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "401": {
-            "description": "Login required"
-          },
-          "404": {
-            "description": "Unknown request"
-          }
-        }
-      }
-    },
     "/health": {
       "get": {
         "summary": "Queue length, API health and active workers",
@@ -600,6 +535,71 @@
         ]
       }
     },
+    "/phase2/requests/{id}": {
+      "get": {
+        "summary": "Poll a queued Phase 2 model request",
+        "description": "Available to authenticated admin and viewer roles. Returns durable status, attempts, cache hits, timestamps, result and error. Input payload is not exposed. Generation and extraction results are unvalidated model primitives, not citation-checked answers or persisted graph facts.",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Request state",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "format": "uuid"
+                    },
+                    "status": {
+                      "type": "string",
+                      "enum": [
+                        "queued",
+                        "running",
+                        "succeeded",
+                        "failed"
+                      ]
+                    },
+                    "attempts": {
+                      "type": "integer"
+                    },
+                    "result": {
+                      "type": "object",
+                      "nullable": true
+                    },
+                    "error": {
+                      "type": "string",
+                      "nullable": true
+                    },
+                    "cache_hits": {
+                      "type": "integer",
+                      "minimum": 0
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Login required"
+          },
+          "404": {
+            "description": "Unknown request"
+          }
+        }
+      }
+    },
     "/phase2/requests": {
       "post": {
         "summary": "Enqueue a Phase 2 infrastructure job (admin)",
@@ -752,7 +752,7 @@
     "/ask": {
       "post": {
         "summary": "Queue a baseline RAG answer with validated claim-level citations",
-        "description": "Access: viewer or admin. No model inference in the handler. Only mode rag is implemented. Results are scoped to the submitting session (admins may inspect them). Every embedding, generation and support check runs through existing queued model jobs.",
+        "description": "Access: viewer or admin. Queues a RAG or GraphRAG answer without inference in the API. Poll the returned statusUrl. Graph mode requires an active graph index and returns its used subgraph, source proofs, coverage and truncation.",
         "requestBody": {
           "required": true,
           "content": {
@@ -769,8 +769,10 @@
                     "maxLength": 1500
                   },
                   "mode": {
+                    "type": "string",
                     "enum": [
-                      "rag"
+                      "rag",
+                      "graph"
                     ],
                     "default": "rag"
                   },
@@ -800,6 +802,13 @@
                     "type": "string",
                     "pattern": "^[\\w.-]{1,100}$",
                     "description": "Optional session-scoped replay key. Reusing it with different input is rejected."
+                  },
+                  "depth": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 6,
+                    "default": 2,
+                    "description": "Graph traversal depth; used in graph mode."
                   }
                 }
               }
@@ -993,6 +1002,421 @@
             "description": "Unknown or inaccessible request"
           }
         }
+      }
+    },
+    "/graph/status": {
+      "get": {
+        "summary": "Current graph availability and coverage",
+        "description": "Access: viewer or admin. No model calls. Site and configuration filters apply to current evidence. Neighborhood limits: depth 1-6, 2000 candidate edges, 40 incident edges per level, 3 proofs per edge; truncation is explicit. Search query <=200 characters, limit 1-30 (default 20).",
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "configHash": {
+                      "type": "string"
+                    },
+                    "coverage": {
+                      "type": "object",
+                      "description": "Coverage of the selected current graph; missing edges are unknown.",
+                      "properties": {
+                        "available": {
+                          "type": "boolean"
+                        },
+                        "scopeLimited": {
+                          "type": "boolean"
+                        },
+                        "chunks": {
+                          "type": "integer"
+                        },
+                        "pending": {
+                          "type": "integer"
+                        },
+                        "incomplete": {
+                          "type": "integer"
+                        },
+                        "signature": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Login required"
+          },
+          "403": {
+            "description": "Insufficient role"
+          },
+          "400": {
+            "description": "Invalid scope, depth, node ID or search input"
+          },
+          "404": {
+            "description": "Node has no current evidence in this scope"
+          }
+        },
+        "parameters": [
+          {
+            "name": "site",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "configHash",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/graph/nodes": {
+      "get": {
+        "summary": "Search current graph nodes by name, key or alias",
+        "description": "Access: viewer or admin. No model calls. Site and configuration filters apply to current evidence. Neighborhood limits: depth 1-6, 2000 candidate edges, 40 incident edges per level, 3 proofs per edge; truncation is explicit. Search query <=200 characters, limit 1-30 (default 20).",
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "configHash": {
+                      "type": "string"
+                    },
+                    "coverage": {
+                      "type": "object",
+                      "description": "Coverage of the selected current graph; missing edges are unknown.",
+                      "properties": {
+                        "available": {
+                          "type": "boolean"
+                        },
+                        "scopeLimited": {
+                          "type": "boolean"
+                        },
+                        "chunks": {
+                          "type": "integer"
+                        },
+                        "pending": {
+                          "type": "integer"
+                        },
+                        "incomplete": {
+                          "type": "integer"
+                        },
+                        "signature": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "nodes": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "required": [
+                          "id",
+                          "type",
+                          "name",
+                          "canonicalKey"
+                        ],
+                        "properties": {
+                          "id": {
+                            "type": "string"
+                          },
+                          "type": {
+                            "type": "string"
+                          },
+                          "name": {
+                            "type": "string"
+                          },
+                          "canonicalKey": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Login required"
+          },
+          "403": {
+            "description": "Insufficient role"
+          },
+          "400": {
+            "description": "Invalid scope, depth, node ID or search input"
+          },
+          "404": {
+            "description": "Node has no current evidence in this scope"
+          }
+        },
+        "parameters": [
+          {
+            "name": "site",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "configHash",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "q",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 30,
+              "default": 20
+            }
+          }
+        ]
+      }
+    },
+    "/graph/nodes/{id}/neighbors": {
+      "get": {
+        "summary": "Bounded current graph neighborhood with evidence",
+        "description": "Access: viewer or admin. No model calls. Site and configuration filters apply to current evidence. Neighborhood limits: depth 1-6, 2000 candidate edges, 40 incident edges per level, 3 proofs per edge; truncation is explicit. Search query <=200 characters, limit 1-30 (default 20).",
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "configHash": {
+                      "type": "string"
+                    },
+                    "coverage": {
+                      "type": "object",
+                      "description": "Coverage of the selected current graph; missing edges are unknown.",
+                      "properties": {
+                        "available": {
+                          "type": "boolean"
+                        },
+                        "scopeLimited": {
+                          "type": "boolean"
+                        },
+                        "chunks": {
+                          "type": "integer"
+                        },
+                        "pending": {
+                          "type": "integer"
+                        },
+                        "incomplete": {
+                          "type": "integer"
+                        },
+                        "signature": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "nodes": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "required": [
+                          "id",
+                          "type",
+                          "name",
+                          "canonicalKey"
+                        ],
+                        "properties": {
+                          "id": {
+                            "type": "string"
+                          },
+                          "type": {
+                            "type": "string"
+                          },
+                          "name": {
+                            "type": "string"
+                          },
+                          "canonicalKey": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "edges": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "required": [
+                          "id",
+                          "type",
+                          "source",
+                          "target",
+                          "props",
+                          "depth",
+                          "evidence"
+                        ],
+                        "properties": {
+                          "id": {
+                            "type": "string"
+                          },
+                          "type": {
+                            "type": "string"
+                          },
+                          "source": {
+                            "type": "string"
+                          },
+                          "target": {
+                            "type": "string"
+                          },
+                          "props": {
+                            "type": "object"
+                          },
+                          "depth": {
+                            "type": "integer"
+                          },
+                          "evidence": {
+                            "type": "array",
+                            "items": {
+                              "type": "object",
+                              "required": [
+                                "id",
+                                "chunkId",
+                                "sourceUrl",
+                                "site",
+                                "documentVersion",
+                                "quote",
+                                "spanStart",
+                                "spanEnd"
+                              ],
+                              "properties": {
+                                "id": {
+                                  "type": "string"
+                                },
+                                "chunkId": {
+                                  "type": "string"
+                                },
+                                "sourceUrl": {
+                                  "type": "string"
+                                },
+                                "site": {
+                                  "type": "string"
+                                },
+                                "quote": {
+                                  "type": "string"
+                                },
+                                "documentVersion": {
+                                  "type": "integer"
+                                },
+                                "spanStart": {
+                                  "type": "integer"
+                                },
+                                "spanEnd": {
+                                  "type": "integer"
+                                }
+                              }
+                            },
+                            "maxItems": 3
+                          }
+                        }
+                      },
+                      "maxItems": 240
+                    },
+                    "depth": {
+                      "type": "integer"
+                    },
+                    "truncated": {
+                      "type": "boolean"
+                    },
+                    "seeds": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "direction": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Login required"
+          },
+          "403": {
+            "description": "Insufficient role"
+          },
+          "400": {
+            "description": "Invalid scope, depth, node ID or search input"
+          },
+          "404": {
+            "description": "Node has no current evidence in this scope"
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "site",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "configHash",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "depth",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 6,
+              "default": 2
+            }
+          }
+        ]
       }
     }
   }

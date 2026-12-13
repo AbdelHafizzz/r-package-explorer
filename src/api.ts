@@ -5,6 +5,7 @@ import { boss, configure, pool, queue, sites, startRun, transaction } from "./st
 import { getModelRequest, enqueueModelRequest } from "./phase2-requests.ts";
 import { validateModelRequest } from "./phase2-jobs.ts";
 import { submitRagRequest, getRagRequest } from "./rag-requests.ts";
+import {readGraph} from "./graph-api.ts";
 const digest = (s: string) => createHash("sha256").update(s).digest();
 const message = (e: unknown) => e instanceof Error ? e.message : String(e);
 const send = (res: ServerResponse, data: unknown, status = 200) => {
@@ -38,7 +39,8 @@ async function health() {
 const files: Record<string, [string, string]> = {
   "/": ["public/index.html", "text/html"],
   "/app.js": ["public/app.js", "text/javascript"],
-  "/styles.css": ["public/styles.css", "text/css"]
+  "/styles.css": ["public/styles.css", "text/css"],
+  "/phase2.css": ["public/phase2.css", "text/css"]
 };
 async function handle(req: IncomingMessage, res: ServerResponse) {
   const u = new URL(req.url || "/", "http://localhost"),
@@ -106,6 +108,12 @@ async function handle(req: IncomingMessage, res: ServerResponse) {
       sites:u.searchParams.getAll("site").flatMap(s=>s.split(",")),configHash:u.searchParams.get("configHash") || undefined,
       limit:u.searchParams.has("limit") ? Number(u.searchParams.get("limit")) : undefined};
     return send(res,await submitRagRequest(kind,input,key),202);
+  }
+  if(method==='GET'&&(path==='/graph/nodes'||path==='/graph/status'))return send(res,await readGraph(u,undefined,path==='/graph/status'));
+  const graphNode=path.match(/^\/graph\/nodes\/([^/]+)\/neighbors$/)?.[1];
+  if(method==='GET'&&graphNode) {
+    const result=await readGraph(u,graphNode);
+    return send(res,result||{error:'Unknown graph node in the selected sources'},result?200:404);
   }
   const ragRequest = path.match(/^\/rag\/requests\/([\da-f]{8}-[\da-f]{4}-[\da-f]{4}-[\da-f]{4}-[\da-f]{12})$/i)?.[1];
   if (method === "GET" && ragRequest) {

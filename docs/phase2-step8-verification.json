@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "viewerAndAdmin": true,
+  "unauthenticatedDenied": true,
+  "viewerWritesDenied": true,
+  "ragAnswer": true,
+  "graphAnswer": true,
+  "citationLinks": true,
+  "graphSearch": true,
+  "edgeEvidence": true,
+  "scopeValidation": true,
+  "mobileNoOverflow": true,
+  "staleAnswerWithheld": true,
+  "failureAndRefusalStates": true,
+  "logoutClearsRequest": true,
+  "browserErrors": []
+}
