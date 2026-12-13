@@ -1,7 +1,8 @@
 import json
 from pathlib import Path
 p={}
-phase2_paths = {k:v for k,v in json.loads(Path("docs/openapi.json").read_text()).get("paths",{}).items() if k.startswith("/phase2/")}
+phase2_paths = {k:v for k,v in json.loads(Path("docs/openapi.json").read_text()).get("paths",{}).items()
+                if k.startswith(("/phase2/", "/rag/")) or k in ("/ask", "/search/hybrid")}
 def op(path,method,summary,params=(),body=None,role="viewer",response="object",status="200"):
     spec={"summary":summary,"description":"Access: "+role,"responses":{status:{"description":"Success","content":{"application/json":{"schema":{"type":response,**({"items":{"type":"object"}} if response=="array" else {})}}}}}}
     if role=="public":spec["security"]=[]

@@ -1,6 +1,6 @@
 # Phase 2 implementation plan: RAG and GraphRAG
 
-Status: Track 1 confirmed. Steps 1-4 accepted and merged into `main`. Step 4 merged through [PR #2](https://github.com/AbdelHafizzz/r-package-explorer/pull/2) on December 12, 2026 (`7d3b821`), with both GitHub CI runs passing. Step 5 starts on `phase2/step-05-hybrid-rag`; implementation has not started. Steps 6-10 have not started.
+Status: Track 1 confirmed. Steps 1-4 accepted and merged into `main`. Step 4 merged through [PR #2](https://github.com/AbdelHafizzz/r-package-explorer/pull/2) on December 12, 2026 (`7d3b821`), with both GitHub CI runs passing. Step 5 is complete and reverified on December 13, 2026; the user authorized finishing, pushing, and continuing to Step 6. Steps 6-10 have not started.
 
 Assignment: *Distributed Web Scraper - Phase 2: RAG and GraphRAG*, dated November 22, 2026.
 
@@ -130,6 +130,8 @@ Result: [Step 4 implementation and reproduction](phase2-step4-indexing.md). Vers
 - Both chunking configurations can be evaluated reproducibly.
 
 ## Step 5 - Build baseline hybrid RAG
+
+Result: [Step 5 backend and reproduction](phase2-step5-rag.md). Asynchronous hybrid search and question answering combine keyword/vector ranks with RRF, share consistent site/configuration filters, validate claim-level citations and supporting text, regenerate or refuse invalid drafts, and withhold stale results after corpus updates. The required `/search/hybrid` and `/ask` backend foundations are implemented here to verify the end-to-end flow; the Ask UI and graph endpoints remain later steps. All checks and seven live examples passed again on December 13, 2026. The user authorized completion, publishing, and progression to Step 6.
 
 ### Work
 
